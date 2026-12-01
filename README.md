@@ -1,6 +1,6 @@
 # Systematic Literature Review: Energy Efficiency in Microservice Architectures
 
-**Last Updated**: October 2025
+**Last Updated**: December 2026
 
 A systematic literature review investigating how energy efficiency is addressed in microservice-based systems, including measurement approaches, architectural solutions, and trade-offs.
 
@@ -20,14 +20,28 @@ A systematic literature review investigating how energy efficiency is addressed 
 │   ├── 4-seconday-screening/    # Secondary screening and validation
 │   └── automate-ic.py          # Automation script for inclusion criteria
 ├── 3-snowball/                   # Snowballing for additional papers
+├── 4-data-extraction/            # Data extraction
+│   ├── dataset/                 # Final set of 39 primary studies (.bib, .csv, .ris)
+│   └── driver.py, prompt*.      # LLM-assisted extraction scripts (not used for the reported data)
+├── 5-data-analysis/              # Coding and analysis
+│   ├── Atlas_ti_export_dec_1.xlsx   # ATLAS.ti Code-Document export (codes × 39 studies)
+│   ├── Atlas_ti_export_dec_2026.atlasti # ATLAS.ti project
+│   ├── slr_data.py              # Loads the export (shared by the scripts below)
+│   └── cross-tables/            # Cross-tables, all parameter pairings, value counts
+├── 6-data-visualisation/         # Figures
+│   ├── rq1/, rq2/, rq3/         # One script per RQ; PDFs in rq*/output/
+│   ├── viz_common.py            # Shared plotting code
+│   ├── fonts/                   # Libertinus Sans (SIL OFL)
+│   └── legacy/                  # Notebooks used for the submitted version (superseded)
 ├── helpers/                      # Utility scripts and tools
-├── research-questions.md         # Detailed research questions and parameters
-└── digest.txt                    # Compressed repository context (for AI assistance)
+├── SLR Tracker.xlsx              # Screening and extraction tracker
+├── SLR Cross Param Latex Mapping.xlsx # Cross-table sheet used for the submitted version (superseded)
+└── research-questions.md         # Detailed research questions and parameters
 ```
 
 ## 📌 Spreadsheet
 
-A Google Sheet was used to track papers through the screening process, with columns for metadata, screening decisions, and notes. You can accesss it under the file `SLR Tracker.xlsx` in the repository.
+A Google Sheet was used to track papers through the screening process, with columns for metadata, screening decisions, and notes. You can access it under the file `SLR Tracker.xlsx` in the repository. The `Final Screening` tab holds the extraction for the 39 included studies; this text was imported into ATLAS.ti and coded there.
 
 ## 📋 Research Questions
 
@@ -41,11 +55,15 @@ Database searches conducted on Scopus, IEEE Xplore, and ACM Digital Library (201
 
 → See [`1-paper-extraction/search-string.md`](1-paper-extraction/search-string.md) for search queries.
 
-## 📊 Key Notebooks
+## 📊 Key Notebooks and Scripts
 
 - [`1-paper-extraction/combine.ipynb`](1-paper-extraction/combine.ipynb) - Combine papers from different databases
 - [`2-screenings/2-preliminary-screening/combine-datasets.ipynb`](2-screenings/2-preliminary-screening/combine-datasets.ipynb) - Merge screening rounds
 - Screening automation scripts in `2-screenings/` directories
+- [`5-data-analysis/cross-tables/crosstab.py`](5-data-analysis/cross-tables/crosstab.py) - Cross-tables used in the paper, all 378 parameter pairings, and studies per value
+- [`6-data-visualisation/rq1/rq1.py`](6-data-visualisation/rq1/rq1.py), [`rq2.py`](6-data-visualisation/rq2/rq2.py), [`rq3.py`](6-data-visualisation/rq3/rq3.py) - Figures used in the paper
+
+All counts are numbers of **studies**: a study counts once per value, however many times the code was applied.
 
 ## 🚀 Getting Started
 
@@ -67,6 +85,15 @@ cd slr
 cp .env.example .env
 # Edit .env with your credentials
 
-# Install dependencies (if requirements.txt exists)
+# Install dependencies
 pip install -r requirements.txt
+```
+
+### Regenerate tables and figures
+
+```bash
+python3 5-data-analysis/cross-tables/crosstab.py
+python3 6-data-visualisation/rq1/rq1.py
+python3 6-data-visualisation/rq2/rq2.py
+python3 6-data-visualisation/rq3/rq3.py
 ```
