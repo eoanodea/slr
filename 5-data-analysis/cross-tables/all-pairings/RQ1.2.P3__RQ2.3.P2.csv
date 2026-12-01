@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.3.P2  (studies reporting both: 25 of 39),ApplicationSystem (9),ContainerPod (1),Infrastructure (16),Network (1),Service (6)
+CommunicationOverhead (12),antoniou_agile_nodate; c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate,,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; k_afachao_efficient_nodate; valera_energy_nodate; yu_y_joint_nodate; z_xiang_x-man_nodate,y_huang_satedge_nodate,calagna_a_enabling_nodate; j_gedeon_microservice_nodate; y_huang_satedge_nodate
+DependencyCascade (4),k_afachao_efficient_nodate,,bhasi_kraken_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; xu_m_energy_nodate,,
+PlacementDependency (5),c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate,,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate
+Reconfiguration (1),w_villegas-ch_adaptive_nodate,,,,
+RedundancyReplication (3),c_courageux-sudan_studying_nodate,,c_courageux-sudan_studying_nodate; i_f_model-driven_nodate,,calagna_a_enabling_nodate
+RequestBatching (1),khairy_simr_nodate,,,,khairy_simr_nodate
+ServiceDeactivation (4),vitali_towards_nodate,,m_xu_ibrownout_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,vitali_towards_nodate
+SharedResourceContention (3),dinga_empirical_nodate,brondolin_black-box_nodate,brondolin_black-box_nodate; valera_energy_nodate,,
+StartUpBehavior (3),,,adeppady_m_dynamic_nodate; s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate

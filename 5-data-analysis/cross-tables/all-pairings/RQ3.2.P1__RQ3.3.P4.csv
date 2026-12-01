@@ -1,0 +1,12 @@
+RQ3.2.P1 \ RQ3.3.P4  (studies reporting both: 23 of 39),ApplicationDesignChange (4),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (4),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (0)
+Consistency (1),calagna_a_enabling_nodate,,,,,,,,,,,,
+Cost (3),,,,,cortellessa_v_exploring_nodate,,e_ahvar_deca_nodate,,,,,vitali_towards_nodate,
+OutputQuality (1),,,,a_mokhtari_towards_nodate,,,,,,,a_mokhtari_towards_nodate,,
+Performance (18),calagna_a_enabling_nodate; khairy_simr_nodate; m_vitali_enriching_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,antoniou_agile_nodate; khairy_simr_nodate,n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,brondolin_black-box_nodate; m_vitali_enriching_nodate; n_schmitt_online_nodate; z_xiang_x-man_nodate,k_afachao_efficient_nodate,c_song_service_nodate; z_xiang_x-man_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate,m_xu_ibrownout_nodate; y_huang_satedge_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,c_courageux-sudan_studying_nodate; s_r_chaudhry_improved_nodate,
+QoSSLA (8),khairy_simr_nodate; m_vitali_enriching_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,khairy_simr_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,m_vitali_enriching_nodate,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,z_bellal_gas_nodate,vitali_towards_nodate,
+ReliabilityAvailability (4),calagna_a_enabling_nodate,,,,i_f_model-driven_nodate,,k_afachao_efficient_nodate,,,y_huang_satedge_nodate,,,
+ResourceUtilization (2),,,,,,,k_afachao_efficient_nodate,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+Scalability (1),calagna_a_enabling_nodate,,,,,,,,,,,,
+Security (0),,,,,,,,,,,,,
+Sustainability (2),,,,,,,e_ahvar_deca_nodate,,,,,c_courageux-sudan_studying_nodate,
+UserExperience (3),m_vitali_enriching_nodate,m_xu_ibrownout_nodate,,,,m_vitali_enriching_nodate,,,,m_xu_ibrownout_nodate,,vitali_towards_nodate,

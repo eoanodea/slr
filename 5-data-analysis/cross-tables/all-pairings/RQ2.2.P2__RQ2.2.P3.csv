@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ2.2.P3  (studies reporting both: 17 of 39),Comparison (2),ComponentBreakdown (3),EnergyGranularity (9),PatternDetection (1),PerformanceQoS (3),SecurityMetrics (1),Sustainability (0),TotalEnergy (6),TrendCorrelation (3),ValidationVerification (1)
+AgentBased (4),,m_s_floroiu_anomaly_nodate,brondolin_black-box_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate,m_s_floroiu_anomaly_nodate,brondolin_black-box_nodate,,,,c_song_service_nodate,
+ContainerOrchestrated (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+ExternalDevice (2),,,,,,,,dinga_empirical_nodate; n_toosi_greenfog_nodate,,
+ExternalService (3),,,brondolin_black-box_nodate; n_schmitt_online_nodate,,brondolin_black-box_nodate,,,m_xu_ibrownout_nodate,,
+ExternalTool (5),s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate; valera_energy_nodate,,,,,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,agos_jawaddi_sn_analyzing_nodate
+LocalApplication (2),,khairy_simr_nodate,h_h_a_valera_draceo_nodate; khairy_simr_nodate,,khairy_simr_nodate,,,h_h_a_valera_draceo_nodate,,
+RemoteAPI (1),,,valera_energy_nodate,,,,,,,
+SystemIntegrated (4),j_gedeon_microservice_nodate,khairy_simr_nodate,brondolin_black-box_nodate; j_gedeon_microservice_nodate; khairy_simr_nodate,,brondolin_black-box_nodate; khairy_simr_nodate; w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,j_gedeon_microservice_nodate,

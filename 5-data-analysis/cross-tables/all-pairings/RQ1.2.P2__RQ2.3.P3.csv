@@ -1,0 +1,11 @@
+RQ1.2.P2 \ RQ2.3.P3  (studies reporting both: 17 of 39),Coverage (1),CPUUtilization (1),Execution (1),LinkUtilization (1),Power (1),Request (8),Scenario (1),Time (6)
+Computation (3),vitali_towards_nodate,,,,,n_toosi_greenfog_nodate,,bhasi_kraken_nodate
+CPU (11),,xu_m_energy_nodate,,z_xiang_x-man_nodate,,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; khairy_simr_nodate; n_schmitt_online_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate; yu_y_joint_nodate; z_bellal_gas_nodate
+Device (1),,,,,,n_toosi_greenfog_nodate,,
+FPGA (0),,,,,,,,
+IdlePower (4),,,,,,adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate,,calagna_a_enabling_nodate; yu_y_joint_nodate
+MaxPower (2),,,,,,cortellessa_v_exploring_nodate,,yu_y_joint_nodate
+Memory (5),,,,,,khairy_simr_nodate; n_schmitt_online_nodate; z_bellal_gas_nodate,,bhasi_kraken_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate
+Network (1),,,j_gedeon_microservice_nodate,,,,,
+Server (4),,,,,j_von_kistowski_teastore_nodate,adeppady_m_dynamic_nodate; j_von_kistowski_teastore_nodate; n_toosi_greenfog_nodate,,i_f_model-driven_nodate
+Storage (3),,,,,,n_schmitt_online_nodate,,i_f_model-driven_nodate; m_s_floroiu_anomaly_nodate

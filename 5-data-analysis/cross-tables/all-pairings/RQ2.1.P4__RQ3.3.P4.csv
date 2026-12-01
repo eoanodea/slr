@@ -1,0 +1,10 @@
+RQ2.1.P4 \ RQ3.3.P4  (studies reporting both: 22 of 39),ApplicationDesignChange (3),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (4),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (1)
+Benchmarking (9),z_bellal_gas_nodate,,,a_mokhtari_towards_nodate; n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,brondolin_black-box_nodate; n_schmitt_online_nodate,,c_song_service_nodate,adeppady_m_dynamic_nodate,,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
+CodeInstrumentation (1),khairy_simr_nodate,,khairy_simr_nodate,,,,,,,,,,
+EnergyModeling (8),khairy_simr_nodate,,khairy_simr_nodate,,cortellessa_v_exploring_nodate; i_f_model-driven_nodate,,k_afachao_efficient_nodate,,adeppady_m_dynamic_nodate,y_huang_satedge_nodate,s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate; s_r_chaudhry_improved_nodate,
+ExternalPowerMeter (1),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,,,,,
+ExternalTool (11),calagna_a_enabling_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,antoniou_agile_nodate,a_mokhtari_towards_nodate; gunasekaran_fifer_nodate,,brondolin_black-box_nodate; n_schmitt_online_nodate; z_xiang_x-man_nodate,,z_xiang_x-man_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
+PrototypeDeployment (0),,,,,,,,,,,,,
+RuntimeMonitoring (3),,,,,,brondolin_black-box_nodate; n_schmitt_online_nodate; z_xiang_x-man_nodate,,z_xiang_x-man_nodate,,,,,
+Simulation (6),khairy_simr_nodate,,khairy_simr_nodate,,,j_a_larracoechea_radiance_nodate,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,adeppady_m_dynamic_nodate,,,c_courageux-sudan_studying_nodate; j_a_larracoechea_radiance_nodate,j_a_larracoechea_radiance_nodate
+SystemFramework (1),,,,,,brondolin_black-box_nodate,,,,,,,

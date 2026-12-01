@@ -1,0 +1,9 @@
+RQ2.2.P1 \ RQ3.3.P3  (studies reporting both: 32 of 39),Addressed (29),Remaining (17),Unaddressed (5)
+BenchmarkGenerator (2),c_song_service_nodate; z_bellal_gas_nodate,z_bellal_gas_nodate,
+EnergyEstimationTool (3),a_mokhtari_towards_nodate; calagna_a_enabling_nodate; s_r_chaudhry_improved_nodate,a_mokhtari_towards_nodate,
+EnergyMeter (13),antoniou_agile_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; m_s_floroiu_anomaly_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,gunasekaran_fifer_nodate; m_s_floroiu_anomaly_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; v_berry_is_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,dinga_empirical_nodate; j_von_kistowski_teastore_nodate; m_s_floroiu_anomaly_nodate
+Framework (1),w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,
+ModelChecker (2),agos_jawaddi_sn_analyzing_nodate; i_f_model-driven_nodate,agos_jawaddi_sn_analyzing_nodate,
+MonitoringPlatform (6),a_mokhtari_towards_nodate; brondolin_black-box_nodate; calagna_a_enabling_nodate; g_h_prathama_green_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate,a_mokhtari_towards_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate,m_s_floroiu_anomaly_nodate
+OSAPI (1),j_gedeon_microservice_nodate,,
+Simulator (11),adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; j_a_larracoechea_radiance_nodate; k_afachao_efficient_nodate; khairy_simr_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; e_ahvar_deca_nodate; khairy_simr_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate; j_a_larracoechea_radiance_nodate

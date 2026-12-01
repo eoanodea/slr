@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.3.P4  (studies reporting both: 19 of 39),Cost (5),QoS (10),SLASLO (4),TaskOutcome (1),UserExperience (7)
+CommunicationOverhead (11),e_ahvar_deca_nodate,antoniou_agile_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; valera_energy_nodate; y_huang_satedge_nodate; yu_y_joint_nodate,,y_huang_satedge_nodate,antoniou_agile_nodate; c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate
+DependencyCascade (4),xu_m_energy_nodate,m_xu_ibrownout_nodate,bhasi_kraken_nodate; m_xu_ibrownout_nodate,,k_afachao_efficient_nodate
+PlacementDependency (4),e_ahvar_deca_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate
+Reconfiguration (0),,,,,
+RedundancyReplication (1),,,,,c_courageux-sudan_studying_nodate
+RequestBatching (1),,khairy_simr_nodate,khairy_simr_nodate,,
+ServiceDeactivation (4),vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,m_xu_ibrownout_nodate; vitali_towards_nodate,m_xu_ibrownout_nodate,,vitali_towards_nodate
+SharedResourceContention (1),,valera_energy_nodate,,,
+StartUpBehavior (3),s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate,,j_gedeon_microservice_nodate

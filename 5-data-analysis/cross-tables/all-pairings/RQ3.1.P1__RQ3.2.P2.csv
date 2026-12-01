@@ -1,0 +1,15 @@
+RQ3.1.P1 \ RQ3.2.P2  (studies reporting both: 31 of 39),Competing (27),Complementary (4),ContextDependent (3)
+AutoscalingQoSControl (5),agos_jawaddi_sn_analyzing_nodate; c_courageux-sudan_studying_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,c_courageux-sudan_studying_nodate
+BrownoutDeactivation (5),m_xu_ibrownout_nodate; valera_energy_nodate; vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,
+CommunicationReconfiguration (1),w_villegas-ch_adaptive_nodate,,
+HardwareRedesign (2),antoniou_agile_nodate; khairy_simr_nodate,,
+Offloading (2),s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
+OrchestrationProvisioning (4),adeppady_m_dynamic_nodate; bhasi_kraken_nodate; s_r_chaudhry_improved_nodate; w_villegas-ch_adaptive_nodate,s_r_chaudhry_improved_nodate,
+PlacementMigration (6),c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; valera_energy_nodate,k_afachao_efficient_nodate,c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate
+PowerManagementDVFS (5),c_song_service_nodate; s_r_chaudhry_improved_nodate; wang_l_energy-delay-aware_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate,
+RedundancyDuplication (2),i_f_model-driven_nodate; valera_energy_nodate,,
+RefactoringRearchitecting (4),cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,v_berry_is_nodate
+SchedulingResourceOptimization (11),a_mokhtari_towards_nodate; bhasi_kraken_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; i_f_model-driven_nodate; w_villegas-ch_adaptive_nodate; wang_l_energy-delay-aware_nodate; xu_m_energy_nodate-1; yu_y_joint_nodate,k_afachao_efficient_nodate; y_huang_satedge_nodate,
+ServerlessAdoption (3),g_h_prathama_green_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+SustainabilityByDesign (3),c_courageux-sudan_studying_nodate; m_vitali_enriching_nodate; vitali_towards_nodate,,c_courageux-sudan_studying_nodate
+WorkloadBatchingComputeOptimization (2),gunasekaran_fifer_nodate; khairy_simr_nodate,,

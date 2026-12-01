@@ -1,0 +1,6 @@
+RQ1.1.P1 \ RQ1.2.P3  (studies reporting both: 18 of 39),CommunicationOverhead (6),DependencyCascade (4),PlacementDependency (4),Reconfiguration (1),RedundancyReplication (0),RequestBatching (1),ServiceDeactivation (4),SharedResourceContention (3),StartUpBehavior (2)
+Deployment (6),e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; wang_l_energy-delay-aware_nodate,,e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate,,,,xu_m_energy_nodate-1,,adeppady_m_dynamic_nodate
+Design (4),,,j_von_kistowski_teastore_nodate,,,khairy_simr_nodate,vitali_towards_nodate,dinga_empirical_nodate,
+Development (0),,,,,,,,,
+Maintenance (0),,,,,,,,,
+Runtime (16),e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; k_afachao_efficient_nodate; valera_energy_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate,bhasi_kraken_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; xu_m_energy_nodate,e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,w_villegas-ch_adaptive_nodate,,,m_xu_ibrownout_nodate; vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,brondolin_black-box_nodate; valera_energy_nodate,adeppady_m_dynamic_nodate; s_r_chaudhry_improved_nodate

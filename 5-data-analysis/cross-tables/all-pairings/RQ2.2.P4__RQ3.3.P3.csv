@@ -1,0 +1,10 @@
+RQ2.2.P4 \ RQ3.3.P3  (studies reporting both: 31 of 39),Addressed (28),Remaining (17),Unaddressed (5)
+ClusterDatacenter (0),,,
+ContainerPod (4),brondolin_black-box_nodate; calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,m_s_floroiu_anomaly_nodate
+Function (2),j_a_larracoechea_radiance_nodate; n_schmitt_online_nodate,n_schmitt_online_nodate,j_a_larracoechea_radiance_nodate
+HardwareComponent (5),antoniou_agile_nodate; c_song_service_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,khairy_simr_nodate; z_xiang_x-man_nodate,
+HostNode (21),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; brondolin_black-box_nodate; c_courageux-sudan_studying_nodate; c_song_service_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; v_berry_is_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate; dinga_empirical_nodate; j_von_kistowski_teastore_nodate
+Network (1),c_courageux-sudan_studying_nodate,,c_courageux-sudan_studying_nodate
+Request (5),a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,
+Service (4),g_h_prathama_green_nodate; h_h_a_valera_draceo_nodate; j_a_larracoechea_radiance_nodate; s_r_chaudhry_improved_nodate,,j_a_larracoechea_radiance_nodate
+ThreadProcess (1),brondolin_black-box_nodate,,

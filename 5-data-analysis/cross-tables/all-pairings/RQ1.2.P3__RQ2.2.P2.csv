@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.2.P2  (studies reporting both: 10 of 39),AgentBased (1),ContainerOrchestrated (1),ExternalDevice (1),ExternalService (2),ExternalTool (3),LocalApplication (2),RemoteAPI (1),SystemIntegrated (4)
+CommunicationOverhead (4),,,,,valera_energy_nodate; z_xiang_x-man_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,j_gedeon_microservice_nodate
+DependencyCascade (1),,,,m_xu_ibrownout_nodate,,,,
+PlacementDependency (1),,,,,s_r_chaudhry_improved_nodate,,,
+Reconfiguration (1),,w_villegas-ch_adaptive_nodate,,,,,,w_villegas-ch_adaptive_nodate
+RedundancyReplication (0),,,,,,,,
+RequestBatching (1),,,,,,khairy_simr_nodate,,khairy_simr_nodate
+ServiceDeactivation (1),,,,m_xu_ibrownout_nodate,,,,
+SharedResourceContention (3),brondolin_black-box_nodate,,dinga_empirical_nodate,brondolin_black-box_nodate,valera_energy_nodate,,valera_energy_nodate,brondolin_black-box_nodate
+StartUpBehavior (2),,,,,s_r_chaudhry_improved_nodate,,,j_gedeon_microservice_nodate

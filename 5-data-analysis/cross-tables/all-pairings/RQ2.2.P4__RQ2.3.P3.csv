@@ -1,0 +1,10 @@
+RQ2.2.P4 \ RQ2.3.P3  (studies reporting both: 15 of 39),Coverage (0),CPUUtilization (1),Execution (1),LinkUtilization (1),Power (1),Request (7),Scenario (1),Time (6)
+ClusterDatacenter (0),,,,,,,,
+ContainerPod (3),,,,,,n_toosi_greenfog_nodate,,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate
+Function (1),,,,,,n_schmitt_online_nodate,,
+HardwareComponent (2),,,,z_xiang_x-man_nodate,,khairy_simr_nodate,,
+HostNode (8),,xu_m_energy_nodate,j_gedeon_microservice_nodate,,j_von_kistowski_teastore_nodate,adeppady_m_dynamic_nodate; j_von_kistowski_teastore_nodate; n_toosi_greenfog_nodate,,bhasi_kraken_nodate; gunasekaran_fifer_nodate; yu_y_joint_nodate
+Network (0),,,,,,,,
+Request (5),,,,,,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,z_bellal_gas_nodate
+Service (0),,,,,,,,
+ThreadProcess (0),,,,,,,,

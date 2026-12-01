@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ2.2.P2  (studies reporting both: 16 of 39),AgentBased (4),ContainerOrchestrated (1),ExternalDevice (3),ExternalService (3),ExternalTool (5),LocalApplication (1),RemoteAPI (1),SystemIntegrated (2)
+Brownout (1),,,,m_xu_ibrownout_nodate,,,,
+DesignTimeAnalysis (0),,,,,,,,
+DesignTimeConstraints (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,
+MetadataDrivenIntegration (0),,,,,,,,
+PlacementOptimization (0),,,,,,,,
+QoSDrivenControl (3),c_song_service_nodate,,n_toosi_greenfog_nodate,,,h_h_a_valera_draceo_nodate,,
+RuntimeAdaptation (2),,w_villegas-ch_adaptive_nodate,,m_xu_ibrownout_nodate,,,,w_villegas-ch_adaptive_nodate
+RuntimeAutoscaling (2),,,n_toosi_greenfog_nodate,,gunasekaran_fifer_nodate,,,
+RuntimeDeploymentManagement (4),,,,,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,
+RuntimeMonitoring (11),brondolin_black-box_nodate; m_s_floroiu_anomaly_nodate,w_villegas-ch_adaptive_nodate,dinga_empirical_nodate; v_berry_is_nodate,brondolin_black-box_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate,gunasekaran_fifer_nodate; valera_energy_nodate; z_xiang_x-man_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,brondolin_black-box_nodate; w_villegas-ch_adaptive_nodate
+RuntimePowerManagement (5),c_song_service_nodate; z_bellal_gas_nodate,,,,s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,h_h_a_valera_draceo_nodate,,
+RuntimeScheduling (3),,,,,gunasekaran_fifer_nodate; valera_energy_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,

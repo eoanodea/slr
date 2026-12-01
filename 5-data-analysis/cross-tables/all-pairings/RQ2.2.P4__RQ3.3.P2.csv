@@ -1,0 +1,10 @@
+RQ2.2.P4 \ RQ3.3.P2  (studies reporting both: 25 of 39),Deployment (2),Design (4),Evaluation (3),Implementation (5),Operation (19),Planning (0),Production (1)
+ClusterDatacenter (0),,,,,,,
+ContainerPod (4),,calagna_a_enabling_nodate,,,brondolin_black-box_nodate; m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,,
+Function (2),,j_a_larracoechea_radiance_nodate,,j_a_larracoechea_radiance_nodate,n_schmitt_online_nodate,,
+HardwareComponent (5),,,,khairy_simr_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,antoniou_agile_nodate; c_song_service_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,,
+HostNode (16),e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate,yu_y_joint_nodate,c_courageux-sudan_studying_nodate,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; brondolin_black-box_nodate; c_courageux-sudan_studying_nodate; c_song_service_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; w_villegas-ch_adaptive_nodate,,valera_energy_nodate
+Network (1),,,c_courageux-sudan_studying_nodate,,c_courageux-sudan_studying_nodate,,
+Request (5),,a_mokhtari_towards_nodate,a_mokhtari_towards_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate; khairy_simr_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,
+Service (2),,j_a_larracoechea_radiance_nodate,,j_a_larracoechea_radiance_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,
+ThreadProcess (1),,,,,brondolin_black-box_nodate,,

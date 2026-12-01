@@ -1,0 +1,11 @@
+RQ2.1.P1 \ RQ2.3.P3  (studies reporting both: 17 of 39),Coverage (0),CPUUtilization (1),Execution (1),LinkUtilization (1),Power (1),Request (8),Scenario (1),Time (7)
+ApplicationSystem (1),,,,,,n_schmitt_online_nodate,,
+ClusterDatacenter (3),,,,,,n_toosi_greenfog_nodate,,gunasekaran_fifer_nodate; yu_y_joint_nodate
+ContainerPod (4),,,,,,n_toosi_greenfog_nodate,,calagna_a_enabling_nodate; i_f_model-driven_nodate; m_s_floroiu_anomaly_nodate
+Function (1),,,,,,n_schmitt_online_nodate,,
+HardwareComponent (3),,,,z_xiang_x-man_nodate,,khairy_simr_nodate; z_bellal_gas_nodate,,z_bellal_gas_nodate
+HostNode (12),,xu_m_energy_nodate,j_gedeon_microservice_nodate,,j_von_kistowski_teastore_nodate,adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,bhasi_kraken_nodate; gunasekaran_fifer_nodate; i_f_model-driven_nodate; yu_y_joint_nodate; z_bellal_gas_nodate
+Network (0),,,,,,,,
+Request (6),,,,,,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,z_bellal_gas_nodate
+Service (2),,,,,,,,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate
+ThreadProcess (0),,,,,,,,

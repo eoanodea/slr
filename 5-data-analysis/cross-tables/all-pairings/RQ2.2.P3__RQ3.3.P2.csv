@@ -1,0 +1,11 @@
+RQ2.2.P3 \ RQ3.3.P2  (studies reporting both: 20 of 39),Deployment (0),Design (3),Evaluation (3),Implementation (5),Operation (16),Planning (0),Production (1)
+Comparison (1),,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,
+ComponentBreakdown (4),,,c_courageux-sudan_studying_nodate,khairy_simr_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate; m_s_floroiu_anomaly_nodate; z_xiang_x-man_nodate,,
+EnergyGranularity (10),,a_mokhtari_towards_nodate; calagna_a_enabling_nodate,a_mokhtari_towards_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate,a_mokhtari_towards_nodate; brondolin_black-box_nodate; k_afachao_efficient_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,valera_energy_nodate
+PatternDetection (2),,j_a_larracoechea_radiance_nodate,,j_a_larracoechea_radiance_nodate,m_s_floroiu_anomaly_nodate,,
+PerformanceQoS (3),,,,khairy_simr_nodate,brondolin_black-box_nodate; w_villegas-ch_adaptive_nodate,,
+SecurityMetrics (1),,,,,w_villegas-ch_adaptive_nodate,,
+Sustainability (1),,j_a_larracoechea_radiance_nodate,,j_a_larracoechea_radiance_nodate,,,
+TotalEnergy (7),,,c_courageux-sudan_studying_nodate,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; w_villegas-ch_adaptive_nodate,,
+TrendCorrelation (2),,,,s_r_chaudhry_improved_nodate,c_song_service_nodate; s_r_chaudhry_improved_nodate,,
+ValidationVerification (0),,,,,,,

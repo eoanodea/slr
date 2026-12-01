@@ -1,0 +1,9 @@
+RQ2.2.P1 \ RQ3.2.P4  (studies reporting both: 27 of 39),AdaptivePolicy (8),AutoscalingQoSControl (5),BrownoutOptionality (3),ColdStartMitigation (5),HardwareAcceleration (2),MigrationDuplication (1),OptimizationMultiObjective (3),PlacementColocationCaching (3),ReconfigurationRedistribution (1),ReplicationScaling (2),RLBasedControl (2),Scheduling (7),Tuning (4)
+BenchmarkGenerator (2),c_song_service_nodate; z_bellal_gas_nodate,,,,,,,,,,,,
+EnergyEstimationTool (3),a_mokhtari_towards_nodate,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,,,,,s_r_chaudhry_improved_nodate,calagna_a_enabling_nodate
+EnergyMeter (10),gunasekaran_fifer_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,m_xu_ibrownout_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,antoniou_agile_nodate; s_r_chaudhry_improved_nodate,,,gunasekaran_fifer_nodate,,v_berry_is_nodate,n_toosi_greenfog_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; s_r_chaudhry_improved_nodate,m_s_floroiu_anomaly_nodate
+Framework (1),,,,,,,,,w_villegas-ch_adaptive_nodate,,,,
+ModelChecker (2),agos_jawaddi_sn_analyzing_nodate,agos_jawaddi_sn_analyzing_nodate,,,,,,,,i_f_model-driven_nodate,,,i_f_model-driven_nodate
+MonitoringPlatform (4),a_mokhtari_towards_nodate,,,g_h_prathama_green_nodate,,,,,,,,g_h_prathama_green_nodate,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate
+OSAPI (1),,,,j_gedeon_microservice_nodate,,,,j_gedeon_microservice_nodate,,,,,
+Simulator (10),adeppady_m_dynamic_nodate; xu_m_energy_nodate,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate,xu_m_energy_nodate; xu_m_energy_nodate-1,adeppady_m_dynamic_nodate,,valera_energy_nodate,e_ahvar_deca_nodate; xu_m_energy_nodate-1; yu_y_joint_nodate,c_courageux-sudan_studying_nodate,w_villegas-ch_adaptive_nodate,,k_afachao_efficient_nodate,khairy_simr_nodate; valera_energy_nodate,khairy_simr_nodate

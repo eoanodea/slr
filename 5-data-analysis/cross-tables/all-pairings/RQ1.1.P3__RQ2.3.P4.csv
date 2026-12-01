@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ2.3.P4  (studies reporting both: 24 of 39),Cost (8),QoS (14),SLASLO (9),TaskOutcome (1),UserExperience (6)
+Brownout (3),xu_m_energy_nodate; xu_m_energy_nodate-1,m_xu_ibrownout_nodate,m_xu_ibrownout_nodate,,
+DesignTimeAnalysis (1),cortellessa_v_exploring_nodate,cortellessa_v_exploring_nodate,,,
+DesignTimeConstraints (1),,,agos_jawaddi_sn_analyzing_nodate,,
+MetadataDrivenIntegration (1),vitali_towards_nodate,vitali_towards_nodate,,,vitali_towards_nodate
+PlacementOptimization (5),e_ahvar_deca_nodate; saboor_a_containerized_nodate,saboor_a_containerized_nodate; yu_y_joint_nodate,saboor_a_containerized_nodate,,k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate
+QoSDrivenControl (3),,c_song_service_nodate; h_h_a_valera_draceo_nodate; n_toosi_greenfog_nodate,c_song_service_nodate; n_toosi_greenfog_nodate,,
+RuntimeAdaptation (7),vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,m_xu_ibrownout_nodate; vitali_towards_nodate,adeppady_m_dynamic_nodate; m_xu_ibrownout_nodate,,a_mokhtari_towards_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate
+RuntimeAutoscaling (3),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,
+RuntimeDeploymentManagement (4),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,gunasekaran_fifer_nodate,,
+RuntimeMonitoring (8),gunasekaran_fifer_nodate; saboor_a_containerized_nodate,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; saboor_a_containerized_nodate; valera_energy_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; saboor_a_containerized_nodate,,z_xiang_x-man_nodate
+RuntimePowerManagement (7),s_r_chaudhry_improved_nodate,antoniou_agile_nodate; c_song_service_nodate; h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,c_song_service_nodate; z_bellal_gas_nodate,,antoniou_agile_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate
+RuntimeScheduling (6),gunasekaran_fifer_nodate; xu_m_energy_nodate-1,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; valera_energy_nodate; y_huang_satedge_nodate,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,y_huang_satedge_nodate,

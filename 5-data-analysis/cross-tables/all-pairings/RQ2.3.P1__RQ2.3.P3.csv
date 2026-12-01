@@ -1,0 +1,10 @@
+RQ2.3.P1 \ RQ2.3.P3  (studies reporting both: 19 of 39),Coverage (2),CPUUtilization (1),Execution (1),LinkUtilization (1),Power (1),Request (8),Scenario (1),Time (7)
+Cost (1),,,,,,cortellessa_v_exploring_nodate,,
+DerivedScore (3),m_vitali_enriching_nodate; vitali_towards_nodate,xu_m_energy_nodate,,,,,,
+Energy (10),,xu_m_energy_nodate,,,,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; khairy_simr_nodate; n_schmitt_online_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,calagna_a_enabling_nodate; gunasekaran_fifer_nodate; i_f_model-driven_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate
+EnergyEfficiency (3),,,j_gedeon_microservice_nodate,,j_von_kistowski_teastore_nodate,j_von_kistowski_teastore_nodate; khairy_simr_nodate,,
+EnergyRate (2),,,,,,z_bellal_gas_nodate,,bhasi_kraken_nodate; z_bellal_gas_nodate
+Performance (4),,,,,j_von_kistowski_teastore_nodate,cortellessa_v_exploring_nodate; j_von_kistowski_teastore_nodate; khairy_simr_nodate; z_bellal_gas_nodate,,z_bellal_gas_nodate
+Power (13),vitali_towards_nodate,xu_m_energy_nodate,j_gedeon_microservice_nodate,z_xiang_x-man_nodate,j_von_kistowski_teastore_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate,a_mokhtari_towards_nodate,calagna_a_enabling_nodate; i_f_model-driven_nodate; yu_y_joint_nodate
+Sustainability (2),,,,,,a_mokhtari_towards_nodate; n_toosi_greenfog_nodate,a_mokhtari_towards_nodate,
+Utilization (1),,,,,,,,gunasekaran_fifer_nodate

@@ -1,0 +1,14 @@
+RQ3.2.P4 \ RQ3.3.P3  (studies reporting both: 31 of 39),Addressed (29),Remaining (17),Unaddressed (4)
+AdaptivePolicy (10),a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; xu_m_energy_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,vitali_towards_nodate
+AutoscalingQoSControl (5),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,c_courageux-sudan_studying_nodate
+BrownoutOptionality (4),m_vitali_enriching_nodate; m_xu_ibrownout_nodate; vitali_towards_nodate,m_xu_ibrownout_nodate; xu_m_energy_nodate,m_vitali_enriching_nodate; vitali_towards_nodate
+ColdStartMitigation (5),adeppady_m_dynamic_nodate; g_h_prathama_green_nodate; gunasekaran_fifer_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,
+HardwareAcceleration (2),antoniou_agile_nodate; s_r_chaudhry_improved_nodate,,
+MigrationDuplication (1),valera_energy_nodate,valera_energy_nodate,
+OptimizationMultiObjective (4),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; y_huang_satedge_nodate; yu_y_joint_nodate,cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; yu_y_joint_nodate,
+PlacementColocationCaching (3),c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; j_gedeon_microservice_nodate,gunasekaran_fifer_nodate,c_courageux-sudan_studying_nodate
+ReconfigurationRedistribution (2),m_vitali_enriching_nodate; w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,m_vitali_enriching_nodate
+ReplicationScaling (2),i_f_model-driven_nodate,v_berry_is_nodate,
+RLBasedControl (3),k_afachao_efficient_nodate; n_toosi_greenfog_nodate; wang_l_energy-delay-aware_nodate,n_toosi_greenfog_nodate,
+Scheduling (8),bhasi_kraken_nodate; g_h_prathama_green_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; y_huang_satedge_nodate,gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; valera_energy_nodate,
+Tuning (4),calagna_a_enabling_nodate; i_f_model-driven_nodate; khairy_simr_nodate; m_s_floroiu_anomaly_nodate,khairy_simr_nodate; m_s_floroiu_anomaly_nodate,m_s_floroiu_anomaly_nodate

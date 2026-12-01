@@ -1,0 +1,7 @@
+RQ1.1.P2 \ RQ2.2.P4  (studies reporting both: 22 of 39),ClusterDatacenter (1),ContainerPod (2),Function (2),HardwareComponent (3),HostNode (16),Network (0),Request (4),Service (3),ThreadProcess (0)
+Analysis (1),,,j_a_larracoechea_radiance_nodate,,,,,j_a_larracoechea_radiance_nodate,
+Configuration (1),,,,,h_h_a_valera_draceo_nodate,,,h_h_a_valera_draceo_nodate,
+Deployment (4),,,,s_r_chaudhry_improved_nodate,e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; j_von_kistowski_teastore_nodate; s_r_chaudhry_improved_nodate,,,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate,
+Design (3),,,j_a_larracoechea_radiance_nodate,,agos_jawaddi_sn_analyzing_nodate; j_von_kistowski_teastore_nodate,,,j_a_larracoechea_radiance_nodate,
+Development (1),,,,,,,a_mokhtari_towards_nodate,,
+Runtime (19),xu_m_energy_nodate-1,m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,n_schmitt_online_nodate,c_song_service_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; c_song_service_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,

@@ -1,0 +1,7 @@
+RQ1.1.P2 \ RQ2.3.P3  (studies reporting both: 14 of 39),Coverage (2),CPUUtilization (1),Execution (0),LinkUtilization (1),Power (1),Request (7),Scenario (1),Time (4)
+Analysis (0),,,,,,,,
+Configuration (0),,,,,,,,
+Deployment (2),m_vitali_enriching_nodate,,,,j_von_kistowski_teastore_nodate,j_von_kistowski_teastore_nodate,,
+Design (4),m_vitali_enriching_nodate; vitali_towards_nodate,,,,j_von_kistowski_teastore_nodate,cortellessa_v_exploring_nodate; j_von_kistowski_teastore_nodate,,
+Development (2),m_vitali_enriching_nodate,,,,,a_mokhtari_towards_nodate,a_mokhtari_towards_nodate,
+Runtime (13),m_vitali_enriching_nodate; vitali_towards_nodate,xu_m_energy_nodate,,z_xiang_x-man_nodate,j_von_kistowski_teastore_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate

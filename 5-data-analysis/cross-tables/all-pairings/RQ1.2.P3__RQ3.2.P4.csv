@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ3.2.P4  (studies reporting both: 21 of 39),AdaptivePolicy (5),AutoscalingQoSControl (2),BrownoutOptionality (4),ColdStartMitigation (3),HardwareAcceleration (2),MigrationDuplication (1),OptimizationMultiObjective (4),PlacementColocationCaching (2),ReconfigurationRedistribution (1),ReplicationScaling (1),RLBasedControl (2),Scheduling (6),Tuning (3)
+CommunicationOverhead (11),wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate,,j_gedeon_microservice_nodate,antoniou_agile_nodate,valera_energy_nodate,e_ahvar_deca_nodate; y_huang_satedge_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate,,,k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate,valera_energy_nodate; y_huang_satedge_nodate,calagna_a_enabling_nodate
+DependencyCascade (4),xu_m_energy_nodate,,m_xu_ibrownout_nodate; xu_m_energy_nodate,,,,,,,,k_afachao_efficient_nodate,bhasi_kraken_nodate; m_xu_ibrownout_nodate,
+PlacementDependency (4),,c_courageux-sudan_studying_nodate,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,e_ahvar_deca_nodate,c_courageux-sudan_studying_nodate,,,k_afachao_efficient_nodate,s_r_chaudhry_improved_nodate,
+Reconfiguration (1),,,,,,,,,w_villegas-ch_adaptive_nodate,,,,
+RedundancyReplication (3),,c_courageux-sudan_studying_nodate,,,,,,c_courageux-sudan_studying_nodate,,i_f_model-driven_nodate,,,calagna_a_enabling_nodate; i_f_model-driven_nodate
+RequestBatching (1),,,,,,,,,,,,khairy_simr_nodate,khairy_simr_nodate
+ServiceDeactivation (4),vitali_towards_nodate; xu_m_energy_nodate,,m_xu_ibrownout_nodate; vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,,,xu_m_energy_nodate-1,,,,,m_xu_ibrownout_nodate,
+SharedResourceContention (1),,,,,,valera_energy_nodate,,,,,,valera_energy_nodate,
+StartUpBehavior (3),adeppady_m_dynamic_nodate,adeppady_m_dynamic_nodate,,adeppady_m_dynamic_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,j_gedeon_microservice_nodate,,,,s_r_chaudhry_improved_nodate,

@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ1.2.P3  (studies reporting both: 21 of 39),CommunicationOverhead (9),DependencyCascade (4),PlacementDependency (4),Reconfiguration (1),RedundancyReplication (1),RequestBatching (0),ServiceDeactivation (4),SharedResourceContention (3),StartUpBehavior (2)
+Brownout (3),,m_xu_ibrownout_nodate; xu_m_energy_nodate,,,,,m_xu_ibrownout_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,
+DesignTimeAnalysis (1),,,,,i_f_model-driven_nodate,,,,
+DesignTimeConstraints (0),,,,,,,,,
+MetadataDrivenIntegration (1),,,,,,,vitali_towards_nodate,,
+PlacementOptimization (4),e_ahvar_deca_nodate; k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate; yu_y_joint_nodate,k_afachao_efficient_nodate,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,,,,,
+QoSDrivenControl (1),h_h_a_valera_draceo_nodate,,,,,,,,
+RuntimeAdaptation (7),wang_l_energy-delay-aware_nodate,m_xu_ibrownout_nodate; xu_m_energy_nodate,,w_villegas-ch_adaptive_nodate,,,m_xu_ibrownout_nodate; vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,adeppady_m_dynamic_nodate
+RuntimeAutoscaling (1),,bhasi_kraken_nodate,,,,,,,
+RuntimeDeploymentManagement (4),h_h_a_valera_draceo_nodate; valera_energy_nodate,,j_von_kistowski_teastore_nodate; s_r_chaudhry_improved_nodate,,,,,valera_energy_nodate,s_r_chaudhry_improved_nodate
+RuntimeMonitoring (10),h_h_a_valera_draceo_nodate; valera_energy_nodate; z_xiang_x-man_nodate,bhasi_kraken_nodate; m_xu_ibrownout_nodate,j_von_kistowski_teastore_nodate,w_villegas-ch_adaptive_nodate,,,m_xu_ibrownout_nodate,brondolin_black-box_nodate; dinga_empirical_nodate; valera_energy_nodate,adeppady_m_dynamic_nodate
+RuntimePowerManagement (5),antoniou_agile_nodate; h_h_a_valera_draceo_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate,,s_r_chaudhry_improved_nodate,,,,,,s_r_chaudhry_improved_nodate
+RuntimeScheduling (5),h_h_a_valera_draceo_nodate; valera_energy_nodate; y_huang_satedge_nodate,,,,,,xu_m_energy_nodate-1,valera_energy_nodate,adeppady_m_dynamic_nodate

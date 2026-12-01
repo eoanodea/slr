@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ3.3.P4  (studies reporting both: 21 of 39),ApplicationDesignChange (2),BrownoutOptionality (1),HardwareRedesign (1),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (5),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (1)
+Brownout (1),,m_xu_ibrownout_nodate,,,,,,,,m_xu_ibrownout_nodate,,,
+DesignTimeAnalysis (3),,,,,cortellessa_v_exploring_nodate; i_f_model-driven_nodate,j_a_larracoechea_radiance_nodate,,,,,,j_a_larracoechea_radiance_nodate,j_a_larracoechea_radiance_nodate
+DesignTimeConstraints (0),,,,,,,,,,,,,
+MetadataDrivenIntegration (2),m_vitali_enriching_nodate,,,,,m_vitali_enriching_nodate,,,,,,vitali_towards_nodate,
+PlacementOptimization (2),,,,,,,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,,,,,
+QoSDrivenControl (2),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,c_song_service_nodate,,,,,
+RuntimeAdaptation (5),m_vitali_enriching_nodate,m_xu_ibrownout_nodate,,a_mokhtari_towards_nodate,,m_vitali_enriching_nodate,,,adeppady_m_dynamic_nodate,m_xu_ibrownout_nodate,a_mokhtari_towards_nodate,vitali_towards_nodate,
+RuntimeAutoscaling (3),,,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,,,
+RuntimeDeploymentManagement (2),,,,gunasekaran_fifer_nodate,,,,,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+RuntimeMonitoring (7),,m_xu_ibrownout_nodate,,gunasekaran_fifer_nodate,,brondolin_black-box_nodate; n_schmitt_online_nodate; z_xiang_x-man_nodate,,z_xiang_x-man_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,,,
+RuntimePowerManagement (5),z_bellal_gas_nodate,,antoniou_agile_nodate,,,z_xiang_x-man_nodate,,c_song_service_nodate; z_xiang_x-man_nodate,,,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
+RuntimeScheduling (3),,,,gunasekaran_fifer_nodate,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; y_huang_satedge_nodate,,,

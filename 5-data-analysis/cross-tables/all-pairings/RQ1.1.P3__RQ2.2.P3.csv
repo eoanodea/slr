@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ2.2.P3  (studies reporting both: 21 of 39),Comparison (1),ComponentBreakdown (2),EnergyGranularity (9),PatternDetection (2),PerformanceQoS (3),SecurityMetrics (1),Sustainability (1),TotalEnergy (8),TrendCorrelation (3),ValidationVerification (1)
+Brownout (2),,,,,xu_m_energy_nodate-1,,,m_xu_ibrownout_nodate; xu_m_energy_nodate-1,,
+DesignTimeAnalysis (1),,,,j_a_larracoechea_radiance_nodate,,,j_a_larracoechea_radiance_nodate,,,
+DesignTimeConstraints (1),,,,,,,,,,agos_jawaddi_sn_analyzing_nodate
+MetadataDrivenIntegration (0),,,,,,,,,,
+PlacementOptimization (1),,,k_afachao_efficient_nodate,,,,,,,
+QoSDrivenControl (3),,,h_h_a_valera_draceo_nodate,,,,,h_h_a_valera_draceo_nodate; n_toosi_greenfog_nodate,c_song_service_nodate,
+RuntimeAdaptation (5),,,a_mokhtari_towards_nodate,,w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,w_villegas-ch_adaptive_nodate,,adeppady_m_dynamic_nodate; m_xu_ibrownout_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,,
+RuntimeAutoscaling (3),,,,,,,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,g_h_prathama_green_nodate,
+RuntimeDeploymentManagement (4),s_r_chaudhry_improved_nodate,,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,,,,,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate,s_r_chaudhry_improved_nodate,
+RuntimeMonitoring (12),,m_s_floroiu_anomaly_nodate; z_xiang_x-man_nodate,brondolin_black-box_nodate; h_h_a_valera_draceo_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate; valera_energy_nodate,m_s_floroiu_anomaly_nodate,brondolin_black-box_nodate; w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,adeppady_m_dynamic_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; w_villegas-ch_adaptive_nodate,g_h_prathama_green_nodate,
+RuntimePowerManagement (5),s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,,,,h_h_a_valera_draceo_nodate,c_song_service_nodate; s_r_chaudhry_improved_nodate,
+RuntimeScheduling (5),,,h_h_a_valera_draceo_nodate; valera_energy_nodate,,xu_m_energy_nodate-1,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; xu_m_energy_nodate-1,,

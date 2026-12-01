@@ -1,0 +1,9 @@
+RQ2.2.P1 \ RQ2.2.P4  (studies reporting both: 32 of 39),ClusterDatacenter (1),ContainerPod (4),Function (2),HardwareComponent (5),HostNode (22),Network (1),Request (5),Service (4),ThreadProcess (1)
+BenchmarkGenerator (2),,,,c_song_service_nodate,c_song_service_nodate,,z_bellal_gas_nodate,,
+EnergyEstimationTool (3),,calagna_a_enabling_nodate,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,a_mokhtari_towards_nodate,s_r_chaudhry_improved_nodate,
+EnergyMeter (13),,m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,n_schmitt_online_nodate,antoniou_agile_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,bhasi_kraken_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; v_berry_is_nodate,,n_toosi_greenfog_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
+Framework (1),,,,,w_villegas-ch_adaptive_nodate,,,,
+ModelChecker (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,,
+MonitoringPlatform (6),,brondolin_black-box_nodate; calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate,n_schmitt_online_nodate,,brondolin_black-box_nodate,,a_mokhtari_towards_nodate,g_h_prathama_green_nodate,brondolin_black-box_nodate
+OSAPI (1),,,,,j_gedeon_microservice_nodate,,,,
+Simulator (12),xu_m_energy_nodate-1,,j_a_larracoechea_radiance_nodate,khairy_simr_nodate,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; k_afachao_efficient_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1; yu_y_joint_nodate,c_courageux-sudan_studying_nodate,adeppady_m_dynamic_nodate; khairy_simr_nodate,h_h_a_valera_draceo_nodate; j_a_larracoechea_radiance_nodate,

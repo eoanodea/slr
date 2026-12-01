@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ2.3.P4  (studies reporting both: 12 of 39),Cost (2),QoS (10),SLASLO (7),TaskOutcome (0),UserExperience (2)
+AgentBased (2),,c_song_service_nodate; z_bellal_gas_nodate,c_song_service_nodate; z_bellal_gas_nodate,,
+ContainerOrchestrated (0),,,,,
+ExternalDevice (1),,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+ExternalService (1),,m_xu_ibrownout_nodate,m_xu_ibrownout_nodate,,
+ExternalTool (5),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate,,z_xiang_x-man_nodate
+LocalApplication (2),,h_h_a_valera_draceo_nodate; khairy_simr_nodate,khairy_simr_nodate,,
+RemoteAPI (1),,valera_energy_nodate,,,
+SystemIntegrated (2),,j_gedeon_microservice_nodate; khairy_simr_nodate,khairy_simr_nodate,,j_gedeon_microservice_nodate

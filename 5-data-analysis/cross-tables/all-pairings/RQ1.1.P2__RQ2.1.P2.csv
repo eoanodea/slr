@@ -1,0 +1,7 @@
+RQ1.1.P2 \ RQ2.1.P2  (studies reporting both: 25 of 39),AnalyticalPowerModel (14),FormalStochasticModel (1),HardwareInterface (6),MicroarchitecturalModel (1),PhysicalPowerMeter (3),RegressionModel (2),SoftwareEstimator (3),UtilisationProxy (0)
+Analysis (0),,,,,,,,
+Configuration (1),h_h_a_valera_draceo_nodate,,,,,,,
+Deployment (5),e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; wang_l_energy-delay-aware_nodate,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,j_von_kistowski_teastore_nodate,,s_r_chaudhry_improved_nodate,
+Design (3),agos_jawaddi_sn_analyzing_nodate; cortellessa_v_exploring_nodate,agos_jawaddi_sn_analyzing_nodate,,,j_von_kistowski_teastore_nodate,,,
+Development (1),,,,,,,a_mokhtari_towards_nodate,
+Runtime (22),adeppady_m_dynamic_nodate; e_ahvar_deca_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; saboor_a_containerized_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; wang_l_energy-delay-aware_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1; y_huang_satedge_nodate,,bhasi_kraken_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate,j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate,n_schmitt_online_nodate; n_toosi_greenfog_nodate,a_mokhtari_towards_nodate; m_s_floroiu_anomaly_nodate; s_r_chaudhry_improved_nodate,

@@ -1,0 +1,244 @@
+parameter,value,label
+RQ1.1.P1,Runtime,Runtime
+RQ1.1.P1,Deployment,Deployment
+RQ1.1.P1,Design,Design
+RQ1.1.P1,Development,Development
+RQ1.1.P1,Maintenance,Maintenance
+RQ1.1.P2,Runtime,Runtime
+RQ1.1.P2,Deployment,Deployment
+RQ1.1.P2,Design,Design
+RQ1.1.P2,Development,Development
+RQ1.1.P2,Analysis,Analysis
+RQ1.1.P2,Configuration,Configuration
+RQ1.1.P3,RuntimeMonitoring,Runtime Monitoring
+RQ1.1.P3,RuntimeAdaptation,Runtime Adaptation
+RQ1.1.P3,RuntimePowerManagement,Runtime Power Management
+RQ1.1.P3,RuntimeScheduling,Runtime Scheduling
+RQ1.1.P3,PlacementOptimization,Placement Optimization
+RQ1.1.P3,RuntimeDeploymentManagement,Runtime Deployment Management
+RQ1.1.P3,RuntimeAutoscaling,Runtime Autoscaling
+RQ1.1.P3,Brownout,Brownout
+RQ1.1.P3,DesignTimeAnalysis,Design-Time Analysis
+RQ1.1.P3,QoSDrivenControl,QoS-Driven Control
+RQ1.1.P3,MetadataDrivenIntegration,Metadata-Driven Integration
+RQ1.1.P3,DesignTimeConstraints,Design-Time Constraints
+RQ1.2.P1,Service,Service
+RQ1.2.P1,HostNode,Host/Node
+RQ1.2.P1,ContainerPod,Container/Pod
+RQ1.2.P1,HardwareResource,Hardware Resource
+RQ1.2.P1,NetworkElement,Network Element
+RQ1.2.P1,PlatformComponent,Platform Component
+RQ1.2.P2,CPU,CPU
+RQ1.2.P2,IdlePower,Idle Power
+RQ1.2.P2,Memory,Memory
+RQ1.2.P2,Network,Network
+RQ1.2.P2,Storage,Storage
+RQ1.2.P2,Device,Device
+RQ1.2.P2,Server,Server
+RQ1.2.P2,Computation,Computation
+RQ1.2.P2,MaxPower,Maximum Power
+RQ1.2.P2,FPGA,FPGA
+RQ1.2.P3,CommunicationOverhead,Communication Overhead
+RQ1.2.P3,PlacementDependency,Placement Dependency
+RQ1.2.P3,DependencyCascade,Dependency Cascade
+RQ1.2.P3,ServiceDeactivation,Service Deactivation
+RQ1.2.P3,RedundancyReplication,Redundancy/Replication
+RQ1.2.P3,SharedResourceContention,Shared Resource Contention
+RQ1.2.P3,StartUpBehavior,Start-up Behaviour
+RQ1.2.P3,Reconfiguration,Reconfiguration
+RQ1.2.P3,RequestBatching,Request Batching
+RQ2.1.P1,HostNode,Host/Node
+RQ2.1.P1,HardwareComponent,Hardware Component
+RQ2.1.P1,ContainerPod,Container/Pod
+RQ2.1.P1,Request,Request
+RQ2.1.P1,Service,Service
+RQ2.1.P1,ClusterDatacenter,Cluster/Data Centre
+RQ2.1.P1,ApplicationSystem,Application/System
+RQ2.1.P1,Network,Network
+RQ2.1.P1,Function,Function
+RQ2.1.P1,ThreadProcess,Thread/Process
+RQ2.1.P2,AnalyticalPowerModel,Analytical Power Model
+RQ2.1.P2,HardwareInterface,Hardware Interface (e.g. RAPL)
+RQ2.1.P2,PhysicalPowerMeter,Physical Power Meter
+RQ2.1.P2,SoftwareEstimator,Software Estimator
+RQ2.1.P2,FormalStochasticModel,Formal Stochastic Model
+RQ2.1.P2,MicroarchitecturalModel,Microarchitectural Model
+RQ2.1.P2,RegressionModel,Regression Model
+RQ2.1.P2,UtilisationProxy,Utilisation Proxy
+RQ2.1.P3,Simulation,Simulation
+RQ2.1.P3,Monitoring,Monitoring
+RQ2.1.P3,Sampling,Sampling
+RQ2.1.P3,TracingProfiling,Tracing/Profiling
+RQ2.1.P3,APICounterReadout,API Counter Readout
+RQ2.1.P3,APIReading,API Reading
+RQ2.1.P3,Logging,Logging
+RQ2.1.P4,Benchmarking,Benchmarking
+RQ2.1.P4,EnergyModeling,Energy Modelling
+RQ2.1.P4,ExternalTool,External Tool
+RQ2.1.P4,Simulation,Simulation
+RQ2.1.P4,RuntimeMonitoring,Runtime Monitoring
+RQ2.1.P4,ExternalPowerMeter,External Power Meter
+RQ2.1.P4,SystemFramework,System Framework
+RQ2.1.P4,CodeInstrumentation,Code Instrumentation
+RQ2.1.P4,PrototypeDeployment,Prototype Deployment
+RQ2.2.P1,EnergyMeter,Energy Meter
+RQ2.2.P1,Simulator,Simulator
+RQ2.2.P1,MonitoringPlatform,Monitoring Platform
+RQ2.2.P1,EnergyEstimationTool,Energy Estimation Tool
+RQ2.2.P1,BenchmarkGenerator,Benchmark Generator
+RQ2.2.P1,ModelChecker,Model Checker
+RQ2.2.P1,Framework,Framework
+RQ2.2.P1,OSAPI,OS API
+RQ2.2.P2,ExternalTool,External Tool
+RQ2.2.P2,AgentBased,Agent-Based
+RQ2.2.P2,SystemIntegrated,System Integrated
+RQ2.2.P2,ExternalDevice,External Device
+RQ2.2.P2,ExternalService,External Service
+RQ2.2.P2,LocalApplication,Local Application
+RQ2.2.P2,ContainerOrchestrated,Container Orchestrated
+RQ2.2.P2,RemoteAPI,Remote API
+RQ2.2.P3,EnergyGranularity,Energy Granularity
+RQ2.2.P3,TotalEnergy,Total Energy
+RQ2.2.P3,ComponentBreakdown,Component Breakdown
+RQ2.2.P3,PerformanceQoS,Performance/QoS
+RQ2.2.P3,TrendCorrelation,Trend Correlation
+RQ2.2.P3,Comparison,Comparison
+RQ2.2.P3,PatternDetection,Pattern Detection
+RQ2.2.P3,SecurityMetrics,Security Metrics
+RQ2.2.P3,Sustainability,Sustainability
+RQ2.2.P3,ValidationVerification,Validation/Verification
+RQ2.2.P4,HostNode,Host/Node
+RQ2.2.P4,HardwareComponent,Hardware Component
+RQ2.2.P4,Request,Request
+RQ2.2.P4,ContainerPod,Container/Pod
+RQ2.2.P4,Service,Service
+RQ2.2.P4,Function,Function
+RQ2.2.P4,ClusterDatacenter,Cluster/Data Centre
+RQ2.2.P4,Network,Network
+RQ2.2.P4,ThreadProcess,Thread/Process
+RQ2.3.P1,Energy,Energy
+RQ2.3.P1,Power,Power
+RQ2.3.P1,EnergyEfficiency,Energy Efficiency
+RQ2.3.P1,Performance,Performance
+RQ2.3.P1,Sustainability,Sustainability
+RQ2.3.P1,DerivedScore,Derived Score
+RQ2.3.P1,Cost,Cost
+RQ2.3.P1,Utilization,Utilisation
+RQ2.3.P1,EnergyRate,Energy Rate
+RQ2.3.P2,Infrastructure,Infrastructure
+RQ2.3.P2,ApplicationSystem,Application/System
+RQ2.3.P2,Service,Service
+RQ2.3.P2,ContainerPod,Container/Pod
+RQ2.3.P2,Network,Network
+RQ2.3.P3,Request,Request
+RQ2.3.P3,Time,Time
+RQ2.3.P3,Coverage,Coverage
+RQ2.3.P3,CPUUtilization,CPU Utilisation
+RQ2.3.P3,Execution,Execution
+RQ2.3.P3,LinkUtilization,Link Utilisation
+RQ2.3.P3,Power,Power
+RQ2.3.P3,Scenario,Scenario
+RQ2.3.P4,QoS,QoS
+RQ2.3.P4,SLASLO,SLA/SLO
+RQ2.3.P4,Cost,Cost
+RQ2.3.P4,UserExperience,User Experience
+RQ2.3.P4,TaskOutcome,Task Outcome
+RQ3.1.P1,SchedulingResourceOptimization,Scheduling/Resource Optimisation
+RQ3.1.P1,PlacementMigration,Placement/Migration
+RQ3.1.P1,AutoscalingQoSControl,Autoscaling/QoS Control
+RQ3.1.P1,BrownoutDeactivation,Brownout/Deactivation
+RQ3.1.P1,PowerManagementDVFS,Power Management (DVFS)
+RQ3.1.P1,RefactoringRearchitecting,Refactoring/Re-architecting
+RQ3.1.P1,OrchestrationProvisioning,Orchestration/Provisioning
+RQ3.1.P1,SustainabilityByDesign,Sustainability by Design
+RQ3.1.P1,ServerlessAdoption,Serverless Adoption
+RQ3.1.P1,HardwareRedesign,Hardware Redesign
+RQ3.1.P1,Offloading,Offloading
+RQ3.1.P1,RedundancyDuplication,Redundancy/Duplication
+RQ3.1.P1,WorkloadBatchingComputeOptimization,Workload Batching/Compute Optimisation
+RQ3.1.P1,CommunicationReconfiguration,Communication Reconfiguration
+RQ3.1.P2,Scheduling,Scheduling
+RQ3.1.P2,Autoscaling,Autoscaling
+RQ3.1.P2,PlacementDeployment,Placement/Deployment
+RQ3.1.P2,WorkloadManagement,Workload Management
+RQ3.1.P2,Orchestration,Orchestration
+RQ3.1.P2,PowerManagement,Power Management
+RQ3.1.P2,RedundancyReplication,Redundancy/Replication
+RQ3.1.P2,SustainabilityAwareDeployment,Sustainability-Aware Deployment
+RQ3.1.P2,WorkloadBatching,Workload Batching
+RQ3.1.P2,CodeOptimization,Code Optimisation
+RQ3.1.P2,SecurityAdaptation,Security Adaptation
+RQ3.1.P3,OrchestrationPlatform,Orchestration Platform
+RQ3.1.P3,ContainerRuntime,Container Runtime
+RQ3.1.P3,Simulator,Simulator
+RQ3.1.P3,HardwarePlatform,Hardware Platform
+RQ3.1.P3,MLFramework,ML Framework
+RQ3.1.P3,NetworkingTech,Networking Technology
+RQ3.1.P3,OtherSoftware,Other Software
+RQ3.1.P3,ServerlessPlatform,Serverless Platform
+RQ3.1.P3,CloudPlatform,Cloud Platform
+RQ3.1.P3,OptimizationModeling,Optimisation Modelling
+RQ3.1.P3,DataStore,Data Store
+RQ3.1.P3,EdgeIoTFramework,Edge/IoT Framework
+RQ3.1.P3,ServiceMesh,Service Mesh
+RQ3.2.P1,Performance,Performance
+RQ3.2.P1,QoSSLA,QoS/SLA
+RQ3.2.P1,Cost,Cost
+RQ3.2.P1,ReliabilityAvailability,Reliability/Availability
+RQ3.2.P1,UserExperience,User Experience
+RQ3.2.P1,ResourceUtilization,Resource Utilisation
+RQ3.2.P1,Sustainability,Sustainability
+RQ3.2.P1,Consistency,Consistency
+RQ3.2.P1,OutputQuality,Output Quality
+RQ3.2.P1,Scalability,Scalability
+RQ3.2.P1,Security,Security
+RQ3.2.P2,Competing,Competing
+RQ3.2.P2,Complementary,Complementary
+RQ3.2.P2,ContextDependent,Context-Dependent
+RQ3.2.P4,AdaptivePolicy,Adaptive Policy
+RQ3.2.P4,Scheduling,Scheduling
+RQ3.2.P4,AutoscalingQoSControl,Autoscaling/QoS Control
+RQ3.2.P4,BrownoutOptionality,Brownout/Optionality
+RQ3.2.P4,ColdStartMitigation,Cold-Start Mitigation
+RQ3.2.P4,OptimizationMultiObjective,Multi-Objective Optimisation
+RQ3.2.P4,Tuning,Tuning
+RQ3.2.P4,PlacementColocationCaching,Placement/Co-location/Caching
+RQ3.2.P4,RLBasedControl,RL-Based Control
+RQ3.2.P4,HardwareAcceleration,Hardware Acceleration
+RQ3.2.P4,ReconfigurationRedistribution,Reconfiguration/Redistribution
+RQ3.2.P4,ReplicationScaling,Replication Scaling
+RQ3.2.P4,MigrationDuplication,Migration/Duplication
+RQ3.3.P1,EvaluationValidity,Evaluation Validity
+RQ3.3.P1,ResourceOrchestration,Resource Orchestration
+RQ3.3.P1,Measurement,Measurement
+RQ3.3.P1,PredictabilityControl,Predictability/Control
+RQ3.3.P1,DeploymentOperational,Deployment/Operational
+RQ3.3.P1,Organisational,Organisational
+RQ3.3.P1,Tooling,Tooling
+RQ3.3.P1,DataAvailability,Data Availability
+RQ3.3.P1,PerformanceInterference,Performance Interference
+RQ3.3.P1,Programmability,Programmability
+RQ3.3.P1,ResourceHeterogeneity,Resource Heterogeneity
+RQ3.3.P2,Operation,Operation
+RQ3.3.P2,Design,Design
+RQ3.3.P2,Implementation,Implementation
+RQ3.3.P2,Evaluation,Evaluation
+RQ3.3.P2,Deployment,Deployment
+RQ3.3.P2,Planning,Planning
+RQ3.3.P2,Production,Production
+RQ3.3.P3,Addressed,Addressed
+RQ3.3.P3,Remaining,Remaining
+RQ3.3.P3,Unaddressed,Unaddressed
+RQ3.3.P4,MonitoringInstrumentation,Monitoring/Instrumentation
+RQ3.3.P4,ApplicationDesignChange,Application Design Change
+RQ3.3.P4,ToolingEnhancement,Tooling Enhancement
+RQ3.3.P4,LearningBasedControl,Learning-Based Control
+RQ3.3.P4,ModelBasedOptimization,Model-Based Optimisation
+RQ3.3.P4,ProvisioningOrchestration,Provisioning/Orchestration
+RQ3.3.P4,SchedulingOptimization,Scheduling Optimization
+RQ3.3.P4,TestingBenchmarking,Testing/Benchmarking
+RQ3.3.P4,HardwareRedesign,Hardware Redesign
+RQ3.3.P4,PlacementOptimization,Placement Optimization
+RQ3.3.P4,PowerManagement,Power Management
+RQ3.3.P4,BrownoutOptionality,Brownout/Optionality
+RQ3.3.P4,TrainingGuidelines,Training/Guidelines

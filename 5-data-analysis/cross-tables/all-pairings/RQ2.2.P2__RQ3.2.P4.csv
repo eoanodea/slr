@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ3.2.P4  (studies reporting both: 14 of 39),AdaptivePolicy (5),AutoscalingQoSControl (3),BrownoutOptionality (1),ColdStartMitigation (3),HardwareAcceleration (1),MigrationDuplication (1),OptimizationMultiObjective (0),PlacementColocationCaching (2),ReconfigurationRedistribution (1),ReplicationScaling (1),RLBasedControl (1),Scheduling (5),Tuning (2)
+AgentBased (3),c_song_service_nodate; z_bellal_gas_nodate,,,,,,,,,,,,m_s_floroiu_anomaly_nodate
+ContainerOrchestrated (1),,,,,,,,,w_villegas-ch_adaptive_nodate,,,,
+ExternalDevice (2),,n_toosi_greenfog_nodate,,,,,,,,v_berry_is_nodate,n_toosi_greenfog_nodate,,
+ExternalService (1),,,m_xu_ibrownout_nodate,,,,,,,,,m_xu_ibrownout_nodate,
+ExternalTool (5),agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; z_xiang_x-man_nodate,agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate,,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,valera_energy_nodate,,gunasekaran_fifer_nodate,,,,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,
+LocalApplication (1),,,,,,,,,,,,khairy_simr_nodate,khairy_simr_nodate
+RemoteAPI (1),,,,,,valera_energy_nodate,,,,,,valera_energy_nodate,
+SystemIntegrated (3),,,,j_gedeon_microservice_nodate,,,,j_gedeon_microservice_nodate,w_villegas-ch_adaptive_nodate,,,khairy_simr_nodate,khairy_simr_nodate

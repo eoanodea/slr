@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ2.3.P3  (studies reporting both: 8 of 39),Coverage (0),CPUUtilization (0),Execution (1),LinkUtilization (1),Power (0),Request (4),Scenario (0),Time (3)
+AgentBased (2),,,,,,z_bellal_gas_nodate,,m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate
+ContainerOrchestrated (0),,,,,,,,
+ExternalDevice (1),,,,,,n_toosi_greenfog_nodate,,
+ExternalService (1),,,,,,n_schmitt_online_nodate,,
+ExternalTool (2),,,,z_xiang_x-man_nodate,,,,gunasekaran_fifer_nodate
+LocalApplication (1),,,,,,khairy_simr_nodate,,
+RemoteAPI (0),,,,,,,,
+SystemIntegrated (2),,,j_gedeon_microservice_nodate,,,khairy_simr_nodate,,

@@ -1,0 +1,10 @@
+RQ2.2.P4 \ RQ2.3.P4  (studies reporting both: 22 of 39),Cost (5),QoS (12),SLASLO (9),TaskOutcome (0),UserExperience (6)
+ClusterDatacenter (1),xu_m_energy_nodate-1,,,,
+ContainerPod (1),,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+Function (0),,,,,
+HardwareComponent (5),s_r_chaudhry_improved_nodate,antoniou_agile_nodate; c_song_service_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate,c_song_service_nodate; khairy_simr_nodate,,antoniou_agile_nodate; z_xiang_x-man_nodate
+HostNode (17),e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,c_song_service_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,,c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate
+Network (1),,,,,c_courageux-sudan_studying_nodate
+Request (5),,khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate
+Service (2),s_r_chaudhry_improved_nodate,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate,,,
+ThreadProcess (0),,,,,

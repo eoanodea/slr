@@ -1,0 +1,9 @@
+RQ2.3.P3 \ RQ3.3.P1  (studies reporting both: 19 of 39),DataAvailability (2),DeploymentOperational (2),EvaluationValidity (7),Measurement (7),Organisational (2),PerformanceInterference (1),PredictabilityControl (4),Programmability (1),ResourceHeterogeneity (0),ResourceOrchestration (5),Tooling (2)
+Coverage (2),vitali_towards_nodate,,,m_vitali_enriching_nodate,m_vitali_enriching_nodate; vitali_towards_nodate,,,,,,
+CPUUtilization (1),,,xu_m_energy_nodate,,,,,,,,
+Execution (1),,,,,,,,,,j_gedeon_microservice_nodate,
+LinkUtilization (1),,z_xiang_x-man_nodate,,z_xiang_x-man_nodate,,,,,,,
+Power (1),,,,,,,j_von_kistowski_teastore_nodate,,,,j_von_kistowski_teastore_nodate
+Request (8),,z_bellal_gas_nodate,a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; n_schmitt_online_nodate,a_mokhtari_towards_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate,,z_bellal_gas_nodate,adeppady_m_dynamic_nodate; j_von_kistowski_teastore_nodate; n_toosi_greenfog_nodate,khairy_simr_nodate,,cortellessa_v_exploring_nodate,j_von_kistowski_teastore_nodate
+Scenario (1),,,a_mokhtari_towards_nodate,a_mokhtari_towards_nodate,,,,,,,
+Time (7),calagna_a_enabling_nodate,z_bellal_gas_nodate,m_s_floroiu_anomaly_nodate; yu_y_joint_nodate,i_f_model-driven_nodate; m_s_floroiu_anomaly_nodate,,z_bellal_gas_nodate,gunasekaran_fifer_nodate,,,bhasi_kraken_nodate; gunasekaran_fifer_nodate; yu_y_joint_nodate,m_s_floroiu_anomaly_nodate

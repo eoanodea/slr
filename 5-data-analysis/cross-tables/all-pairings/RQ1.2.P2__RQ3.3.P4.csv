@@ -1,0 +1,11 @@
+RQ1.2.P2 \ RQ3.3.P4  (studies reporting both: 22 of 39),ApplicationDesignChange (3),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (2),ModelBasedOptimization (3),MonitoringInstrumentation (4),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (2),SchedulingOptimization (2),TestingBenchmarking (3),ToolingEnhancement (4),TrainingGuidelines (1)
+Computation (3),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,bhasi_kraken_nodate,,,vitali_towards_nodate,
+CPU (17),calagna_a_enabling_nodate; khairy_simr_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,antoniou_agile_nodate; khairy_simr_nodate,a_mokhtari_towards_nodate,cortellessa_v_exploring_nodate,brondolin_black-box_nodate; j_a_larracoechea_radiance_nodate; n_schmitt_online_nodate; z_xiang_x-man_nodate,e_ahvar_deca_nodate,c_song_service_nodate; z_xiang_x-man_nodate,adeppady_m_dynamic_nodate,m_xu_ibrownout_nodate; y_huang_satedge_nodate,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,c_courageux-sudan_studying_nodate; j_a_larracoechea_radiance_nodate; s_r_chaudhry_improved_nodate,j_a_larracoechea_radiance_nodate
+Device (3),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,k_afachao_efficient_nodate,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+FPGA (1),,,,,,,,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+IdlePower (7),calagna_a_enabling_nodate,m_xu_ibrownout_nodate,antoniou_agile_nodate,,cortellessa_v_exploring_nodate,,e_ahvar_deca_nodate,,adeppady_m_dynamic_nodate,m_xu_ibrownout_nodate,,c_courageux-sudan_studying_nodate,
+MaxPower (1),,,,,cortellessa_v_exploring_nodate,,,,,,,,
+Memory (5),khairy_simr_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,,,j_a_larracoechea_radiance_nodate; n_schmitt_online_nodate,,,bhasi_kraken_nodate,,z_bellal_gas_nodate,j_a_larracoechea_radiance_nodate,j_a_larracoechea_radiance_nodate
+Network (4),,,,,,,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,,y_huang_satedge_nodate,,c_courageux-sudan_studying_nodate,
+Server (3),,,,n_toosi_greenfog_nodate,i_f_model-driven_nodate; n_toosi_greenfog_nodate,,,,adeppady_m_dynamic_nodate,,,,
+Storage (2),,,,,i_f_model-driven_nodate,n_schmitt_online_nodate,,,,,,,

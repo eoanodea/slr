@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.3.P3  (studies reporting both: 11 of 39),Coverage (1),CPUUtilization (1),Execution (1),LinkUtilization (1),Power (1),Request (3),Scenario (0),Time (4)
+CommunicationOverhead (4),,,j_gedeon_microservice_nodate,z_xiang_x-man_nodate,,,,calagna_a_enabling_nodate; yu_y_joint_nodate
+DependencyCascade (2),,xu_m_energy_nodate,,,,,,bhasi_kraken_nodate
+PlacementDependency (1),,,,,j_von_kistowski_teastore_nodate,j_von_kistowski_teastore_nodate,,
+Reconfiguration (0),,,,,,,,
+RedundancyReplication (2),,,,,,,,calagna_a_enabling_nodate; i_f_model-driven_nodate
+RequestBatching (1),,,,,,khairy_simr_nodate,,
+ServiceDeactivation (2),vitali_towards_nodate,xu_m_energy_nodate,,,,,,
+SharedResourceContention (0),,,,,,,,
+StartUpBehavior (2),,,j_gedeon_microservice_nodate,,,adeppady_m_dynamic_nodate,,

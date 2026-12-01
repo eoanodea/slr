@@ -1,0 +1,7 @@
+RQ1.1.P2 \ RQ2.2.P2  (studies reporting both: 13 of 39),AgentBased (3),ContainerOrchestrated (1),ExternalDevice (1),ExternalService (2),ExternalTool (5),LocalApplication (1),RemoteAPI (1),SystemIntegrated (1)
+Analysis (0),,,,,,,,
+Configuration (1),,,,,,h_h_a_valera_draceo_nodate,,
+Deployment (2),,,,,s_r_chaudhry_improved_nodate,h_h_a_valera_draceo_nodate,,
+Design (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,
+Development (0),,,,,,,,
+Runtime (11),c_song_service_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate,w_villegas-ch_adaptive_nodate,n_toosi_greenfog_nodate,m_xu_ibrownout_nodate; n_schmitt_online_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_xiang_x-man_nodate,,valera_energy_nodate,w_villegas-ch_adaptive_nodate

@@ -1,0 +1,243 @@
+parameter,paper id,parameter name,value,label,studies,studies reporting parameter,% of 39
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Runtime,Runtime,26,31,66.7
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Deployment,Deployment,10,31,25.6
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Design,Design,8,31,20.5
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Development,Development,3,31,7.7
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Maintenance,Maintenance,1,31,2.6
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Runtime,Runtime,24,28,61.5
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Deployment,Deployment,6,28,15.4
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Design,Design,6,28,15.4
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Development,Development,2,28,5.1
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Analysis,Analysis,1,28,2.6
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Configuration,Configuration,1,28,2.6
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeMonitoring,Runtime Monitoring,16,35,41.0
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeAdaptation,Runtime Adaptation,9,35,23.1
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimePowerManagement,Runtime Power Management,7,35,17.9
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeScheduling,Runtime Scheduling,6,35,15.4
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,PlacementOptimization,Placement Optimization,5,35,12.8
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeDeploymentManagement,Runtime Deployment Management,5,35,12.8
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeAutoscaling,Runtime Autoscaling,4,35,10.3
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,Brownout,Brownout,3,35,7.7
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,DesignTimeAnalysis,Design-Time Analysis,3,35,7.7
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,QoSDrivenControl,QoS-Driven Control,3,35,7.7
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,MetadataDrivenIntegration,Metadata-Driven Integration,2,35,5.1
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,DesignTimeConstraints,Design-Time Constraints,1,35,2.6
+RQ1.2.P1,RQ1.2.P1,Component Type,Service,Service,25,37,64.1
+RQ1.2.P1,RQ1.2.P1,Component Type,HostNode,Host/Node,20,37,51.3
+RQ1.2.P1,RQ1.2.P1,Component Type,ContainerPod,Container/Pod,17,37,43.6
+RQ1.2.P1,RQ1.2.P1,Component Type,HardwareResource,Hardware Resource,11,37,28.2
+RQ1.2.P1,RQ1.2.P1,Component Type,NetworkElement,Network Element,6,37,15.4
+RQ1.2.P1,RQ1.2.P1,Component Type,PlatformComponent,Platform Component,4,37,10.3
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,CPU,CPU,29,37,74.4
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,IdlePower,Idle Power,10,37,25.6
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Memory,Memory,10,37,25.6
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Network,Network,10,37,25.6
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Storage,Storage,6,37,15.4
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Device,Device,5,37,12.8
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Server,Server,5,37,12.8
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Computation,Computation,4,37,10.3
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,MaxPower,Maximum Power,2,37,5.1
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,FPGA,FPGA,1,37,2.6
+RQ1.2.P3,RQ1.2.P3,Component Relationship,CommunicationOverhead,Communication Overhead,12,25,30.8
+RQ1.2.P3,RQ1.2.P3,Component Relationship,PlacementDependency,Placement Dependency,5,25,12.8
+RQ1.2.P3,RQ1.2.P3,Component Relationship,DependencyCascade,Dependency Cascade,4,25,10.3
+RQ1.2.P3,RQ1.2.P3,Component Relationship,ServiceDeactivation,Service Deactivation,4,25,10.3
+RQ1.2.P3,RQ1.2.P3,Component Relationship,RedundancyReplication,Redundancy/Replication,3,25,7.7
+RQ1.2.P3,RQ1.2.P3,Component Relationship,SharedResourceContention,Shared Resource Contention,3,25,7.7
+RQ1.2.P3,RQ1.2.P3,Component Relationship,StartUpBehavior,Start-up Behaviour,3,25,7.7
+RQ1.2.P3,RQ1.2.P3,Component Relationship,Reconfiguration,Reconfiguration,1,25,2.6
+RQ1.2.P3,RQ1.2.P3,Component Relationship,RequestBatching,Request Batching,1,25,2.6
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,HostNode,Host/Node,27,36,69.2
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,HardwareComponent,Hardware Component,7,36,17.9
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,ContainerPod,Container/Pod,6,36,15.4
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,Request,Request,6,36,15.4
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,Service,Service,4,36,10.3
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,ClusterDatacenter,Cluster/Data Centre,3,36,7.7
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,ApplicationSystem,Application/System,2,36,5.1
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,Network,Network,2,36,5.1
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,Function,Function,1,36,2.6
+RQ2.1.P1,RQ2.1.P1,Instrumentation Level,ThreadProcess,Thread/Process,1,36,2.6
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,AnalyticalPowerModel,Analytical Power Model,17,36,43.6
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,HardwareInterface,Hardware Interface (e.g. RAPL),9,36,23.1
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,PhysicalPowerMeter,Physical Power Meter,5,36,12.8
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,SoftwareEstimator,Software Estimator,4,36,10.3
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,FormalStochasticModel,Formal Stochastic Model,2,36,5.1
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,MicroarchitecturalModel,Microarchitectural Model,2,36,5.1
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,RegressionModel,Regression Model,2,36,5.1
+RQ2.1.P2,RQ2.1.P2,Measurement Technique,UtilisationProxy,Utilisation Proxy,1,36,2.6
+RQ2.1.P3,RQ2.1.P3,Data Collection,Simulation,Simulation,14,33,35.9
+RQ2.1.P3,RQ2.1.P3,Data Collection,Monitoring,Monitoring,13,33,33.3
+RQ2.1.P3,RQ2.1.P3,Data Collection,Sampling,Sampling,7,33,17.9
+RQ2.1.P3,RQ2.1.P3,Data Collection,APICounterReadout,API Counter Readout,3,33,7.7
+RQ2.1.P3,RQ2.1.P3,Data Collection,TracingProfiling,Tracing/Profiling,3,33,7.7
+RQ2.1.P3,RQ2.1.P3,Data Collection,Logging,Logging,1,33,2.6
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,Benchmarking,Benchmarking,13,37,33.3
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,EnergyModeling,Energy Modelling,13,37,33.3
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,ExternalTool,External Tool,13,37,33.3
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,Simulation,Simulation,13,37,33.3
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,RuntimeMonitoring,Runtime Monitoring,4,37,10.3
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,ExternalPowerMeter,External Power Meter,3,37,7.7
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,SystemFramework,System Framework,2,37,5.1
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,CodeInstrumentation,Code Instrumentation,1,37,2.6
+RQ2.1.P4,RQ2.1.P4,Implementation Approach,PrototypeDeployment,Prototype Deployment,1,37,2.6
+RQ2.2.P1,RQ2.2.P1,Tool Type,EnergyMeter,Energy Meter,13,33,33.3
+RQ2.2.P1,RQ2.2.P1,Tool Type,Simulator,Simulator,12,33,30.8
+RQ2.2.P1,RQ2.2.P1,Tool Type,MonitoringPlatform,Monitoring Platform,6,33,15.4
+RQ2.2.P1,RQ2.2.P1,Tool Type,EnergyEstimationTool,Energy Estimation Tool,3,33,7.7
+RQ2.2.P1,RQ2.2.P1,Tool Type,BenchmarkGenerator,Benchmark Generator,2,33,5.1
+RQ2.2.P1,RQ2.2.P1,Tool Type,ModelChecker,Model Checker,2,33,5.1
+RQ2.2.P1,RQ2.2.P1,Tool Type,Framework,Framework,1,33,2.6
+RQ2.2.P1,RQ2.2.P1,Tool Type,OSAPI,OS API,1,33,2.6
+RQ2.2.P2,RQ2.2.P2,Deployment Method,ExternalTool,External Tool,5,18,12.8
+RQ2.2.P2,RQ2.2.P2,Deployment Method,AgentBased,Agent-Based,4,18,10.3
+RQ2.2.P2,RQ2.2.P2,Deployment Method,SystemIntegrated,System Integrated,4,18,10.3
+RQ2.2.P2,RQ2.2.P2,Deployment Method,ExternalDevice,External Device,3,18,7.7
+RQ2.2.P2,RQ2.2.P2,Deployment Method,ExternalService,External Service,3,18,7.7
+RQ2.2.P2,RQ2.2.P2,Deployment Method,LocalApplication,Local Application,2,18,5.1
+RQ2.2.P2,RQ2.2.P2,Deployment Method,ContainerOrchestrated,Container Orchestrated,1,18,2.6
+RQ2.2.P2,RQ2.2.P2,Deployment Method,RemoteAPI,Remote API,1,18,2.6
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,EnergyGranularity,Energy Granularity,12,25,30.8
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,TotalEnergy,Total Energy,9,25,23.1
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,ComponentBreakdown,Component Breakdown,4,25,10.3
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,PerformanceQoS,Performance/QoS,4,25,10.3
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,TrendCorrelation,Trend Correlation,4,25,10.3
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,Comparison,Comparison,2,25,5.1
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,PatternDetection,Pattern Detection,2,25,5.1
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,SecurityMetrics,Security Metrics,1,25,2.6
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,Sustainability,Sustainability,1,25,2.6
+RQ2.2.P3,RQ2.2.P3,Analysis Capability,ValidationVerification,Validation/Verification,1,25,2.6
+RQ2.2.P4,RQ2.2.P4,Granularity,HostNode,Host/Node,22,32,56.4
+RQ2.2.P4,RQ2.2.P4,Granularity,HardwareComponent,Hardware Component,5,32,12.8
+RQ2.2.P4,RQ2.2.P4,Granularity,Request,Request,5,32,12.8
+RQ2.2.P4,RQ2.2.P4,Granularity,ContainerPod,Container/Pod,4,32,10.3
+RQ2.2.P4,RQ2.2.P4,Granularity,Service,Service,4,32,10.3
+RQ2.2.P4,RQ2.2.P4,Granularity,Function,Function,2,32,5.1
+RQ2.2.P4,RQ2.2.P4,Granularity,ClusterDatacenter,Cluster/Data Centre,1,32,2.6
+RQ2.2.P4,RQ2.2.P4,Granularity,Network,Network,1,32,2.6
+RQ2.2.P4,RQ2.2.P4,Granularity,ThreadProcess,Thread/Process,1,32,2.6
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Energy,Energy,25,39,64.1
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Power,Power,22,39,56.4
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,EnergyEfficiency,Energy Efficiency,10,39,25.6
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Performance,Performance,6,39,15.4
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Sustainability,Sustainability,5,39,12.8
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,DerivedScore,Derived Score,4,39,10.3
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Cost,Cost,3,39,7.7
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,Utilization,Utilisation,3,39,7.7
+RQ2.3.P1,RQ2.3.P1,Evaluation Dimension,EnergyRate,Energy Rate,2,39,5.1
+RQ2.3.P2,RQ2.3.P2,Evaluation Target,Infrastructure,Infrastructure,22,39,56.4
+RQ2.3.P2,RQ2.3.P2,Evaluation Target,ApplicationSystem,Application/System,14,39,35.9
+RQ2.3.P2,RQ2.3.P2,Evaluation Target,Service,Service,11,39,28.2
+RQ2.3.P2,RQ2.3.P2,Evaluation Target,ContainerPod,Container/Pod,1,39,2.6
+RQ2.3.P2,RQ2.3.P2,Evaluation Target,Network,Network,1,39,2.6
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Request,Request,8,19,20.5
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Time,Time,7,19,17.9
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Coverage,Coverage,2,19,5.1
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,CPUUtilization,CPU Utilisation,1,19,2.6
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Execution,Execution,1,19,2.6
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,LinkUtilization,Link Utilisation,1,19,2.6
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Power,Power,1,19,2.6
+RQ2.3.P3,RQ2.3.P3,Normalization Basis,Scenario,Scenario,1,19,2.6
+RQ2.3.P4,RQ2.3.P4,Business Relevance,QoS,QoS,16,27,41.0
+RQ2.3.P4,RQ2.3.P4,Business Relevance,SLASLO,SLA/SLO,10,27,25.6
+RQ2.3.P4,RQ2.3.P4,Business Relevance,Cost,Cost,8,27,20.5
+RQ2.3.P4,RQ2.3.P4,Business Relevance,UserExperience,User Experience,8,27,20.5
+RQ2.3.P4,RQ2.3.P4,Business Relevance,TaskOutcome,Task Outcome,1,27,2.6
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,SchedulingResourceOptimization,Scheduling/Resource Optimisation,12,33,30.8
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,PlacementMigration,Placement/Migration,7,33,17.9
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,AutoscalingQoSControl,Autoscaling/QoS Control,5,33,12.8
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,BrownoutDeactivation,Brownout/Deactivation,5,33,12.8
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,PowerManagementDVFS,Power Management (DVFS),5,33,12.8
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,RefactoringRearchitecting,Refactoring/Re-architecting,5,33,12.8
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,OrchestrationProvisioning,Orchestration/Provisioning,4,33,10.3
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,SustainabilityByDesign,Sustainability by Design,4,33,10.3
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,ServerlessAdoption,Serverless Adoption,3,33,7.7
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,HardwareRedesign,Hardware Redesign,2,33,5.1
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,Offloading,Offloading,2,33,5.1
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,RedundancyDuplication,Redundancy/Duplication,2,33,5.1
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,WorkloadBatchingComputeOptimization,Workload Batching/Compute Optimisation,2,33,5.1
+RQ3.1.P1,RQ3.1.P1,Energy Management Strategy,CommunicationReconfiguration,Communication Reconfiguration,1,33,2.6
+RQ3.1.P2,RQ3.1.P2,Tactic Category,Scheduling,Scheduling,14,33,35.9
+RQ3.1.P2,RQ3.1.P2,Tactic Category,Autoscaling,Autoscaling,10,33,25.6
+RQ3.1.P2,RQ3.1.P2,Tactic Category,PlacementDeployment,Placement/Deployment,9,33,23.1
+RQ3.1.P2,RQ3.1.P2,Tactic Category,WorkloadManagement,Workload Management,8,33,20.5
+RQ3.1.P2,RQ3.1.P2,Tactic Category,Orchestration,Orchestration,6,33,15.4
+RQ3.1.P2,RQ3.1.P2,Tactic Category,PowerManagement,Power Management,6,33,15.4
+RQ3.1.P2,RQ3.1.P2,Tactic Category,RedundancyReplication,Redundancy/Replication,2,33,5.1
+RQ3.1.P2,RQ3.1.P2,Tactic Category,SustainabilityAwareDeployment,Sustainability-Aware Deployment,2,33,5.1
+RQ3.1.P2,RQ3.1.P2,Tactic Category,WorkloadBatching,Workload Batching,2,33,5.1
+RQ3.1.P2,RQ3.1.P2,Tactic Category,CodeOptimization,Code Optimisation,1,33,2.6
+RQ3.1.P2,RQ3.1.P2,Tactic Category,SecurityAdaptation,Security Adaptation,1,33,2.6
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,OrchestrationPlatform,Orchestration Platform,15,33,38.5
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,ContainerRuntime,Container Runtime,13,33,33.3
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,Simulator,Simulator,9,33,23.1
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,HardwarePlatform,Hardware Platform,5,33,12.8
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,MLFramework,ML Framework,4,33,10.3
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,NetworkingTech,Networking Technology,4,33,10.3
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,OtherSoftware,Other Software,4,33,10.3
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,ServerlessPlatform,Serverless Platform,4,33,10.3
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,CloudPlatform,Cloud Platform,3,33,7.7
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,OptimizationModeling,Optimisation Modelling,3,33,7.7
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,DataStore,Data Store,2,33,5.1
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,EdgeIoTFramework,Edge/IoT Framework,2,33,5.1
+RQ3.1.P3,RQ3.1.P3,Implementation Technologies,ServiceMesh,Service Mesh,1,33,2.6
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Performance,Performance,29,38,74.4
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,QoSSLA,QoS/SLA,12,38,30.8
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Cost,Cost,6,38,15.4
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,ReliabilityAvailability,Reliability/Availability,5,38,12.8
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,UserExperience,User Experience,4,38,10.3
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,ResourceUtilization,Resource Utilisation,3,38,7.7
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Sustainability,Sustainability,2,38,5.1
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Consistency,Consistency,1,38,2.6
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,OutputQuality,Output Quality,1,38,2.6
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Scalability,Scalability,1,38,2.6
+RQ3.2.P1,RQ3.2.P1,Quality Attribute,Security,Security,1,38,2.6
+RQ3.2.P2,RQ3.2.P2,Trade-off Relationship,Competing,Competing,32,37,82.1
+RQ3.2.P2,RQ3.2.P2,Trade-off Relationship,Complementary,Complementary,5,37,12.8
+RQ3.2.P2,RQ3.2.P2,Trade-off Relationship,ContextDependent,Context-Dependent,3,37,7.7
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,AdaptivePolicy,Adaptive Policy,10,32,25.6
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,Scheduling,Scheduling,8,32,20.5
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,AutoscalingQoSControl,Autoscaling/QoS Control,5,32,12.8
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,BrownoutOptionality,Brownout/Optionality,5,32,12.8
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,ColdStartMitigation,Cold-Start Mitigation,5,32,12.8
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,OptimizationMultiObjective,Multi-Objective Optimisation,5,32,12.8
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,Tuning,Tuning,4,32,10.3
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,PlacementColocationCaching,Placement/Co-location/Caching,3,32,7.7
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,RLBasedControl,RL-Based Control,3,32,7.7
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,HardwareAcceleration,Hardware Acceleration,2,32,5.1
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,ReconfigurationRedistribution,Reconfiguration/Redistribution,2,32,5.1
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,ReplicationScaling,Replication Scaling,2,32,5.1
+RQ3.2.P4,RQ3.2.P3,Trade-off Strategy,MigrationDuplication,Migration/Duplication,1,32,2.6
+RQ3.3.P1,RQ3.3.P1,Challenge Type,EvaluationValidity,Evaluation Validity,11,38,28.2
+RQ3.3.P1,RQ3.3.P1,Challenge Type,ResourceOrchestration,Resource Orchestration,11,38,28.2
+RQ3.3.P1,RQ3.3.P1,Challenge Type,Measurement,Measurement,9,38,23.1
+RQ3.3.P1,RQ3.3.P1,Challenge Type,PredictabilityControl,Predictability/Control,9,38,23.1
+RQ3.3.P1,RQ3.3.P1,Challenge Type,DeploymentOperational,Deployment/Operational,6,38,15.4
+RQ3.3.P1,RQ3.3.P1,Challenge Type,Organisational,Organisational,4,38,10.3
+RQ3.3.P1,RQ3.3.P1,Challenge Type,Tooling,Tooling,4,38,10.3
+RQ3.3.P1,RQ3.3.P1,Challenge Type,DataAvailability,Data Availability,2,38,5.1
+RQ3.3.P1,RQ3.3.P1,Challenge Type,PerformanceInterference,Performance Interference,1,38,2.6
+RQ3.3.P1,RQ3.3.P1,Challenge Type,Programmability,Programmability,1,38,2.6
+RQ3.3.P1,RQ3.3.P1,Challenge Type,ResourceHeterogeneity,Resource Heterogeneity,1,38,2.6
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Operation,Operation,22,30,56.4
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Design,Design,7,30,17.9
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Implementation,Implementation,6,30,15.4
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Evaluation,Evaluation,3,30,7.7
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Deployment,Deployment,2,30,5.1
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Planning,Planning,1,30,2.6
+RQ3.3.P2,RQ3.3.P2,Adoption Phase,Production,Production,1,30,2.6
+RQ3.3.P3,RQ3.3.P3,Challenge Status,Addressed,Addressed,35,38,89.7
+RQ3.3.P3,RQ3.3.P3,Challenge Status,Remaining,Remaining,18,38,46.2
+RQ3.3.P3,RQ3.3.P3,Challenge Status,Unaddressed,Unaddressed,8,38,20.5
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,MonitoringInstrumentation,Monitoring/Instrumentation,5,24,12.8
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,ApplicationDesignChange,Application Design Change,4,24,10.3
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,ToolingEnhancement,Tooling Enhancement,4,24,10.3
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,LearningBasedControl,Learning-Based Control,3,24,7.7
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,ModelBasedOptimization,Model-Based Optimisation,3,24,7.7
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,ProvisioningOrchestration,Provisioning/Orchestration,3,24,7.7
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,SchedulingOptimization,Scheduling Optimization,3,24,7.7
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,TestingBenchmarking,Testing/Benchmarking,3,24,7.7
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,HardwareRedesign,Hardware Redesign,2,24,5.1
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,PlacementOptimization,Placement Optimization,2,24,5.1
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,PowerManagement,Power Management,2,24,5.1
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,BrownoutOptionality,Brownout/Optionality,1,24,2.6
+RQ3.3.P4,RQ3.3.P4,Mitigation Approach,TrainingGuidelines,Training/Guidelines,1,24,2.6

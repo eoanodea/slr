@@ -1,0 +1,12 @@
+RQ3.1.P2 \ RQ3.3.P2  (studies reporting both: 25 of 39),Deployment (2),Design (5),Evaluation (3),Implementation (5),Operation (19),Planning (1),Production (1)
+Autoscaling (7),,,c_courageux-sudan_studying_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,
+CodeOptimization (1),,,,,n_schmitt_online_nodate,,
+Orchestration (3),,m_vitali_enriching_nodate; vitali_towards_nodate,,m_vitali_enriching_nodate,m_vitali_enriching_nodate; vitali_towards_nodate; w_villegas-ch_adaptive_nodate,,
+PlacementDeployment (9),e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate,cortellessa_v_exploring_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate,s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate,,
+PowerManagement (5),,,z_bellal_gas_nodate,s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,antoniou_agile_nodate; c_song_service_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,,
+RedundancyReplication (1),,,,,,i_f_model-driven_nodate,
+Scheduling (11),e_ahvar_deca_nodate,,z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; y_huang_satedge_nodate; z_bellal_gas_nodate,,valera_energy_nodate
+SecurityAdaptation (1),,,,,w_villegas-ch_adaptive_nodate,,
+SustainabilityAwareDeployment (2),e_ahvar_deca_nodate,m_vitali_enriching_nodate,,m_vitali_enriching_nodate,m_vitali_enriching_nodate,,
+WorkloadBatching (2),,,,khairy_simr_nodate,gunasekaran_fifer_nodate,,
+WorkloadManagement (6),,a_mokhtari_towards_nodate; vitali_towards_nodate,a_mokhtari_towards_nodate; c_courageux-sudan_studying_nodate,a_mokhtari_towards_nodate,a_mokhtari_towards_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; vitali_towards_nodate,i_f_model-driven_nodate,

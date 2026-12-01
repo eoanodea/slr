@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ3.3.P2  (studies reporting both: 20 of 39),Deployment (2),Design (3),Evaluation (1),Implementation (3),Operation (14),Planning (1),Production (1)
+CommunicationOverhead (9),e_ahvar_deca_nodate,calagna_a_enabling_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate,z_xiang_x-man_nodate,antoniou_agile_nodate; c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate; y_huang_satedge_nodate; z_xiang_x-man_nodate,,valera_energy_nodate
+DependencyCascade (3),,,,,bhasi_kraken_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate,,
+PlacementDependency (5),e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate,,c_courageux-sudan_studying_nodate,s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,,
+Reconfiguration (1),,,,,w_villegas-ch_adaptive_nodate,,
+RedundancyReplication (3),,calagna_a_enabling_nodate,c_courageux-sudan_studying_nodate,,c_courageux-sudan_studying_nodate,i_f_model-driven_nodate,
+RequestBatching (1),,,,khairy_simr_nodate,,,
+ServiceDeactivation (2),,vitali_towards_nodate,,,m_xu_ibrownout_nodate; vitali_towards_nodate,,
+SharedResourceContention (3),,,,,brondolin_black-box_nodate; dinga_empirical_nodate,,valera_energy_nodate
+StartUpBehavior (2),,,,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; s_r_chaudhry_improved_nodate,,

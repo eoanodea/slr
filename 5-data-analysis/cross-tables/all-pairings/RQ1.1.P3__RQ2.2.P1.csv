@@ -1,0 +1,13 @@
+RQ1.1.P3 \ RQ2.2.P1  (studies reporting both: 29 of 39),BenchmarkGenerator (2),EnergyEstimationTool (2),EnergyMeter (13),Framework (1),ModelChecker (2),MonitoringPlatform (5),OSAPI (0),Simulator (10)
+Brownout (3),,,m_xu_ibrownout_nodate,,,,,xu_m_energy_nodate; xu_m_energy_nodate-1
+DesignTimeAnalysis (2),,,,,i_f_model-driven_nodate,,,j_a_larracoechea_radiance_nodate
+DesignTimeConstraints (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,
+MetadataDrivenIntegration (0),,,,,,,,
+PlacementOptimization (3),,,,,,,,e_ahvar_deca_nodate; k_afachao_efficient_nodate; yu_y_joint_nodate
+QoSDrivenControl (3),c_song_service_nodate,,n_toosi_greenfog_nodate,,,,,h_h_a_valera_draceo_nodate
+RuntimeAdaptation (6),,a_mokhtari_towards_nodate,m_xu_ibrownout_nodate,w_villegas-ch_adaptive_nodate,,a_mokhtari_towards_nodate,,adeppady_m_dynamic_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1
+RuntimeAutoscaling (4),,,bhasi_kraken_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,,g_h_prathama_green_nodate,,
+RuntimeDeploymentManagement (5),,s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; s_r_chaudhry_improved_nodate,,,,,h_h_a_valera_draceo_nodate; valera_energy_nodate
+RuntimeMonitoring (15),,,bhasi_kraken_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; m_s_floroiu_anomaly_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; v_berry_is_nodate; z_xiang_x-man_nodate,w_villegas-ch_adaptive_nodate,,brondolin_black-box_nodate; g_h_prathama_green_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate,,adeppady_m_dynamic_nodate; h_h_a_valera_draceo_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate
+RuntimePowerManagement (6),c_song_service_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,antoniou_agile_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,,,,,h_h_a_valera_draceo_nodate
+RuntimeScheduling (5),,,gunasekaran_fifer_nodate,,,,,adeppady_m_dynamic_nodate; h_h_a_valera_draceo_nodate; valera_energy_nodate; xu_m_energy_nodate-1

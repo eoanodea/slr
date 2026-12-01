@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ3.3.P4  (studies reporting both: 10 of 39),ApplicationDesignChange (2),BrownoutOptionality (1),HardwareRedesign (1),LearningBasedControl (2),ModelBasedOptimization (1),MonitoringInstrumentation (3),PlacementOptimization (0),PowerManagement (2),ProvisioningOrchestration (1),SchedulingOptimization (2),TestingBenchmarking (2),ToolingEnhancement (1),TrainingGuidelines (0)
+AgentBased (3),z_bellal_gas_nodate,,,,,brondolin_black-box_nodate,,c_song_service_nodate,,,z_bellal_gas_nodate,,
+ContainerOrchestrated (0),,,,,,,,,,,,,
+ExternalDevice (1),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,,,,,
+ExternalService (3),,m_xu_ibrownout_nodate,,,,brondolin_black-box_nodate; n_schmitt_online_nodate,,,,m_xu_ibrownout_nodate,,,
+ExternalTool (3),,,,gunasekaran_fifer_nodate,,z_xiang_x-man_nodate,,z_xiang_x-man_nodate,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
+LocalApplication (1),khairy_simr_nodate,,khairy_simr_nodate,,,,,,,,,,
+RemoteAPI (0),,,,,,,,,,,,,
+SystemIntegrated (2),khairy_simr_nodate,,khairy_simr_nodate,,,brondolin_black-box_nodate,,,,,,,

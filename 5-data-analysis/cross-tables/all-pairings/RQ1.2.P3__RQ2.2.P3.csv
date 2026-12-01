@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.2.P3  (studies reporting both: 15 of 39),Comparison (2),ComponentBreakdown (3),EnergyGranularity (8),PatternDetection (0),PerformanceQoS (4),SecurityMetrics (1),Sustainability (0),TotalEnergy (7),TrendCorrelation (2),ValidationVerification (0)
+CommunicationOverhead (7),j_gedeon_microservice_nodate,c_courageux-sudan_studying_nodate; z_xiang_x-man_nodate,calagna_a_enabling_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; valera_energy_nodate,,,,,c_courageux-sudan_studying_nodate; h_h_a_valera_draceo_nodate,j_gedeon_microservice_nodate,
+DependencyCascade (2),,,k_afachao_efficient_nodate,,,,,m_xu_ibrownout_nodate,,
+PlacementDependency (3),s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate,k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,,,,,c_courageux-sudan_studying_nodate,s_r_chaudhry_improved_nodate,
+Reconfiguration (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+RedundancyReplication (2),,c_courageux-sudan_studying_nodate,calagna_a_enabling_nodate,,,,,c_courageux-sudan_studying_nodate,,
+RequestBatching (1),,khairy_simr_nodate,khairy_simr_nodate,,khairy_simr_nodate,,,,,
+ServiceDeactivation (2),,,,,xu_m_energy_nodate-1,,,m_xu_ibrownout_nodate; xu_m_energy_nodate-1,,
+SharedResourceContention (3),,,brondolin_black-box_nodate; valera_energy_nodate,,brondolin_black-box_nodate,,,dinga_empirical_nodate,,
+StartUpBehavior (3),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,,,adeppady_m_dynamic_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,

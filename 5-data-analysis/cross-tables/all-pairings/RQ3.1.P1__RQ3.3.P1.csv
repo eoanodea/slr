@@ -1,0 +1,15 @@
+RQ3.1.P1 \ RQ3.3.P1  (studies reporting both: 32 of 39),DataAvailability (1),DeploymentOperational (6),EvaluationValidity (9),Measurement (5),Organisational (4),PerformanceInterference (1),PredictabilityControl (9),Programmability (1),ResourceHeterogeneity (1),ResourceOrchestration (10),Tooling (3)
+AutoscalingQoSControl (5),,c_courageux-sudan_studying_nodate,agos_jawaddi_sn_analyzing_nodate,n_toosi_greenfog_nodate,,,agos_jawaddi_sn_analyzing_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,,gunasekaran_fifer_nodate,c_courageux-sudan_studying_nodate
+BrownoutDeactivation (4),vitali_towards_nodate,,m_xu_ibrownout_nodate; valera_energy_nodate; xu_m_energy_nodate,,vitali_towards_nodate,,m_xu_ibrownout_nodate,,,valera_energy_nodate,
+CommunicationReconfiguration (1),,,,,,,,,w_villegas-ch_adaptive_nodate,,
+HardwareRedesign (2),,,,,,,antoniou_agile_nodate,khairy_simr_nodate,,,
+Offloading (2),,s_r_chaudhry_improved_nodate,,,,,,,,j_gedeon_microservice_nodate,
+OrchestrationProvisioning (4),,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate,,,,adeppady_m_dynamic_nodate,,w_villegas-ch_adaptive_nodate,bhasi_kraken_nodate,
+PlacementMigration (7),,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; saboor_a_containerized_nodate,valera_energy_nodate,,,,gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate,,,e_ahvar_deca_nodate; gunasekaran_fifer_nodate; k_afachao_efficient_nodate; saboor_a_containerized_nodate; valera_energy_nodate,c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate
+PowerManagementDVFS (5),,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,,z_xiang_x-man_nodate,,z_bellal_gas_nodate,c_song_service_nodate,,,wang_l_energy-delay-aware_nodate,
+RedundancyDuplication (2),,,valera_energy_nodate,i_f_model-driven_nodate,,,,,,valera_energy_nodate,
+RefactoringRearchitecting (5),,s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate,cortellessa_v_exploring_nodate; v_berry_is_nodate,,,,gunasekaran_fifer_nodate,,,cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; saboor_a_containerized_nodate,
+SchedulingResourceOptimization (11),,e_ahvar_deca_nodate; saboor_a_containerized_nodate,a_mokhtari_towards_nodate; yu_y_joint_nodate,a_mokhtari_towards_nodate; i_f_model-driven_nodate,,,gunasekaran_fifer_nodate; y_huang_satedge_nodate,,w_villegas-ch_adaptive_nodate,bhasi_kraken_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; k_afachao_efficient_nodate; saboor_a_containerized_nodate; wang_l_energy-delay-aware_nodate; yu_y_joint_nodate,
+ServerlessAdoption (3),,s_r_chaudhry_improved_nodate,,,g_h_prathama_green_nodate,,gunasekaran_fifer_nodate,,,gunasekaran_fifer_nodate,
+SustainabilityByDesign (4),vitali_towards_nodate,c_courageux-sudan_studying_nodate,,m_vitali_enriching_nodate,j_a_larracoechea_radiance_nodate; m_vitali_enriching_nodate; vitali_towards_nodate,,,,,,c_courageux-sudan_studying_nodate; j_a_larracoechea_radiance_nodate
+WorkloadBatchingComputeOptimization (2),,,,,,,gunasekaran_fifer_nodate,khairy_simr_nodate,,gunasekaran_fifer_nodate,

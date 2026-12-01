@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.1.P3  (studies reporting both: 21 of 39),APICounterReadout (3),Logging (0),Monitoring (5),Sampling (4),Simulation (12),TracingProfiling (1)
+CommunicationOverhead (11),antoniou_agile_nodate; j_gedeon_microservice_nodate,,calagna_a_enabling_nodate; z_xiang_x-man_nodate,z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; k_afachao_efficient_nodate; valera_energy_nodate; wang_l_energy-delay-aware_nodate; yu_y_joint_nodate,
+DependencyCascade (3),,,m_xu_ibrownout_nodate,,k_afachao_efficient_nodate; xu_m_energy_nodate,
+PlacementDependency (5),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,j_von_kistowski_teastore_nodate,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; k_afachao_efficient_nodate,
+Reconfiguration (1),,,,,w_villegas-ch_adaptive_nodate,
+RedundancyReplication (2),,,calagna_a_enabling_nodate,,c_courageux-sudan_studying_nodate,
+RequestBatching (1),,,,,khairy_simr_nodate,khairy_simr_nodate
+ServiceDeactivation (3),,,m_xu_ibrownout_nodate,,xu_m_energy_nodate; xu_m_energy_nodate-1,
+SharedResourceContention (3),,,brondolin_black-box_nodate,brondolin_black-box_nodate; dinga_empirical_nodate,valera_energy_nodate,
+StartUpBehavior (3),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,adeppady_m_dynamic_nodate,

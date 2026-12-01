@@ -1,0 +1,9 @@
+RQ2.2.P1 \ RQ2.2.P2  (studies reporting both: 18 of 39),AgentBased (4),ContainerOrchestrated (1),ExternalDevice (3),ExternalService (3),ExternalTool (5),LocalApplication (2),RemoteAPI (1),SystemIntegrated (4)
+BenchmarkGenerator (2),c_song_service_nodate; z_bellal_gas_nodate,,,,,,,
+EnergyEstimationTool (1),,,,,s_r_chaudhry_improved_nodate,,,
+EnergyMeter (10),m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate,,dinga_empirical_nodate; n_toosi_greenfog_nodate; v_berry_is_nodate,m_xu_ibrownout_nodate; n_schmitt_online_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,,,
+Framework (1),,w_villegas-ch_adaptive_nodate,,,,,,w_villegas-ch_adaptive_nodate
+ModelChecker (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,
+MonitoringPlatform (3),brondolin_black-box_nodate; m_s_floroiu_anomaly_nodate,,,brondolin_black-box_nodate; n_schmitt_online_nodate,,,,brondolin_black-box_nodate
+OSAPI (1),,,,,,,,j_gedeon_microservice_nodate
+Simulator (4),,w_villegas-ch_adaptive_nodate,,,valera_energy_nodate,h_h_a_valera_draceo_nodate; khairy_simr_nodate,valera_energy_nodate,khairy_simr_nodate; w_villegas-ch_adaptive_nodate

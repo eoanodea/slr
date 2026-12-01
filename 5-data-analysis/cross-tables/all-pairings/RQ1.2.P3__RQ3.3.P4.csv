@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ3.3.P4  (studies reporting both: 15 of 39),ApplicationDesignChange (2),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (0),ModelBasedOptimization (1),MonitoringInstrumentation (2),PlacementOptimization (2),PowerManagement (1),ProvisioningOrchestration (2),SchedulingOptimization (2),TestingBenchmarking (1),ToolingEnhancement (3),TrainingGuidelines (0)
+CommunicationOverhead (7),calagna_a_enabling_nodate,,antoniou_agile_nodate,,,z_xiang_x-man_nodate,e_ahvar_deca_nodate; k_afachao_efficient_nodate,z_xiang_x-man_nodate,,y_huang_satedge_nodate,,c_courageux-sudan_studying_nodate,
+DependencyCascade (3),,m_xu_ibrownout_nodate,,,,,k_afachao_efficient_nodate,,bhasi_kraken_nodate,m_xu_ibrownout_nodate,,,
+PlacementDependency (4),,,,,,,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,,,s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate; s_r_chaudhry_improved_nodate,
+Reconfiguration (0),,,,,,,,,,,,,
+RedundancyReplication (3),calagna_a_enabling_nodate,,,,i_f_model-driven_nodate,,,,,,,c_courageux-sudan_studying_nodate,
+RequestBatching (1),khairy_simr_nodate,,khairy_simr_nodate,,,,,,,,,,
+ServiceDeactivation (2),,m_xu_ibrownout_nodate,,,,,,,,m_xu_ibrownout_nodate,,vitali_towards_nodate,
+SharedResourceContention (1),,,,,,brondolin_black-box_nodate,,,,,,,
+StartUpBehavior (2),,,,,,,,,adeppady_m_dynamic_nodate,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,

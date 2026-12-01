@@ -1,0 +1,10 @@
+RQ2.1.P4 \ RQ2.3.P4  (studies reporting both: 26 of 39),Cost (7),QoS (15),SLASLO (10),TaskOutcome (1),UserExperience (7)
+Benchmarking (9),cortellessa_v_exploring_nodate; s_r_chaudhry_improved_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,c_song_service_nodate; cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; c_song_service_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate
+CodeInstrumentation (1),,khairy_simr_nodate,khairy_simr_nodate,,
+EnergyModeling (12),cortellessa_v_exploring_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,cortellessa_v_exploring_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; y_huang_satedge_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; khairy_simr_nodate; saboor_a_containerized_nodate,y_huang_satedge_nodate,c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate
+ExternalPowerMeter (1),,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+ExternalTool (9),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,antoniou_agile_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate; antoniou_agile_nodate; z_xiang_x-man_nodate
+PrototypeDeployment (0),,,,,
+RuntimeMonitoring (2),,j_gedeon_microservice_nodate,,,j_gedeon_microservice_nodate; z_xiang_x-man_nodate
+Simulation (11),e_ahvar_deca_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,h_h_a_valera_draceo_nodate; khairy_simr_nodate; valera_energy_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; khairy_simr_nodate,,c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate
+SystemFramework (0),,,,,

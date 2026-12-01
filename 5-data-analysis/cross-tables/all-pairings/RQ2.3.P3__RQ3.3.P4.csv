@@ -1,0 +1,9 @@
+RQ2.3.P3 \ RQ3.3.P4  (studies reporting both: 14 of 39),ApplicationDesignChange (4),BrownoutOptionality (0),HardwareRedesign (1),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (3),PlacementOptimization (0),PowerManagement (1),ProvisioningOrchestration (3),SchedulingOptimization (1),TestingBenchmarking (2),ToolingEnhancement (1),TrainingGuidelines (0)
+Coverage (2),m_vitali_enriching_nodate,,,,,m_vitali_enriching_nodate,,,,,,vitali_towards_nodate,
+CPUUtilization (0),,,,,,,,,,,,,
+Execution (0),,,,,,,,,,,,,
+LinkUtilization (1),,,,,,z_xiang_x-man_nodate,,z_xiang_x-man_nodate,,,,,
+Power (0),,,,,,,,,,,,,
+Request (7),khairy_simr_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,a_mokhtari_towards_nodate; n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,n_schmitt_online_nodate,,,adeppady_m_dynamic_nodate,,a_mokhtari_towards_nodate; z_bellal_gas_nodate,,
+Scenario (1),,,,a_mokhtari_towards_nodate,,,,,,,a_mokhtari_towards_nodate,,
+Time (5),calagna_a_enabling_nodate; z_bellal_gas_nodate,,,gunasekaran_fifer_nodate,i_f_model-driven_nodate,,,,bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,z_bellal_gas_nodate,,

@@ -1,0 +1,11 @@
+RQ2.2.P3 \ RQ2.2.P4  (studies reporting both: 25 of 39),ClusterDatacenter (1),ContainerPod (4),Function (2),HardwareComponent (4),HostNode (16),Network (1),Request (5),Service (4),ThreadProcess (1)
+Comparison (2),,,,s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,s_r_chaudhry_improved_nodate,
+ComponentBreakdown (4),,m_s_floroiu_anomaly_nodate,,khairy_simr_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate,c_courageux-sudan_studying_nodate,khairy_simr_nodate,,
+EnergyGranularity (12),,brondolin_black-box_nodate; calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate,n_schmitt_online_nodate,khairy_simr_nodate; s_r_chaudhry_improved_nodate,brondolin_black-box_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,,a_mokhtari_towards_nodate; khairy_simr_nodate; z_bellal_gas_nodate,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate,brondolin_black-box_nodate
+PatternDetection (2),,m_s_floroiu_anomaly_nodate,j_a_larracoechea_radiance_nodate,,,,,j_a_larracoechea_radiance_nodate,
+PerformanceQoS (4),xu_m_energy_nodate-1,brondolin_black-box_nodate,,khairy_simr_nodate,brondolin_black-box_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,,khairy_simr_nodate,,brondolin_black-box_nodate
+SecurityMetrics (1),,,,,w_villegas-ch_adaptive_nodate,,,,
+Sustainability (1),,,j_a_larracoechea_radiance_nodate,,,,,j_a_larracoechea_radiance_nodate,
+TotalEnergy (9),xu_m_energy_nodate-1,n_toosi_greenfog_nodate,,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,c_courageux-sudan_studying_nodate,adeppady_m_dynamic_nodate; n_toosi_greenfog_nodate,h_h_a_valera_draceo_nodate,
+TrendCorrelation (4),,,,c_song_service_nodate; s_r_chaudhry_improved_nodate,c_song_service_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,
+ValidationVerification (1),,,,,agos_jawaddi_sn_analyzing_nodate,,,,

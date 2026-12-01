@@ -1,0 +1,11 @@
+RQ2.1.P1 \ RQ3.3.P4  (studies reporting both: 21 of 39),ApplicationDesignChange (3),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (3),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (2),TrainingGuidelines (0)
+ApplicationSystem (1),,,,,,n_schmitt_online_nodate,,,,,,,
+ClusterDatacenter (2),,,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,,,
+ContainerPod (4),calagna_a_enabling_nodate,,,n_toosi_greenfog_nodate,i_f_model-driven_nodate; n_toosi_greenfog_nodate,brondolin_black-box_nodate,,,,,,,
+Function (1),,,,,,n_schmitt_online_nodate,,,,,,,
+HardwareComponent (6),khairy_simr_nodate; z_bellal_gas_nodate,,antoniou_agile_nodate; khairy_simr_nodate,,,z_xiang_x-man_nodate,,c_song_service_nodate; z_xiang_x-man_nodate,,,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
+HostNode (15),z_bellal_gas_nodate,m_xu_ibrownout_nodate,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; i_f_model-driven_nodate; n_toosi_greenfog_nodate,brondolin_black-box_nodate; n_schmitt_online_nodate,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; y_huang_satedge_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,c_courageux-sudan_studying_nodate; s_r_chaudhry_improved_nodate,
+Network (2),,,,,,,e_ahvar_deca_nodate,,,,,c_courageux-sudan_studying_nodate,
+Request (6),khairy_simr_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,a_mokhtari_towards_nodate; n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,,,,adeppady_m_dynamic_nodate,,a_mokhtari_towards_nodate; z_bellal_gas_nodate,,
+Service (1),calagna_a_enabling_nodate,,,,,,,,,,,,
+ThreadProcess (1),,,,,,brondolin_black-box_nodate,,,,,,,

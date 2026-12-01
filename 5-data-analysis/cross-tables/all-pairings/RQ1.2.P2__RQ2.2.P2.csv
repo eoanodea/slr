@@ -1,0 +1,11 @@
+RQ1.2.P2 \ RQ2.2.P2  (studies reporting both: 17 of 39),AgentBased (4),ContainerOrchestrated (1),ExternalDevice (3),ExternalService (3),ExternalTool (4),LocalApplication (2),RemoteAPI (1),SystemIntegrated (4)
+Computation (2),,w_villegas-ch_adaptive_nodate,n_toosi_greenfog_nodate,,,,,w_villegas-ch_adaptive_nodate
+CPU (14),brondolin_black-box_nodate; c_song_service_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate,,dinga_empirical_nodate; v_berry_is_nodate,brondolin_black-box_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate,agos_jawaddi_sn_analyzing_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_xiang_x-man_nodate,h_h_a_valera_draceo_nodate; khairy_simr_nodate,valera_energy_nodate,brondolin_black-box_nodate; khairy_simr_nodate
+Device (4),,w_villegas-ch_adaptive_nodate,n_toosi_greenfog_nodate,,s_r_chaudhry_improved_nodate,h_h_a_valera_draceo_nodate,,w_villegas-ch_adaptive_nodate
+FPGA (1),,,,,s_r_chaudhry_improved_nodate,,,
+IdlePower (1),,,,m_xu_ibrownout_nodate,,,,
+MaxPower (0),,,,,,,,
+Memory (7),m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate,,dinga_empirical_nodate; v_berry_is_nodate,n_schmitt_online_nodate,valera_energy_nodate,khairy_simr_nodate,valera_energy_nodate,khairy_simr_nodate
+Network (5),,w_villegas-ch_adaptive_nodate,dinga_empirical_nodate,,valera_energy_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,j_gedeon_microservice_nodate; w_villegas-ch_adaptive_nodate
+Server (1),,,n_toosi_greenfog_nodate,,,,,
+Storage (4),m_s_floroiu_anomaly_nodate,,,n_schmitt_online_nodate,valera_energy_nodate,h_h_a_valera_draceo_nodate,valera_energy_nodate,

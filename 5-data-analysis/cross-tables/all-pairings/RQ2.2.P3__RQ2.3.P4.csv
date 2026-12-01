@@ -1,0 +1,11 @@
+RQ2.2.P3 \ RQ2.3.P4  (studies reporting both: 17 of 39),Cost (3),QoS (10),SLASLO (8),TaskOutcome (0),UserExperience (5)
+Comparison (2),s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,j_gedeon_microservice_nodate
+ComponentBreakdown (3),,khairy_simr_nodate,khairy_simr_nodate,,c_courageux-sudan_studying_nodate; z_xiang_x-man_nodate
+EnergyGranularity (8),s_r_chaudhry_improved_nodate,h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_bellal_gas_nodate,khairy_simr_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate
+PatternDetection (0),,,,,
+PerformanceQoS (2),xu_m_energy_nodate-1,khairy_simr_nodate,khairy_simr_nodate,,
+SecurityMetrics (0),,,,,
+Sustainability (0),,,,,
+TotalEnergy (7),gunasekaran_fifer_nodate; xu_m_energy_nodate-1,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,,c_courageux-sudan_studying_nodate
+TrendCorrelation (3),s_r_chaudhry_improved_nodate,c_song_service_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,c_song_service_nodate,,j_gedeon_microservice_nodate
+ValidationVerification (1),,,agos_jawaddi_sn_analyzing_nodate,,

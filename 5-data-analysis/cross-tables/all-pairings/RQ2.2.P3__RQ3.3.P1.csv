@@ -1,0 +1,11 @@
+RQ2.2.P3 \ RQ3.3.P1  (studies reporting both: 24 of 39),DataAvailability (1),DeploymentOperational (4),EvaluationValidity (7),Measurement (7),Organisational (2),PerformanceInterference (1),PredictabilityControl (6),Programmability (1),ResourceHeterogeneity (1),ResourceOrchestration (5),Tooling (3)
+Comparison (2),,s_r_chaudhry_improved_nodate,,,,,,,,j_gedeon_microservice_nodate,
+ComponentBreakdown (4),,c_courageux-sudan_studying_nodate; z_xiang_x-man_nodate,m_s_floroiu_anomaly_nodate,m_s_floroiu_anomaly_nodate; z_xiang_x-man_nodate,,,,khairy_simr_nodate,,,c_courageux-sudan_studying_nodate; m_s_floroiu_anomaly_nodate
+EnergyGranularity (12),calagna_a_enabling_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate; valera_energy_nodate,a_mokhtari_towards_nodate; brondolin_black-box_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate,,z_bellal_gas_nodate,,khairy_simr_nodate,,h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; valera_energy_nodate,m_s_floroiu_anomaly_nodate
+PatternDetection (2),,,m_s_floroiu_anomaly_nodate,m_s_floroiu_anomaly_nodate,j_a_larracoechea_radiance_nodate,,,,,,j_a_larracoechea_radiance_nodate; m_s_floroiu_anomaly_nodate
+PerformanceQoS (3),,,,brondolin_black-box_nodate,,,,khairy_simr_nodate,w_villegas-ch_adaptive_nodate,,
+SecurityMetrics (1),,,,,,,,,w_villegas-ch_adaptive_nodate,,
+Sustainability (1),,,,,j_a_larracoechea_radiance_nodate,,,,,,j_a_larracoechea_radiance_nodate
+TotalEnergy (8),,c_courageux-sudan_studying_nodate,adeppady_m_dynamic_nodate; m_xu_ibrownout_nodate,dinga_empirical_nodate; n_toosi_greenfog_nodate,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,,w_villegas-ch_adaptive_nodate,gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate,c_courageux-sudan_studying_nodate
+TrendCorrelation (4),,s_r_chaudhry_improved_nodate,,,g_h_prathama_green_nodate,,c_song_service_nodate,,,j_gedeon_microservice_nodate,
+ValidationVerification (1),,,agos_jawaddi_sn_analyzing_nodate,,,,agos_jawaddi_sn_analyzing_nodate,,,,

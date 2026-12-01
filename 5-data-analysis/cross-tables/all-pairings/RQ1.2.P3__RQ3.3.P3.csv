@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ3.3.P3  (studies reporting both: 24 of 39),Addressed (22),Remaining (9),Unaddressed (4)
+CommunicationOverhead (12),antoniou_agile_nodate; c_courageux-sudan_studying_nodate; calagna_a_enabling_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; valera_energy_nodate; wang_l_energy-delay-aware_nodate; y_huang_satedge_nodate; yu_y_joint_nodate; z_xiang_x-man_nodate,e_ahvar_deca_nodate; valera_energy_nodate; yu_y_joint_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate
+DependencyCascade (4),bhasi_kraken_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate,m_xu_ibrownout_nodate; xu_m_energy_nodate,
+PlacementDependency (5),c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,e_ahvar_deca_nodate,c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate
+Reconfiguration (1),w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,
+RedundancyReplication (3),c_courageux-sudan_studying_nodate; calagna_a_enabling_nodate; i_f_model-driven_nodate,,c_courageux-sudan_studying_nodate
+RequestBatching (1),khairy_simr_nodate,khairy_simr_nodate,
+ServiceDeactivation (3),m_xu_ibrownout_nodate; vitali_towards_nodate,m_xu_ibrownout_nodate; xu_m_energy_nodate,vitali_towards_nodate
+SharedResourceContention (3),brondolin_black-box_nodate; valera_energy_nodate,valera_energy_nodate,dinga_empirical_nodate
+StartUpBehavior (3),adeppady_m_dynamic_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate,

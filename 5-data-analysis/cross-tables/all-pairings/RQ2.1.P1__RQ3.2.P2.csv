@@ -1,0 +1,11 @@
+RQ2.1.P1 \ RQ3.2.P2  (studies reporting both: 35 of 39),Competing (30),Complementary (5),ContextDependent (3)
+ApplicationSystem (2),n_schmitt_online_nodate; w_villegas-ch_adaptive_nodate,,
+ClusterDatacenter (3),gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; yu_y_joint_nodate,,
+ContainerPod (6),brondolin_black-box_nodate; calagna_a_enabling_nodate; g_h_prathama_green_nodate; i_f_model-driven_nodate; m_s_floroiu_anomaly_nodate; n_toosi_greenfog_nodate,,
+Function (1),n_schmitt_online_nodate,,
+HardwareComponent (6),antoniou_agile_nodate; c_song_service_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate,
+HostNode (27),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; brondolin_black-box_nodate; c_courageux-sudan_studying_nodate; cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; i_f_model-driven_nodate; j_von_kistowski_teastore_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; w_villegas-ch_adaptive_nodate; wang_l_energy-delay-aware_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1; yu_y_joint_nodate; z_bellal_gas_nodate,dinga_empirical_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate; y_huang_satedge_nodate,c_courageux-sudan_studying_nodate; j_von_kistowski_teastore_nodate; v_berry_is_nodate
+Network (2),c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate,,c_courageux-sudan_studying_nodate
+Request (6),a_mokhtari_towards_nodate; adeppady_m_dynamic_nodate; cortellessa_v_exploring_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,
+Service (4),calagna_a_enabling_nodate; h_h_a_valera_draceo_nodate; m_s_floroiu_anomaly_nodate; valera_energy_nodate,,
+ThreadProcess (1),brondolin_black-box_nodate,,

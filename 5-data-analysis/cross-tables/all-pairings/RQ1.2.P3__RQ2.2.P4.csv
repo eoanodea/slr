@@ -1,0 +1,10 @@
+RQ1.2.P3 \ RQ2.2.P4  (studies reporting both: 21 of 39),ClusterDatacenter (1),ContainerPod (2),Function (0),HardwareComponent (4),HostNode (17),Network (1),Request (2),Service (2),ThreadProcess (1)
+CommunicationOverhead (10),,calagna_a_enabling_nodate,,antoniou_agile_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; valera_energy_nodate; yu_y_joint_nodate,c_courageux-sudan_studying_nodate,,h_h_a_valera_draceo_nodate,
+DependencyCascade (4),,,,,bhasi_kraken_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; xu_m_energy_nodate,,,,
+PlacementDependency (5),,,,s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; j_von_kistowski_teastore_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate,,s_r_chaudhry_improved_nodate,
+Reconfiguration (1),,,,,w_villegas-ch_adaptive_nodate,,,,
+RedundancyReplication (2),,calagna_a_enabling_nodate,,,c_courageux-sudan_studying_nodate,c_courageux-sudan_studying_nodate,,,
+RequestBatching (1),,,,khairy_simr_nodate,,,khairy_simr_nodate,,
+ServiceDeactivation (3),xu_m_energy_nodate-1,,,,m_xu_ibrownout_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,,,
+SharedResourceContention (3),,brondolin_black-box_nodate,,,brondolin_black-box_nodate; dinga_empirical_nodate; valera_energy_nodate,,,,brondolin_black-box_nodate
+StartUpBehavior (3),,,,s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,adeppady_m_dynamic_nodate,s_r_chaudhry_improved_nodate,

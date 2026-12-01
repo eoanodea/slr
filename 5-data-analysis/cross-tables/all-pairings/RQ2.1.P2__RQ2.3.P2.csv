@@ -1,0 +1,9 @@
+RQ2.1.P2 \ RQ2.3.P2  (studies reporting both: 36 of 39),ApplicationSystem (12),ContainerPod (1),Infrastructure (22),Network (1),Service (9)
+AnalyticalPowerModel (17),antoniou_agile_nodate; c_courageux-sudan_studying_nodate; cortellessa_v_exploring_nodate; k_afachao_efficient_nodate; w_villegas-ch_adaptive_nodate; wang_l_energy-delay-aware_nodate,,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; h_h_a_valera_draceo_nodate; k_afachao_efficient_nodate; m_xu_ibrownout_nodate; saboor_a_containerized_nodate; valera_energy_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1; yu_y_joint_nodate,y_huang_satedge_nodate,y_huang_satedge_nodate
+FormalStochasticModel (2),,,agos_jawaddi_sn_analyzing_nodate; i_f_model-driven_nodate,,
+HardwareInterface (9),antoniou_agile_nodate,brondolin_black-box_nodate,bhasi_kraken_nodate; brondolin_black-box_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate
+MicroarchitecturalModel (2),khairy_simr_nodate,,s_r_chaudhry_improved_nodate,,khairy_simr_nodate; s_r_chaudhry_improved_nodate
+PhysicalPowerMeter (5),dinga_empirical_nodate; j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; v_berry_is_nodate,,j_von_kistowski_teastore_nodate; n_toosi_greenfog_nodate; v_berry_is_nodate,,n_schmitt_online_nodate
+RegressionModel (2),n_schmitt_online_nodate,,n_toosi_greenfog_nodate,,n_schmitt_online_nodate
+SoftwareEstimator (4),a_mokhtari_towards_nodate,,s_r_chaudhry_improved_nodate,,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate; s_r_chaudhry_improved_nodate
+UtilisationProxy (1),,,,,g_h_prathama_green_nodate

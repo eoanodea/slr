@@ -1,0 +1,11 @@
+RQ2.2.P3 \ RQ2.3.P3  (studies reporting both: 11 of 39),Coverage (0),CPUUtilization (0),Execution (1),LinkUtilization (1),Power (0),Request (6),Scenario (1),Time (4)
+Comparison (1),,,j_gedeon_microservice_nodate,,,,,
+ComponentBreakdown (3),,,,z_xiang_x-man_nodate,,khairy_simr_nodate,,m_s_floroiu_anomaly_nodate
+EnergyGranularity (7),,,j_gedeon_microservice_nodate,,,a_mokhtari_towards_nodate; khairy_simr_nodate; n_schmitt_online_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate; z_bellal_gas_nodate
+PatternDetection (1),,,,,,,,m_s_floroiu_anomaly_nodate
+PerformanceQoS (1),,,,,,khairy_simr_nodate,,
+SecurityMetrics (0),,,,,,,,
+Sustainability (0),,,,,,,,
+TotalEnergy (3),,,,,,adeppady_m_dynamic_nodate; n_toosi_greenfog_nodate,,gunasekaran_fifer_nodate
+TrendCorrelation (1),,,j_gedeon_microservice_nodate,,,,,
+ValidationVerification (0),,,,,,,,

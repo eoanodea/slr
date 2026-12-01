@@ -1,0 +1,9 @@
+RQ2.2.P2 \ RQ3.1.P3  (studies reporting both: 14 of 39),CloudPlatform (1),ContainerRuntime (8),DataStore (2),EdgeIoTFramework (1),HardwarePlatform (4),MLFramework (2),NetworkingTech (4),OptimizationModeling (0),OrchestrationPlatform (8),OtherSoftware (3),ServerlessPlatform (1),ServiceMesh (1),Simulator (1)
+AgentBased (2),,,,,c_song_service_nodate; z_bellal_gas_nodate,,,,c_song_service_nodate,z_bellal_gas_nodate,,c_song_service_nodate,
+ContainerOrchestrated (1),,,,w_villegas-ch_adaptive_nodate,,,,,w_villegas-ch_adaptive_nodate,,,,
+ExternalDevice (2),,n_toosi_greenfog_nodate; v_berry_is_nodate,,,,,v_berry_is_nodate,,n_toosi_greenfog_nodate,,,,
+ExternalService (2),,m_xu_ibrownout_nodate; n_schmitt_online_nodate,,,,,,,m_xu_ibrownout_nodate,,,,
+ExternalTool (5),s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; z_xiang_x-man_nodate,gunasekaran_fifer_nodate,,s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate; valera_energy_nodate; z_xiang_x-man_nodate,,agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,,
+LocalApplication (1),,,,,khairy_simr_nodate,,,,,,,,khairy_simr_nodate
+RemoteAPI (1),,,,,,,valera_energy_nodate,,,,,,
+SystemIntegrated (3),,j_gedeon_microservice_nodate,j_gedeon_microservice_nodate,w_villegas-ch_adaptive_nodate,khairy_simr_nodate,j_gedeon_microservice_nodate,,,j_gedeon_microservice_nodate; w_villegas-ch_adaptive_nodate,j_gedeon_microservice_nodate,,,khairy_simr_nodate

@@ -1,0 +1,30 @@
+﻿parameter,ATLAS.ti code prefix (unchanged),tracker header,paper name (submitted),paper name (revised),note
+RQ1.1.P1,RQ1.1.P1_LifecycleStage,Lifecycle Stage,Energy Consideration Stage,Energy Consideration Stage,
+RQ1.1.P2,RQ1.1.P2_EnergyAwarenessStage,Energy Awareness Stage,Energy Intervention Stage,Energy Intervention Stage,
+RQ1.1.P3,RQ1.1.P3_IntegrationApproach,Integration Approach,Energy Optimisation Technique,Energy Optimisation Technique,
+RQ1.2.P1,RQ1.2.P1_ComponentType,Component Type,Component Type,Component Type,
+RQ1.2.P2,RQ1.2.P2_EnergyConsumptionSource,Energy consumption source,Energy consumption source,Energy consumption source,
+RQ1.2.P3,RQ1.2.P3_ComponentRelationship,Component Relationship,Component Relationship,Component Relationship,
+RQ2.1.P1,RQ2.1.P1_MeasurementLevel,Measurement Level,Measurement Level,Instrumentation Level,R3 C12: where energy data is captured
+RQ2.1.P2,RQ2.1.P2_MeasurementTechnique,Measurement Technique,Measurement Technique,Measurement Technique,
+RQ2.1.P3,RQ2.1.P3_DataCollection,Data Collection,Data Collection,Data Collection,
+RQ2.1.P4,RQ2.1.P4_ImplementationApproach,Implementation Approach,Implementation Approach,Implementation Approach,
+RQ2.2.P1,RQ2.2.P1_ToolType,Tool Type,Tool Type,Tool Type,
+RQ2.2.P2,RQ2.2.P2_DeploymentMethod,Deployment Method,Deployment Method,Deployment Method,
+RQ2.2.P3,RQ2.2.P3_AnalysisCapability,Analysis Capability,Analysis Capability,Analysis Capability,
+RQ2.2.P4,RQ2.2.P4_Granularity,Granularity,Granularity,Granularity,
+RQ2.3.P1,RQ2.3.P1_MetricType,Metric Type,Metric Type,Evaluation Dimension,R3 C12 (reviewer term)
+RQ2.3.P2,RQ2.3.P2_MeasurementScope,Measurement Scope,Measurement Scope,Evaluation Target,R3 C12: part of the system whose energy is evaluated
+RQ2.3.P3,RQ2.3.P3_NormalizationBasis,Normalization Basis,Normalization Basis,Normalization Basis,
+RQ2.3.P4,RQ2.3.P4_BusinessRelevance,Business Relevance,Business Relevance,Business Relevance,
+RQ3.1.P1,RQ3.1.P1_ModernizationStrategy,Energy Management Strategy,Energy Management Strategy,Energy Management Strategy,
+RQ3.1.P2,RQ3.1.P2_SolutionCategory,Tactic Category,Tactic Category,Tactic Category,
+RQ3.1.P3,RQ3.1.P3_ImplementationTechnologies,Implementation Technologies,Implementation Technologies,Implementation Technologies,
+RQ3.2.P1,RQ3.2.P1_QualityAttribute,Quality Attribute,Quality Attribute,Quality Attribute,
+RQ3.2.P2,RQ3.2.P2_TradeOffRelationship,Trade-off Relationship,Trade-off Relationship,Trade-off Relationship,
+RQ3.2.P3 (archived),RQ3.2.P3_TradeOffSeverity,Trade-off Severity,(dropped),(dropped),not processed
+RQ3.2.P4 (paper: RQ3.2.P3),RQ3.2.P4_TradeOffStrategy,Trade-off Strategy (header labelled RQ3.2.P3),Trade-off Strategy,Trade-off Strategy,paper numbers it RQ3.2.P3 after severity was dropped
+RQ3.3.P1,RQ3.3.P1_ChallengeType,Challenge Type,Challenge Type,Challenge Type,
+RQ3.3.P2,RQ3.3.P2_AdoptionPhase,Adoption Phase,Adoption Phase,Adoption Phase,
+RQ3.3.P3,RQ3.3.P3_ChallengeStatus,Challenge Status,Challenge Complexity,Challenge Status,row 5 (R1 C7); macro still says Complexity
+RQ3.3.P4,RQ3.3.P4_MitigationApproach,Mitigation Approach,Mitigation Approach,Mitigation Approach,

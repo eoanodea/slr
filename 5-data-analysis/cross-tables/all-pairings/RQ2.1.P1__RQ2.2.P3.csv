@@ -1,0 +1,11 @@
+RQ2.1.P1 \ RQ2.2.P3  (studies reporting both: 24 of 39),Comparison (2),ComponentBreakdown (4),EnergyGranularity (12),PatternDetection (1),PerformanceQoS (4),SecurityMetrics (1),Sustainability (0),TotalEnergy (9),TrendCorrelation (4),ValidationVerification (1)
+ApplicationSystem (2),,,n_schmitt_online_nodate,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+ClusterDatacenter (2),,,,,,,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,
+ContainerPod (5),,m_s_floroiu_anomaly_nodate,brondolin_black-box_nodate; calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate,m_s_floroiu_anomaly_nodate,brondolin_black-box_nodate,,,n_toosi_greenfog_nodate,g_h_prathama_green_nodate,
+Function (1),,,n_schmitt_online_nodate,,,,,,,
+HardwareComponent (5),s_r_chaudhry_improved_nodate,khairy_simr_nodate; z_xiang_x-man_nodate,khairy_simr_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,,,,c_song_service_nodate; s_r_chaudhry_improved_nodate,
+HostNode (17),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate,brondolin_black-box_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_bellal_gas_nodate,,brondolin_black-box_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,w_villegas-ch_adaptive_nodate,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; dinga_empirical_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,agos_jawaddi_sn_analyzing_nodate
+Network (1),,c_courageux-sudan_studying_nodate,,,,,,c_courageux-sudan_studying_nodate,,
+Request (5),,khairy_simr_nodate,a_mokhtari_towards_nodate; khairy_simr_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,,,adeppady_m_dynamic_nodate; n_toosi_greenfog_nodate,,
+Service (4),,m_s_floroiu_anomaly_nodate,calagna_a_enabling_nodate; h_h_a_valera_draceo_nodate; m_s_floroiu_anomaly_nodate; valera_energy_nodate,m_s_floroiu_anomaly_nodate,,,,h_h_a_valera_draceo_nodate,,
+ThreadProcess (1),,,brondolin_black-box_nodate,,brondolin_black-box_nodate,,,,,
