@@ -241,11 +241,10 @@ def compact_panel(a, d, p, colour, xmax, top=6, header=None, split=None, nrows=N
             a.barh(y, v, height=0.32, color=col, align="edge")
         _t(a, 0, y + 0.40, lab_, fontsize=7, va="bottom", ha="left")
         _t(a, v + xmax * 0.02, y + 0.16, str(v), fontsize=7, va="center")
-    a.set_ylim(-(nrows or len(rows)) + 0.35, 1.05)   # same row pitch in every panel of a figure
+    a.set_ylim(-(nrows or len(rows)) + 0.9, 1.05)   # same row pitch in every panel of a figure
     a.set_xlim(0, xmax * 1.12)
     a.axis("off")
     a.set_title(header or d.name(p), fontsize=7.5, loc="left", fontweight="bold")
-    _t(a, 0, -(nrows or len(rows)) + 0.82, f"{d.pid(p)} \u00b7 {len(d.reporting[p])} of {N} studies", fontsize=6.5, color="#555", va="top")
 
 
 
@@ -257,21 +256,52 @@ def _t(a, *args, **kw):
     return t
 
 
-def compact_figure(d, params, out, name, top=6, colours=None, splits=None, legend=None):
-    """One figure per sub-question: the parameters side by side. splits = {param: (classify, colours)};
-    legend = (title, {label: colour}) drawn under the figure."""
+GAP_IN = 0.15   # horizontal gap between sub-figures, inches
+
+
+def compact_figure(d, params, out, name, top=6, colours=None, splits=None, legend=None, caption="", legend_host=None):
+    """Writes <name>.pN.pdf per parameter (the paper's sub-figures; sub-caption 'RQx.y.Pz · n of 39 studies' is set
+    in LaTeX) and <name>.pdf, the same panels combined with those sub-captions drawn in.
+    splits = {param: (classify, colours)}; legend = (title, {label: colour}) explains the split panel; it is drawn
+    under that panel, or in the empty rows of legend_host (a shorter panel). caption: kept for reference only."""
     k = len(params)
-    rows = max(min(len(d.counts(p)), top + 1) for p in params)
-    h = 0.26 * rows + 0.35 + (0.25 if legend else 0)
-    fig, axs = plt.subplots(1, k, figsize=(FULL, h))
+    nr = max(min(len(d.counts(p)), top + 1) for p in params)
+    w = (FULL - (k - 1) * GAP_IN) / k
+    h = 0.26 * nr + 0.2
     xmax = max(max(d.counts(p).values()) for p in params)
+    lp = next(iter(splits or {}), None) if legend else None
+    cols_ = legend[1] if legend else {}
+    ncol = len(cols_) if len(cols_) <= 3 else 2
+    lh = (0.06 + 0.13 * -(-len(cols_) // ncol)) if lp and not legend_host else 0
+    top_m, cap = 0.17, 0.22
+    handles = lambda: [Rectangle((0, 0), 1, 1, color=c) for c in cols_.values()]
+
+    def draw(fig, a, i, p):
+        compact_panel(a, d, p, (colours or HUES)[i % len(HUES)], xmax, top, split=(splits or {}).get(p), nrows=nr)
+        if legend_host == p:   # legend in the empty rows under a short panel, titled with the panel it explains
+            used = min(len(d.counts(p)), top + 1)
+            a.legend(handles(), list(cols_), title=f"Bars in ({'abcdefgh'[params.index(lp)]}):", title_fontsize=6.5,
+                     alignment="left", loc="upper left", bbox_to_anchor=(0, -used + 0.55), bbox_transform=a.transData,
+                     frameon=False, fontsize=6.5, handlelength=1, handletextpad=0.4, borderaxespad=0, borderpad=0,
+                     labelspacing=0.3)
+        elif p == lp and not legend_host:
+            x0 = a.get_position().x0
+            fig.legend(handles(), list(cols_), loc="lower left", bbox_to_anchor=(x0, a.get_position().y0 - lh / fig.get_figheight()),
+                       ncol=ncol, frameon=False, fontsize=6.5, handlelength=1, handletextpad=0.4, columnspacing=1.0,
+                       borderaxespad=0, borderpad=0)
+
+    H = h + lh                                   # separate sub-figures, same axes box in every panel
     for i, p in enumerate(params):
-        nr = max(min(len(d.counts(q)), top + 1) for q in params)
-        compact_panel(axs[i], d, p, (colours or HUES)[i % len(HUES)], xmax, top, split=(splits or {}).get(p), nrows=nr)
-    if legend:
-        title_, cols = legend
-        fig.legend([Rectangle((0, 0), 0, 0, alpha=0)] + [Rectangle((0, 0), 1, 1, color=c) for c in cols.values()],
-                   [title_] + list(cols), title=None,
-                   loc="outside lower left", ncol=len(cols) + 1, frameon=False, fontsize=6.5,
-                   handlelength=1, handletextpad=0.4, columnspacing=1.2)
+        fig = plt.figure(figsize=(w, H), layout="none")
+        draw(fig, fig.add_axes([0, lh / H, 1, (H - lh - top_m) / H]), i, p)
+        save(fig, os.path.join(out, f"{name}.{d.pid(p).split('.')[-1].lower()}"))
+
+    Hc = H + cap                                 # combined figure, sub-captions drawn under each panel
+    fig = plt.figure(figsize=(FULL, Hc), layout="none")
+    for i, p in enumerate(params):
+        x0 = i * (w + GAP_IN) / FULL
+        a = fig.add_axes([x0, (lh + cap) / Hc, w / FULL, (H - lh - top_m) / Hc])
+        draw(fig, a, i, p)
+        fig.text(x0 + w / FULL / 2, 0.03 / Hc, f"({'abcdefgh'[i]}) {d.pid(p)} \u00b7 {len(d.reporting[p])} of {N} studies",
+                 ha="center", va="bottom", fontsize=7.5)
     save(fig, os.path.join(out, name))
