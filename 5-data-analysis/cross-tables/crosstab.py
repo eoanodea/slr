@@ -135,8 +135,8 @@ def main():
             out.append(rlab[x] + " &\n" + " &\n".join(cs) + r" \\")
         out.append(r"\hline")
         out.append(r"\end{tabular}")
-        out.append(f"\\caption{{{tex(pname.get(p, p))} ({pid}) by {tex(pname.get(q, q))} ({qid}): studies coded with both values. "
-                   f"Numbers in brackets give studies per value; {len(both)} of {N_STUDIES} studies report both parameters, and a study can appear in more than one cell.}}")
+        out.append(f"\\caption{{{tex(pname.get(p, p))} ({pid}) by {tex(pname.get(q, q))} ({qid}): "
+                   f"{len(both)} of {N_STUDIES} studies report both parameters; bracketed numbers count these studies.}}")
         if fname in NOTES:
             out[-1] = out[-1][:-1] + " " + NOTES[fname] + "}"
         out.append(f"\\label{{tab:{os.path.basename(fname)}}}")
