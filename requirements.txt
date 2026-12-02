@@ -18,3 +18,4 @@ selenium>=4.0.0
 webdriver-manager>=4.0.0
 
 dotenv
+openpyxl>=3.1
