@@ -17,7 +17,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # (file name, row parameter, column parameter) -- rows = first parameter, as in the submitted paper
 PAPER_TABLES = [
     ("rq1/rq1.1.p1_p3_mapping", "RQ1.1.P1", "RQ1.1.P3"),
-    ("rq1/rq1.1.p2_p3_mapping", "RQ1.1.P2", "RQ1.1.P3"),
     ("rq1/rq1.2.p1_p2_mapping", "RQ1.2.P1", "RQ1.2.P2"),
     ("rq1/rq1.2.p2_p3_mapping", "RQ1.2.P2", "RQ1.2.P3"),
     ("rq1/rq1.1.p1_rq1.2.p1_mapping", "RQ1.1.P1", "RQ1.2.P1"),
@@ -25,11 +24,9 @@ PAPER_TABLES = [
     ("rq2/rq2.1.p1_p2_mapping", "RQ2.1.P1", "RQ2.1.P2"),
     ("rq2/rq2.1.p2_p3_mapping", "RQ2.1.P2", "RQ2.1.P3"),
     ("rq2/rq2.2.p1_p3_mapping", "RQ2.2.P1", "RQ2.2.P3"),
-    ("rq2/rq2.2.p1_p2_mapping", "RQ2.2.P1", "RQ2.2.P2"),
     ("rq2/rq2.3.p1_p2_mapping", "RQ2.3.P1", "RQ2.3.P2"),
     ("rq2/rq2.1.p1_rq2.2.p1_mapping", "RQ2.1.P1", "RQ2.2.P1"),
     ("rq2/rq2.1.p1_rq2.3.p1_mapping", "RQ2.1.P1", "RQ2.3.P1"),
-    ("rq3/rq3.1.p1_p2_mapping", "RQ3.1.P1", "RQ3.1.P2"),
     ("rq3/rq3.2.p2_p1_mapping", "RQ3.2.P2", "RQ3.2.P1"),
     ("rq3/rq3.3.p1_p2_mapping", "RQ3.3.P1", "RQ3.3.P2"),
 ]
