@@ -60,6 +60,7 @@ Database searches conducted on Scopus, IEEE Xplore, and ACM Digital Library (201
 - [`1-paper-extraction/combine.ipynb`](1-paper-extraction/combine.ipynb) - Combine papers from different databases
 - [`2-screenings/2-preliminary-screening/combine-datasets.ipynb`](2-screenings/2-preliminary-screening/combine-datasets.ipynb) - Merge screening rounds
 - Screening automation scripts in `2-screenings/` directories
+- [`5-data-analysis/codebook/codebook.csv`](5-data-analysis/codebook/codebook.csv) - Definition of every value reported in the paper (paper and ATLAS.ti IDs, label, number of studies); [`codebook-mapping.csv`](5-data-analysis/codebook/codebook-mapping.csv) maps the original codes to the consolidated values
 - [`5-data-analysis/cross-tables/crosstab.py`](5-data-analysis/cross-tables/crosstab.py) - Cross-tables used in the paper, all 378 parameter pairings, and studies per value
 - [`6-data-visualisation/rq1/rq1.py`](6-data-visualisation/rq1/rq1.py), [`rq2.py`](6-data-visualisation/rq2/rq2.py), [`rq3.py`](6-data-visualisation/rq3/rq3.py) - Figures used in the paper
 

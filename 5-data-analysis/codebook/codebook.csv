@@ -1,0 +1,234 @@
+paper id,ATLAS.ti id,parameter,code,label,definition,studies
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Runtime,Runtime,energy is analysed or reported while the system is operating,26
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Deployment,Deployment,"energy is analysed or reported for placing, configuring or provisioning services on infrastructure",10
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Design,Design,"energy is analysed or reported for architecture or design decisions, before implementation",8
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Development,Development,"energy is analysed or reported during implementation (code, annotations, per-request parameters)",3
+RQ1.1.P1,RQ1.1.P1,Energy Consideration Stage,Maintenance,Maintenance,energy is analysed or reported when the system is evolved or maintained after release,1
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Runtime,Runtime,energy-aware mechanisms act while the system is operating,24
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Deployment,Deployment,energy-aware mechanisms act when services are placed or provisioned,6
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Design,Design,energy-aware mechanisms are introduced in the architecture or design,6
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Development,Development,energy-aware mechanisms are introduced during implementation,2
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Analysis,Analysis,energy-aware mechanisms are introduced during requirements or analysis,1
+RQ1.1.P2,RQ1.1.P2,Energy Intervention Stage,Configuration,Configuration,energy-aware mechanisms are introduced by configuring models or parameters before deployment,1
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeMonitoring,Runtime Monitoring,energy or resource use is observed during operation and used to inform decisions,16
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeAdaptation,Runtime Adaptation,the system reconfigures itself during operation in response to observed conditions,9
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimePowerManagement,Runtime Power Management,"hardware power states are controlled during operation (e.g. DVFS, C-states, device start/stop)",7
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeScheduling,Runtime Scheduling,"requests, tasks or services are assigned to resources during operation with energy as an objective",6
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,PlacementOptimization,Placement Optimization,"the placement of services on hosts is optimised, initially or by migration, with energy as an objective",5
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeDeploymentManagement,Runtime Deployment Management,"service instances are migrated, duplicated, started or stopped during operation",5
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,RuntimeAutoscaling,Runtime Autoscaling,the number of service or container instances is scaled during operation with energy as an objective,4
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,Brownout,Brownout,optional components are deactivated during operation to save energy,3
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,DesignTimeAnalysis,Design-Time Analysis,energy is evaluated on models of the architecture before deployment (e.g. queueing or stochastic models),3
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,QoSDrivenControl,QoS-Driven Control,runtime decisions trade energy against QoS targets,3
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,MetadataDrivenIntegration,Metadata-Driven Integration,services are annotated with sustainability metadata that guides decisions at runtime,2
+RQ1.1.P3,RQ1.1.P3,Energy Optimisation Technique,DesignTimeConstraints,Design-Time Constraints,energy-related constraints are specified and verified at design time,1
+RQ1.2.P1,RQ1.2.P1,Component Type,Service,Service,"logical service unit (microservice, service, software component, VNF)",25
+RQ1.2.P1,RQ1.2.P1,Component Type,HostNode,Host/Node,"machine running workloads: physical server, VM/cloud instance, edge or IoT device, node",20
+RQ1.2.P1,RQ1.2.P1,Component Type,ContainerPod,Container/Pod,"deployment unit (container, pod)",17
+RQ1.2.P1,RQ1.2.P1,Component Type,HardwareResource,Hardware Resource,"hardware resource whose usage drives energy (CPU, memory, storage)",11
+RQ1.2.P1,RQ1.2.P1,Component Type,NetworkElement,Network Element,"network interfaces, routers, links, network functions",6
+RQ1.2.P1,RQ1.2.P1,Component Type,PlatformComponent,Platform Component,"supporting platform service: gateway, load balancer, orchestrator, monitoring",4
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,CPU,CPU,"energy attributed to processor activity (cores, frequency, utilisation)",29
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,IdlePower,Idle Power,static power drawn by powered-on resources regardless of load,10
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Memory,Memory,energy attributed to main memory (RAM) use,10
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Network,Network,energy attributed to data transmission and network devices,10
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Storage,Storage,energy attributed to disk or storage I/O,6
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Device,Device,"energy of a whole end or IoT device, not broken down by resource",5
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Server,Server,"energy of a whole server, not broken down by resource",5
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,Computation,Computation,energy attributed to task processing without naming a specific resource,4
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,MaxPower,Maximum Power,"maximum power rating of a machine, used as a parameter of a power model",2
+RQ1.2.P2,RQ1.2.P2,Energy consumption source,FPGA,FPGA,energy of an FPGA accelerator,1
+RQ1.2.P3,RQ1.2.P3,Component Relationship,CommunicationOverhead,Communication Overhead,"energy caused by communication between services (calls, data transfer)",12
+RQ1.2.P3,RQ1.2.P3,Component Relationship,PlacementDependency,Placement Dependency,energy depends on where interacting services are placed relative to each other,5
+RQ1.2.P3,RQ1.2.P3,Component Relationship,DependencyCascade,Dependency Cascade,a change to one service propagates to dependent services and their energy use,4
+RQ1.2.P3,RQ1.2.P3,Component Relationship,ServiceDeactivation,Service Deactivation,"deactivating services, and the services that depend on them, changes energy use",4
+RQ1.2.P3,RQ1.2.P3,Component Relationship,RedundancyReplication,Redundancy/Replication,energy grows with the number of replicas or redundant instances and their coordination,3
+RQ1.2.P3,RQ1.2.P3,Component Relationship,SharedResourceContention,Shared Resource Contention,"co-located services compete for shared resources, affecting energy use and its attribution",3
+RQ1.2.P3,RQ1.2.P3,Component Relationship,StartUpBehavior,Start-up Behaviour,energy depends on cold versus warm starts of services or containers,3
+RQ1.2.P3,RQ1.2.P3,Component Relationship,Reconfiguration,Reconfiguration,reconfiguring communication paths or redistributing resources between components changes energy use,1
+RQ1.2.P3,RQ1.2.P3,Component Relationship,RequestBatching,Request Batching,grouping similar requests changes how components execute and their energy use,1
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,SchedulingResourceOptimization,Scheduling/Resource Optimisation,energy is reduced by allocating and scheduling work on available resources,12
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,PlacementMigration,Placement/Migration,energy is reduced by choosing or changing where services run,7
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,AutoscalingQoSControl,Autoscaling/QoS Control,energy is reduced by scaling capacity to demand within QoS bounds,5
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,BrownoutDeactivation,Brownout/Deactivation,energy is reduced by deactivating optional components or idle instances,5
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,PowerManagementDVFS,Power Management (DVFS),"energy is reduced by controlling hardware power states, mainly dynamic voltage and frequency scaling",5
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,RefactoringRearchitecting,Refactoring/Re-architecting,"energy is reduced by changing the structure of the application (decomposition, partitioning, refactoring)",5
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,OrchestrationProvisioning,Orchestration/Provisioning,energy is reduced by provisioning containers and servers through the orchestration layer,4
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,SustainabilityByDesign,Sustainability by Design,energy is addressed by adding sustainability concerns to the application design,4
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,ServerlessAdoption,Serverless Adoption,energy is reduced by adopting a serverless execution model,3
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,HardwareRedesign,Hardware Redesign,energy is reduced by designing specialised hardware for microservice workloads,2
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,Offloading,Offloading,"energy is reduced by moving computation to another device, edge node or accelerator",2
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,RedundancyDuplication,Redundancy/Duplication,energy and dependability are balanced by planning redundant or duplicated instances,2
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,WorkloadBatchingComputeOptimization,Workload Batching/Compute Optimisation,energy is reduced by batching requests or optimising how computation is executed,2
+RQ2.1.P1,RQ3.1.P1,Energy Management Strategy,CommunicationReconfiguration,Communication Reconfiguration,energy is reduced by reconfiguring communication paths between components,1
+RQ2.1.P2,RQ3.1.P2,Tactic Category,Scheduling,Scheduling,tactics that decide when and on which resource work runs,14
+RQ2.1.P2,RQ3.1.P2,Tactic Category,Autoscaling,Autoscaling,tactics that change the number of instances with demand,10
+RQ2.1.P2,RQ3.1.P2,Tactic Category,PlacementDeployment,Placement/Deployment,tactics that decide where services are deployed,9
+RQ2.1.P2,RQ3.1.P2,Tactic Category,WorkloadManagement,Workload Management,tactics that distribute or shape the workload across resources,8
+RQ2.1.P2,RQ3.1.P2,Tactic Category,Orchestration,Orchestration,tactics that coordinate services through the orchestration or chaining layer,6
+RQ2.1.P2,RQ3.1.P2,Tactic Category,PowerManagement,Power Management,"tactics that control hardware power states (e.g. DVFS, C-states)",6
+RQ2.1.P2,RQ3.1.P2,Tactic Category,RedundancyReplication,Redundancy/Replication,tactics that add or plan redundant instances,2
+RQ2.1.P2,RQ3.1.P2,Tactic Category,SustainabilityAwareDeployment,Sustainability-Aware Deployment,tactics that select deployments or workflows using sustainability information,2
+RQ2.1.P2,RQ3.1.P2,Tactic Category,WorkloadBatching,Workload Batching,tactics that group requests to process them together,2
+RQ2.1.P2,RQ3.1.P2,Tactic Category,CodeOptimization,Code Optimisation,tactics that change code to reduce resource use,1
+RQ2.1.P2,RQ3.1.P2,Tactic Category,SecurityAdaptation,Security Adaptation,tactics that adapt security mechanisms to device energy constraints,1
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,OrchestrationPlatform,Orchestration Platform,"container orchestration platforms (e.g. Kubernetes, KubeEdge)",15
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,ContainerRuntime,Container Runtime,container engines and runtimes (e.g. Docker),13
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,Simulator,Simulator,"simulation environments used to implement or evaluate the solution (e.g. CloudSim, custom simulators)",9
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,HardwarePlatform,Hardware Platform,"specific processors, boards or testbeds (e.g. Intel Xeon servers, CloudLab)",5
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,MLFramework,ML Framework,"machine-learning or reinforcement-learning libraries (e.g. TensorFlow, Stable Baselines)",4
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,NetworkingTech,Networking Technology,"networking technologies (e.g. P2P overlays, OpenFlow, container networking)",4
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,OtherSoftware,Other Software,"other application frameworks and tools (e.g. web frameworks, modelling tools, demo applications)",4
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,ServerlessPlatform,Serverless Platform,"serverless platforms (e.g. Apache OpenWhisk, Google Cloud Run)",4
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,CloudPlatform,Cloud Platform,"public cloud services (e.g. Amazon EC2, Google Cloud)",3
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,OptimizationModeling,Optimisation Modelling,"optimisation solvers and modelling languages (e.g. Gurobi, queueing networks)",3
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,DataStore,Data Store,databases and data stores (e.g. MongoDB),2
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,EdgeIoTFramework,Edge/IoT Framework,"edge and IoT frameworks (e.g. ROS, KubeEdge, EdgeMesh)",2
+RQ2.1.P3,RQ3.1.P3,Implementation Technologies,ServiceMesh,Service Mesh,service mesh infrastructure (e.g. Istio),1
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Performance,Performance,"measured responsiveness or capacity, such as latency, response time or throughput",29
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,QoSSLA,QoS/SLA,"compliance with service-level targets (QoS, SLA or SLO); kept separate from Performance where a study states such targets",12
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Cost,Cost,monetary cost of operating the system,6
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,ReliabilityAvailability,Reliability/Availability,"ability of the system to keep providing its service, including failure handling",5
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,UserExperience,User Experience,"quality as perceived by users (e.g. QoE, user-perceived delay)",4
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,ResourceUtilization,Resource Utilisation,how fully computing resources are used,3
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Sustainability,Sustainability,"environmental impact beyond energy, such as carbon or greenhouse-gas emissions",2
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Consistency,Consistency,consistency of replicated data,1
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,OutputQuality,Output Quality,quality of the results the system produces,1
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Scalability,Scalability,ability to handle growing load by adding resources,1
+RQ2.2.P1,RQ3.2.P1,Quality Attribute,Security,Security,protection against threats,1
+RQ2.2.P2,RQ3.2.P2,Trade-off Relationship,Competing,Competing,"improving energy efficiency costs the quality attribute (accepted, bounded or balanced by a policy)",32
+RQ2.2.P2,RQ3.2.P2,Trade-off Relationship,Complementary,Complementary,energy efficiency and the quality attribute improve together,5
+RQ2.2.P2,RQ3.2.P2,Trade-off Relationship,ContextDependent,Context-Dependent,"direction of the effect changes with conditions (load, scale, placement, service size)",3
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,AdaptivePolicy,Adaptive Policy,a runtime policy that adjusts behaviour to balance energy and the affected attribute,10
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,Scheduling,Scheduling,a scheduling algorithm that weighs energy against the affected attribute,8
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,AutoscalingQoSControl,Autoscaling/QoS Control,scaling decisions constrained by QoS or latency bounds,5
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,BrownoutOptionality,Brownout/Optionality,deactivating optional components when the trade-off requires it,5
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,ColdStartMitigation,Cold-Start Mitigation,reusing warm containers or keeping services alive to avoid cold-start costs,5
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,OptimizationMultiObjective,Multi-Objective Optimisation,optimising energy and the affected attribute jointly as objectives,5
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,Tuning,Tuning,adjusting configuration parameters to an acceptable balance,4
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,PlacementColocationCaching,Placement/Co-location/Caching,placing services together or caching data to reduce the cost of the trade-off,3
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,RLBasedControl,RL-Based Control,a reinforcement-learning controller that learns the balance,3
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,HardwareAcceleration,Hardware Acceleration,offloading work to specialised hardware,2
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,ReconfigurationRedistribution,Reconfiguration/Redistribution,reconfiguring the workflow or redistributing load between components,2
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,ReplicationScaling,Replication Scaling,choosing the number of replicas or redundancy level,2
+RQ2.2.P3,RQ3.2.P4,Trade-off Strategy,MigrationDuplication,Migration/Duplication,migrating or duplicating service instances,1
+RQ2.3.P1,RQ3.3.P1,Challenge Type,EvaluationValidity,Evaluation Validity,"limits on how far the reported evaluation supports its conclusions (e.g. simplified setups, assumed parameters, small datasets)",11
+RQ2.3.P1,RQ3.3.P1,Challenge Type,ResourceOrchestration,Resource Orchestration,"difficulty of managing or coordinating resources and services across hosts, edge or cloud",11
+RQ2.3.P1,RQ3.3.P1,Challenge Type,Measurement,Measurement,"difficulty of measuring or attributing energy (overhead, skills, external dependencies)",9
+RQ2.3.P1,RQ3.3.P1,Challenge Type,PredictabilityControl,Predictability/Control,unpredictable load or behaviour that makes energy-aware control difficult,9
+RQ2.3.P1,RQ3.3.P1,Challenge Type,DeploymentOperational,Deployment/Operational,"practical problems of deploying and running the solution (isolation, consolidation, environments)",6
+RQ2.3.P1,RQ3.3.P1,Challenge Type,Organisational,Organisational,"people- and organisation-related barriers (awareness, knowledge, priorities)",4
+RQ2.3.P1,RQ3.3.P1,Challenge Type,Tooling,Tooling,missing or immature tools,4
+RQ2.3.P1,RQ3.3.P1,Challenge Type,DataAvailability,Data Availability,"missing, incomplete or hard-to-share data",2
+RQ2.3.P1,RQ3.3.P1,Challenge Type,PerformanceInterference,Performance Interference,energy mechanisms that interfere with the performance guarantees of co-located services,1
+RQ2.3.P1,RQ3.3.P1,Challenge Type,Programmability,Programmability,lack of programming or system support on the target hardware,1
+RQ2.3.P1,RQ3.3.P1,Challenge Type,ResourceHeterogeneity,Resource Heterogeneity,heterogeneous devices with differing capabilities and energy budgets,1
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Operation,Operation,the challenge arises while the system is operating,22
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Design,Design,the challenge arises during architecture or design,7
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Implementation,Implementation,the challenge arises during implementation,6
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Evaluation,Evaluation,the challenge arises when evaluating or validating the solution,3
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Deployment,Deployment,the challenge arises when deploying the system,2
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Planning,Planning,the challenge arises when planning the system or its adoption,1
+RQ2.3.P2,RQ3.3.P2,Adoption Phase,Production,Production,the challenge arises in software production as a whole,1
+RQ2.3.P3,RQ3.3.P3,Challenge Status,Addressed,Addressed,the problem that the study's own solution targets,35
+RQ2.3.P3,RQ3.3.P3,Challenge Status,Remaining,Remaining,"a limitation of the study's own solution, reported by its authors",18
+RQ2.3.P3,RQ3.3.P3,Challenge Status,Unaddressed,Unaddressed,a field-level barrier that the study does not tackle,8
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,MonitoringInstrumentation,Monitoring/Instrumentation,mitigation through better monitoring or instrumentation,5
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,ApplicationDesignChange,Application Design Change,mitigation by changing the application design or its configuration,4
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,ToolingEnhancement,Tooling Enhancement,mitigation by building or improving tools,4
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,LearningBasedControl,Learning-Based Control,"mitigation through learned or predictive control (e.g. LSTM, bandits)",3
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,ModelBasedOptimization,Model-Based Optimisation,"mitigation through model-based optimisation (e.g. NSGA-II, integer programming)",3
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,ProvisioningOrchestration,Provisioning/Orchestration,mitigation through dynamic provisioning of containers and servers,3
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,SchedulingOptimization,Scheduling Optimization,mitigation through improved scheduling,3
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,TestingBenchmarking,Testing/Benchmarking,mitigation through testing and benchmarking,3
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,HardwareRedesign,Hardware Redesign,mitigation by redesigning hardware,2
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,PlacementOptimization,Placement Optimization,mitigation through optimised placement,2
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,PowerManagement,Power Management,mitigation through power-management mechanisms,2
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,BrownoutOptionality,Brownout/Optionality,mitigation by deactivating optional components,1
+RQ2.3.P4,RQ3.3.P4,Mitigation Approach,TrainingGuidelines,Training/Guidelines,mitigation through training or guidelines for practitioners,1
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,HostNode,Host/Node,"machine running workloads: physical server, VM/cloud instance, edge or IoT device, node",27
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,HardwareComponent,Hardware Component,"part of a machine: CPU package/core, memory, accelerator (FPGA)",7
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,ContainerPod,Container/Pod,"deployment unit (container, pod)",6
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,Request,Request,"single request, task or job execution",6
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,Service,Service,"logical service unit (microservice, service, software component, VNF)",4
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,ClusterDatacenter,Cluster/Data Centre,"group of hosts: cluster, data centre",3
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,ApplicationSystem,Application/System,"whole application, system or scenario",2
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,Network,Network,network elements and links,2
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,Function,Function,code-level or serverless function,1
+RQ3.1.P1,RQ2.1.P1,Instrumentation Level,ThreadProcess,Thread/Process,OS thread or process,1
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,AnalyticalPowerModel,Analytical Power Model,"analytical model (utilisation-based or per-component equations), typically in simulators",17
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,HardwareInterface,Hardware Interface (e.g. RAPL),"readings from on-chip or device interfaces (RAPL/MSR via Turbostat, Power Gadget; battery fuel gauge). Note: RAPL is itself an on-chip model, not a sensor (Schmitt, citing Intel)",9
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,PhysicalPowerMeter,Physical Power Meter,external meter or PDU measuring power at the machine/socket,5
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,SoftwareEstimator,Software Estimator,"software power meters that estimate power from utilisation/counters (Kepler, Scaphandre, powertop)",4
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,FormalStochasticModel,Formal Stochastic Model,"formal/stochastic model (Petri nets, probabilistic model checking)",2
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,MicroarchitecturalModel,Microarchitectural Model,"architecture-level power simulator (McPAT, GPUWattch, Xilinx XPE)",2
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,RegressionModel,Regression Model,statistical model fitted to measured power,2
+RQ3.1.P2,RQ2.1.P2,Measurement Technique,UtilisationProxy,Utilisation Proxy,energy not measured or modelled; efficiency inferred from resource utilisation alone,1
+RQ3.1.P3,RQ2.1.P3,Data Collection,Simulation,Simulation,energy data are produced by a simulator,14
+RQ3.1.P3,RQ2.1.P3,Data Collection,Monitoring,Monitoring,"energy or resource data are collected continuously during operation (e.g. Prometheus, eBPF)",13
+RQ3.1.P3,RQ2.1.P3,Data Collection,Sampling,Sampling,energy or resource data are collected at fixed intervals or over repeated runs,7
+RQ3.1.P3,RQ2.1.P3,Data Collection,APICounterReadout,API Counter Readout,"energy values are read from hardware or OS counters through an API (e.g. RAPL, battery counter)",3
+RQ3.1.P3,RQ2.1.P3,Data Collection,TracingProfiling,Tracing/Profiling,energy is associated with execution traces or profiles,3
+RQ3.1.P3,RQ2.1.P3,Data Collection,Logging,Logging,energy-relevant data are taken from operational logs,1
+RQ3.2.P1,RQ2.2.P1,Tool Type,EnergyMeter,Energy Meter,a tool or interface that reports energy or power readings (hardware meter or on-chip interface),13
+RQ3.2.P1,RQ2.2.P1,Tool Type,Simulator,Simulator,"a simulator that computes energy (e.g. CloudSim, NS-3)",12
+RQ3.2.P1,RQ2.2.P1,Tool Type,MonitoringPlatform,Monitoring Platform,"a platform that collects and aggregates runtime metrics (e.g. Prometheus, eBPF-based agents)",6
+RQ3.2.P1,RQ2.2.P1,Tool Type,EnergyEstimationTool,Energy Estimation Tool,"a software tool that estimates energy from utilisation or counters (e.g. Kepler, Powertop)",3
+RQ3.2.P1,RQ2.2.P1,Tool Type,BenchmarkGenerator,Benchmark Generator,a benchmark or load generator used to drive energy experiments,2
+RQ3.2.P1,RQ2.2.P1,Tool Type,ModelChecker,Model Checker,a tool that evaluates formal models of the system (e.g. probabilistic model checking),2
+RQ3.2.P1,RQ2.2.P1,Tool Type,Framework,Framework,"the study's own software framework, used as the analysis tool",1
+RQ3.2.P1,RQ2.2.P1,Tool Type,OSAPI,OS API,an operating-system API that exposes energy data (e.g. Android BatteryManager),1
+RQ3.2.P2,RQ2.2.P2,Deployment Method,ExternalTool,External Tool,the tool runs separately from the system under study,5
+RQ3.2.P2,RQ2.2.P2,Deployment Method,AgentBased,Agent-Based,an agent runs on each monitored node or container,4
+RQ3.2.P2,RQ2.2.P2,Deployment Method,SystemIntegrated,System Integrated,"the tool is built into the system, kernel or OS",4
+RQ3.2.P2,RQ2.2.P2,Deployment Method,ExternalDevice,External Device,a hardware device attached to the machines,3
+RQ3.2.P2,RQ2.2.P2,Deployment Method,ExternalService,External Service,a remote service or backend receives and processes the data,3
+RQ3.2.P2,RQ2.2.P2,Deployment Method,LocalApplication,Local Application,a desktop or local application,2
+RQ3.2.P2,RQ2.2.P2,Deployment Method,ContainerOrchestrated,Container Orchestrated,the tool is deployed as containers managed by the orchestrator,1
+RQ3.2.P2,RQ2.2.P2,Deployment Method,RemoteAPI,Remote API,the tool is accessed through a remote API,1
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,EnergyGranularity,Energy Granularity,"energy reported per unit, such as per container, service or execution",12
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,TotalEnergy,Total Energy,total energy consumption of the system or run,9
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,ComponentBreakdown,Component Breakdown,"energy split across components, services or requests",4
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,PerformanceQoS,Performance/QoS,performance or QoS reported alongside energy,4
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,TrendCorrelation,Trend Correlation,trends over time or correlations between energy and other metrics,4
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,Comparison,Comparison,comparison of energy across configurations or alternatives,2
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,PatternDetection,Pattern Detection,detection of energy-consuming patterns,2
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,SecurityMetrics,Security Metrics,security metrics reported alongside energy,1
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,Sustainability,Sustainability,sustainability ratings or indicators,1
+RQ3.2.P3,RQ2.2.P3,Analysis Capability,ValidationVerification,Validation/Verification,verification of energy figures or models,1
+RQ3.2.P4,RQ2.2.P4,Granularity,HostNode,Host/Node,"machine running workloads: physical server, VM/cloud instance, edge or IoT device, node",22
+RQ3.2.P4,RQ2.2.P4,Granularity,HardwareComponent,Hardware Component,"part of a machine: CPU package/core, memory, accelerator (FPGA)",5
+RQ3.2.P4,RQ2.2.P4,Granularity,Request,Request,"single request, task or job execution",5
+RQ3.2.P4,RQ2.2.P4,Granularity,ContainerPod,Container/Pod,"deployment unit (container, pod)",4
+RQ3.2.P4,RQ2.2.P4,Granularity,Service,Service,"logical service unit (microservice, service, software component, VNF)",4
+RQ3.2.P4,RQ2.2.P4,Granularity,Function,Function,code-level or serverless function,2
+RQ3.2.P4,RQ2.2.P4,Granularity,ClusterDatacenter,Cluster/Data Centre,"group of hosts: cluster, data centre",1
+RQ3.2.P4,RQ2.2.P4,Granularity,Network,Network,network elements and links,1
+RQ3.2.P4,RQ2.2.P4,Granularity,ThreadProcess,Thread/Process,OS thread or process,1
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Energy,Energy,"energy consumed, in joules or kWh",25
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Power,Power,"rate of energy use, in watts",22
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,EnergyEfficiency,Energy Efficiency,"energy related to useful work or to a baseline (e.g. per execution, savings in %)",10
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Performance,Performance,performance metrics reported as part of the energy evaluation,6
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Sustainability,Sustainability,environmental metrics such as carbon emissions or PUE,5
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,DerivedScore,Derived Score,composite scores defined by the study,4
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Cost,Cost,monetary cost of energy or operation,3
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,Utilization,Utilisation,resource utilisation reported as part of the energy evaluation,3
+RQ3.3.P1,RQ2.3.P1,Evaluation Dimension,EnergyRate,Energy Rate,energy per unit of time reported as a consumption or loss rate,2
+RQ3.3.P2,RQ2.3.P2,Evaluation Target,Infrastructure,Infrastructure,"hosts, clusters or data centre as a whole",22
+RQ3.3.P2,RQ2.3.P2,Evaluation Target,ApplicationSystem,Application/System,"whole application, system or scenario",14
+RQ3.3.P2,RQ2.3.P2,Evaluation Target,Service,Service,"logical service unit (microservice, service, software component, VNF)",11
+RQ3.3.P2,RQ2.3.P2,Evaluation Target,ContainerPod,Container/Pod,"deployment unit (container, pod)",1
+RQ3.3.P2,RQ2.3.P2,Evaluation Target,Network,Network,network elements and links,1
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Request,Request,per request or request type,8
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Time,Time,per time window,7
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Coverage,Coverage,relative to the share of the system covered (e.g. annotated design elements),2
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,CPUUtilization,CPU Utilisation,relative to CPU utilisation,1
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Execution,Execution,per execution,1
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,LinkUtilization,Link Utilisation,relative to network link utilisation,1
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Power,Power,relative to power consumption,1
+RQ3.3.P3,RQ2.3.P3,Normalization Basis,Scenario,Scenario,per evaluation scenario,1
+RQ3.3.P4,RQ2.3.P4,Business Relevance,QoS,QoS,energy framed in relation to quality of service,16
+RQ3.3.P4,RQ2.3.P4,Business Relevance,SLASLO,SLA/SLO,energy framed in relation to SLA or SLO compliance,10
+RQ3.3.P4,RQ2.3.P4,Business Relevance,Cost,Cost,energy framed in relation to operating cost,8
+RQ3.3.P4,RQ2.3.P4,Business Relevance,UserExperience,User Experience,"energy framed in relation to the user experience (e.g. battery life, perceived delay)",8
+RQ3.3.P4,RQ2.3.P4,Business Relevance,TaskOutcome,Task Outcome,energy framed in relation to task success,1
