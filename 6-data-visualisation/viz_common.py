@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared plotting helpers for the results figures (imported by rq1/rq1.py, rq2/rq2.py, rq3/rq3.py).
+"""Shared plotting helpers for the results figures (imported by rq1/rq1.py, rq3/rq3.py, rq2/rq2.py).
 
 Counts are studies (a study counts once per value); every panel states how many of the
 39 studies report the parameter.
@@ -28,12 +28,12 @@ GREY = "#d4d4d4"
 FIGURES = [  # (file, parameters, special layout)
     ("rq1.1", ["RQ1.1.P1", "RQ1.1.P2", "RQ1.1.P3"], "lifecycle"),
     ("rq1.2", ["RQ1.2.P1", "RQ1.2.P2", "RQ1.2.P3"], None),
-    ("rq2.1", ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3", "RQ2.1.P4"], "measured"),
-    ("rq2.2", ["RQ2.2.P1", "RQ2.2.P2", "RQ2.2.P3", "RQ2.2.P4"], None),
-    ("rq2.3", ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], None),
-    ("rq3.1", ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3"], None),
-    ("rq3.2", ["RQ3.2.P1", "RQ3.2.P4"], "relationship"),
-    ("rq3.3", ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], None),
+    ("rq3.1", ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3", "RQ2.1.P4"], "measured"),
+    ("rq3.2", ["RQ2.2.P1", "RQ2.2.P2", "RQ2.2.P3", "RQ2.2.P4"], None),
+    ("rq3.3", ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], None),
+    ("rq2.1", ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3"], None),
+    ("rq2.2", ["RQ3.2.P1", "RQ3.2.P4"], "relationship"),
+    ("rq2.3", ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], None),
 ]
 LIFECYCLE = ["Analysis", "Design", "Development", "Configuration", "Deployment", "Runtime", "Maintenance"]
 MEASURED = {"PhysicalPowerMeter", "HardwareInterface", "SoftwareEstimator"}   # RQ2.1.P2 values that measure

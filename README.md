@@ -65,6 +65,8 @@ Database searches conducted on Scopus, IEEE Xplore, and ACM Digital Library (201
 
 All counts are numbers of **studies**: a study counts once per value, however many times the code was applied.
 
+**Parameter IDs.** The ATLAS.ti project and export use the original codebook IDs, in which RQ2 is measurement and RQ3 is solutions. The paper swaps the two (RQ2 = solutions, RQ3 = measurement; ATLAS.ti RQ3.2.P4 Trade-off Strategy is RQ2.2.P3). Output file names, table captions and the `paper id` column of `value-counts.csv` use the paper numbering; `all-pairings/` and the first column of `value-counts.csv` use the ATLAS.ti IDs. The mapping is `paper_id()` in `5-data-analysis/slr_data.py`.
+
 ## 🚀 Getting Started
 
 ### Prerequisites

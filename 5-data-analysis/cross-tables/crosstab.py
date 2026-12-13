@@ -21,17 +21,17 @@ PAPER_TABLES = [
     ("rq1/rq1.2.p2_p3_mapping", "RQ1.2.P2", "RQ1.2.P3"),
     ("rq1/rq1.1.p1_rq1.2.p1_mapping", "RQ1.1.P1", "RQ1.2.P1"),
     ("rq1/rq1.1.p2_rq1.2.p2_mapping", "RQ1.1.P2", "RQ1.2.P2"),
-    ("rq2/rq2.1.p1_p2_mapping", "RQ2.1.P1", "RQ2.1.P2"),
-    ("rq2/rq2.1.p2_p3_mapping", "RQ2.1.P2", "RQ2.1.P3"),
-    ("rq2/rq2.2.p1_p3_mapping", "RQ2.2.P1", "RQ2.2.P3"),
-    ("rq2/rq2.3.p1_p2_mapping", "RQ2.3.P1", "RQ2.3.P2"),
-    ("rq2/rq2.1.p1_rq2.2.p1_mapping", "RQ2.1.P1", "RQ2.2.P1"),
-    ("rq2/rq2.1.p1_rq2.3.p1_mapping", "RQ2.1.P1", "RQ2.3.P1"),
-    ("rq3/rq3.2.p2_p1_mapping", "RQ3.2.P2", "RQ3.2.P1"),
-    ("rq3/rq3.3.p1_p2_mapping", "RQ3.3.P1", "RQ3.3.P2"),
+    ("rq3/rq3.1.p1_p2_mapping", "RQ2.1.P1", "RQ2.1.P2"),
+    ("rq3/rq3.1.p2_p3_mapping", "RQ2.1.P2", "RQ2.1.P3"),
+    ("rq3/rq3.2.p1_p3_mapping", "RQ2.2.P1", "RQ2.2.P3"),
+    ("rq3/rq3.3.p1_p2_mapping", "RQ2.3.P1", "RQ2.3.P2"),
+    ("rq3/rq3.1.p1_rq3.2.p1_mapping", "RQ2.1.P1", "RQ2.2.P1"),
+    ("rq3/rq3.1.p1_rq3.3.p1_mapping", "RQ2.1.P1", "RQ2.3.P1"),
+    ("rq2/rq2.2.p2_p1_mapping", "RQ3.2.P2", "RQ3.2.P1"),
+    ("rq2/rq2.3.p1_p2_mapping", "RQ3.3.P1", "RQ3.3.P2"),
 ]
 NOTES = {  # study-specific caveats printed under a table (decided in row 6)
-    "rq3/rq3.2.p2_p1_mapping": "In \\cite{s_r_chaudhry_improved_nodate}, performance improves together with energy (complementary), while resource utilisation is balanced against it (competing); because coding is per study, its cells also show the two other combinations.",
+    "rq2/rq2.2.p2_p1_mapping": "In \\cite{s_r_chaudhry_improved_nodate}, performance improves together with energy (complementary), while resource utilisation is balanced against it (competing); because coding is per study, its cells also show the two other combinations.",
 }
 
 def bib_title_keys(path):
