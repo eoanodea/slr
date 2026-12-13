@@ -14,6 +14,13 @@ DEFAULT_NAMES = os.path.join(HERE, "cross-tables", "parameter-names.csv")
 N_STUDIES = 39
 SKIP = {"RQ3.2.P3"}                  # Trade-off Severity: dropped from the paper
 PAPER_ID = {"RQ3.2.P4": "RQ3.2.P3"}  # ATLAS.ti RQ3.2.P4 is reported as RQ3.2.P3 in the paper
+RQ_SWAP = {"RQ2": "RQ3", "RQ3": "RQ2"}  # revision: RQ2 (measurement) and RQ3 (solutions) swapped in the paper
+
+
+def paper_id(p):
+    """ATLAS.ti parameter ID -> ID printed in the paper."""
+    q = PAPER_ID.get(p, p)
+    return RQ_SWAP.get(q[:3], q[:3]) + q[3:]
 
 
 def norm(s):
@@ -62,7 +69,7 @@ class Data:
         return self.names.get(p, p)
 
     def pid(self, p):
-        return PAPER_ID.get(p, p)
+        return paper_id(p)
 
     def counts(self, p):
         return {v: len(s) for v, s in self.values[p].items()}

@@ -11,7 +11,7 @@ Outputs:
 """
 import sys, re, csv, os, itertools, argparse, collections
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from slr_data import Data, N_STUDIES, PAPER_ID, norm
+from slr_data import Data, N_STUDIES, PAPER_ID, paper_id, norm
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # (file name, row parameter, column parameter) -- rows = first parameter, as in the submitted paper
@@ -84,7 +84,7 @@ def main():
         for p in params:
             for v, k in sorted(coded[p].items(), key=lambda x: (-len(x[1]), x[0])):
                 if k:
-                    w.writerow([p, PAPER_ID.get(p, p), pname.get(p, ""), v, L(p, v), len(k), len(d.reporting[p]), round(100 * len(k) / N_STUDIES, 1)])
+                    w.writerow([p, paper_id(p), pname.get(p, ""), v, L(p, v), len(k), len(d.reporting[p]), round(100 * len(k) / N_STUDIES, 1)])
     # all pairings
     for p, q in itertools.combinations(params, 2):
         va, vb, cells, both = crosstab(coded, p, q)
@@ -103,7 +103,7 @@ def main():
             cells = {(x, y): c for (y, x), c in cells.items()}
         k = len(cols)
         star = ""
-        pid, qid = PAPER_ID.get(p, p), PAPER_ID.get(q, q)
+        pid, qid = paper_id(p), paper_id(q)
         # column widths follow content: first column fits the longest row label (capped), the others are
         # proportional to their longest cell (number of citations) or header, so short columns stay narrow
         rlab = {x: f"{tex(L(p, x))} ({len(va[x] & both)})" for x in rows}
