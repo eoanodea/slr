@@ -18,11 +18,12 @@ A systematic literature review investigating how energy efficiency is addressed 
 │   ├── 2-preliminary-screening/ # Preliminary relevance screening
 │   ├── 3-primary-screening/     # Primary screening with inclusion criteria
 │   ├── 4-seconday-screening/    # Secondary screening and validation
+│   ├── 5-final-screening/       # Candidates of the full-text screening (58 studies, before the final selection)
 │   └── automate-ic.py          # Automation script for inclusion criteria
 ├── 3-snowball/                   # Snowballing for additional papers
 ├── 4-data-extraction/            # Data extraction
-│   ├── dataset/                 # Final set of 39 primary studies (.bib, .csv, .ris)
-│   └── driver.py, prompt*.      # LLM-assisted extraction scripts (not used for the reported data)
+│   ├── included-studies/        # Final set of 39 primary studies (.bib, .csv, .ris)
+│   └── llm-extraction-unused/   # Exploratory LLM extraction, abandoned; not used for any reported result
 ├── 5-data-analysis/              # Coding and analysis
 │   ├── Atlas_ti_export_dec_1.xlsx   # ATLAS.ti Code-Document export (codes × 39 studies)
 │   ├── Atlas_ti_export_dec_2026.atlasti # ATLAS.ti project

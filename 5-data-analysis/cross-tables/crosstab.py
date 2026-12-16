@@ -60,7 +60,7 @@ def crosstab(coded, a, b):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--export", default=os.path.join(HERE, "..", "Atlas_ti_export_dec_1.xlsx"))
-    ap.add_argument("--bib", default=os.path.join(HERE, "..", "..", "4-data-extraction", "dataset", "final-dataset.bib"))
+    ap.add_argument("--bib", default=os.path.join(HERE, "..", "..", "4-data-extraction", "included-studies", "final-dataset.bib"))
     ap.add_argument("--out", default=HERE)
     a = ap.parse_args()
     d = Data(a.export)
