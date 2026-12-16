@@ -8,19 +8,16 @@ import csv, os, re, unicodedata, collections
 import openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_EXPORT = os.path.join(HERE, "Atlas_ti_export_dec_1.xlsx")
+DEFAULT_EXPORT = os.path.join(HERE, "Atlas_ti_export_dec_16.xlsx")
 DEFAULT_LABELS = os.path.join(HERE, "cross-tables", "labels.csv")
 DEFAULT_NAMES = os.path.join(HERE, "cross-tables", "parameter-names.csv")
 N_STUDIES = 39
-SKIP = {"RQ3.2.P3"}                  # Trade-off Severity: dropped from the paper
-PAPER_ID = {"RQ3.2.P4": "RQ3.2.P3"}  # ATLAS.ti RQ3.2.P4 is reported as RQ3.2.P3 in the paper
-RQ_SWAP = {"RQ2": "RQ3", "RQ3": "RQ2"}  # revision: RQ2 (measurement) and RQ3 (solutions) swapped in the paper
+SKIP = set()                         # parameters coded but not reported (none since Trade-off Severity was removed)
 
 
 def paper_id(p):
-    """ATLAS.ti parameter ID -> ID printed in the paper."""
-    q = PAPER_ID.get(p, p)
-    return RQ_SWAP.get(q[:3], q[:3]) + q[3:]
+    """ID printed in the paper. ATLAS.ti codes use the paper IDs since the revision (RQ2/RQ3 swap applied in ATLAS.ti)."""
+    return p
 
 
 def norm(s):
@@ -54,7 +51,7 @@ class Data:
         if labels and os.path.exists(labels):
             for r in csv.DictReader(open(labels, encoding="utf-8-sig")):
                 self.labels[(r["parameter"], r["value"])] = r["label"]
-        self.names = {"RQ3.2.P4": "Trade-off Strategy"}
+        self.names = {}
         if names and os.path.exists(names):
             for r in csv.DictReader(open(names, encoding="utf-8-sig")):
                 self.names[r["parameter"].split(" ")[0]] = r["paper name (revised)"]

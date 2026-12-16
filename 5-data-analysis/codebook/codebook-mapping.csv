@@ -1,69 +1,69 @@
-paper id,ATLAS.ti id,original code,action,consolidated code,study-specific exceptions,basis
-RQ1.2.P1,RQ1.2.P1,Microservice,merge into,Service,,microservice = logical service unit
-RQ1.2.P1,RQ1.2.P1,Container,rename,ContainerPod,,deployment unit
-RQ1.2.P1,RQ1.2.P1,Server,rename,HostNode,,
-RQ1.2.P1,RQ1.2.P1,CPU,rename,HardwareResource,,
-RQ1.2.P1,RQ1.2.P1,Service,keep,Service,,"""service"" used for microservices in all 9 studies"
-RQ1.2.P1,RQ1.2.P1,Node,merge into,HostNode,,
-RQ1.2.P1,RQ1.2.P1,Memory,merge into,HardwareResource,,
-RQ1.2.P1,RQ1.2.P1,NetworkComponent,rename,NetworkElement,,"interfaces, routers, links, network functions"
-RQ1.2.P1,RQ1.2.P1,Component,merge into,Service,,"software/application components = service units (Cortellessa: UML software components; Xu x2, Villegas: components/microservices); SIMR: target unclear (APIs or caches), no recode - SIMR already has Service and Memory->HardwareResource, so study counts are unchanged (Eoan 2026-11-30)"
-RQ1.2.P1,RQ1.2.P1,Device,merge into,HostNode,,edge/IoT devices host services
-RQ1.2.P1,RQ1.2.P1,Pod,merge into,ContainerPod,,deployment unit
-RQ1.2.P1,RQ1.2.P1,Gateway,rename,PlatformComponent,,
-RQ1.2.P1,RQ1.2.P1,Orchestrator,merge into,PlatformComponent,,
-RQ1.2.P1,RQ1.2.P1,Storage,merge into,HardwareResource,,
-RQ1.2.P1,RQ1.2.P1,VirtualMachine,merge into,HostNode,,VMs act as hosts for containers in both studies
-RQ1.2.P1,RQ1.2.P1,LoadBalancer,merge into,PlatformComponent,,
-RQ1.2.P1,RQ1.2.P1,MonitoringComponent,merge into,PlatformComponent,,
-RQ3.1.P1,RQ2.1.P1,Hardware,rename,HostNode,z_xiang_x-man_nodate -> HardwareComponent; saboor_a_containerized_nodate -> HardwareComponent; c_song_service_nodate -> HardwareComponent; khairy_simr_nodate -> HardwareComponent; antoniou_agile_nodate -> HardwareComponent; s_r_chaudhry_improved_nodate -> HardwareComponent; i_f_model-driven_nodate -> HostNode,"bare ""Hardware"" resolved from extraction text, RQ2.2.P4 text and full text: machine/server/node power -> HostNode (Schmitt, Dinga: physical meter at machine; Wang: edge-server energy; Toosi: ePDU server); CPU/core/chip/FPGA -> HardwareComponent"
-RQ3.1.P1,RQ2.1.P1,ServerHost,merge into,HostNode,,
-RQ3.1.P1,RQ2.1.P1,ContainerPod,keep,ContainerPod,,
-RQ3.1.P1,RQ2.1.P1,Request,keep,Request,,
-RQ3.1.P1,RQ2.1.P1,NodeDevice,merge into,HostNode,,
-RQ3.1.P1,RQ2.1.P1,Application,rename,ApplicationSystem,,
-RQ3.1.P1,RQ2.1.P1,ClusterDatacenter,keep,ClusterDatacenter,,
-RQ3.1.P1,RQ2.1.P1,Component,merge into,Service,e_ahvar_deca_nodate -> HostNode,"DRACeo: ""microservice level""; DECA full text: energy of computing nodes (CN) + network elements"
-RQ3.1.P1,RQ2.1.P1,OS,merge into,HostNode,,Gedeon: Android Battery Manager on the device; Chaudhry: OS/node level
-RQ3.1.P1,RQ2.1.P1,Service,keep,Service,,
-RQ3.1.P1,RQ2.1.P1,Function,keep,Function,,
-RQ3.1.P1,RQ2.1.P1,Network,keep,Network,,
-RQ3.1.P1,RQ2.1.P1,TaskThread,rename,ThreadProcess,,Brondolin: thread-level attribution (R3 C10)
-RQ3.2.P4,RQ2.2.P4,NodeServer,rename,HostNode,,"M. Vitali Enriching: ""cloud instance level"" = VM instance, counted as host (see definitions)"
-RQ3.2.P4,RQ2.2.P4,Device,merge into,HostNode,,
-RQ3.2.P4,RQ2.2.P4,RequestExecution,rename,Request,,
-RQ3.2.P4,RQ2.2.P4,Component,rename,HardwareComponent,j_a_larracoechea_radiance_nodate -> Service,X-MAN per CPU package/core; SIMR chip/pipeline; Chaudhry per FPGA device
-RQ3.2.P4,RQ2.2.P4,ContainerPod,keep,ContainerPod,,
-RQ3.2.P4,RQ2.2.P4,FineGrained,merge into,HardwareComponent,brondolin_black-box_nodate -> ThreadProcess,per core / chip -> HardwareComponent; Brondolin thread -> ThreadProcess (R3 C10)
-RQ3.2.P4,RQ2.2.P4,ServiceApplication,rename,Service,,
-RQ3.2.P4,RQ2.2.P4,Function,keep,Function,,
-RQ3.2.P4,RQ2.2.P4,DataCenter,rename,ClusterDatacenter,,
-RQ3.2.P4,RQ2.2.P4,Network,keep,Network,,
-RQ3.3.P2,RQ2.3.P2,Infrastructure,keep,Infrastructure,,
-RQ3.3.P2,RQ2.3.P2,Application,rename,ApplicationSystem,,
-RQ3.3.P2,RQ2.3.P2,Service,keep,Service,,
-RQ3.3.P2,RQ2.3.P2,Component,merge into,Infrastructure,brondolin_black-box_nodate -> ContainerPod; j_a_larracoechea_radiance_nodate -> Service,C. Song: node/core level; Brondolin: container/pod (host already coded Infrastructure)
-RQ3.3.P2,RQ2.3.P2,Device,merge into,Infrastructure,,
-RQ3.3.P2,RQ2.3.P2,SystemScenario,merge into,ApplicationSystem,,entire system / scenario = whole application or system
-RQ3.3.P2,RQ2.3.P2,Cluster,merge into,Infrastructure,,
-RQ3.3.P2,RQ2.3.P2,Network,keep,Network,,
-RQ3.1.P2,RQ2.1.P2,ModelBasedEstimation,rename,AnalyticalPowerModel,gunasekaran_fifer_nodate -> HardwareInterface; n_schmitt_online_nodate -> RegressionModel; n_toosi_greenfog_nodate -> RegressionModel; i_f_model-driven_nodate -> FormalStochasticModel; agos_jawaddi_sn_analyzing_nodate -> FormalStochasticModel; khairy_simr_nodate -> MicroarchitecturalModel; s_r_chaudhry_improved_nodate -> MicroarchitecturalModel; calagna_a_enabling_nodate -> SoftwareEstimator; saboor_a_containerized_nodate -> AnalyticalPowerModel; j_a_larracoechea_radiance_nodate -> (remove),"analytical power models (utilisation-based or per-component equations), mostly inside simulators: CloudSim, EdgeSimPy, SimGrid; iBrownout and Cortellessa cite linear server power models | gunasekaran_fifer_nodate: full text: energy measured with Intel Power Gadget (RAPL) per socket; n_schmitt_online_nodate: full text: regression on performance events, calibrated with Hioki power meter; avoids RAPL; n_toosi_greenfog_nodate: extraction: regression/IP model; i_f_model-driven_nodate: full text: GSPN model; agos_jawaddi_sn_analyzing_nodate: probabilistic model checking (PRISM); khairy_simr_nodate: McPAT, GPUWattch; s_r_chaudhry_improved_nodate: Xilinx XPE (FPGA power estimator); calagna_a_enabling_nodate: Kepler (same tool coded SoftwareProfiling for Mokhtari); saboor_a_containerized_nodate: energy from a custom-built simulation; model unspecified (inferred category, agreed Eoan 2026-11-30); j_a_larracoechea_radiance_nodate: rates energy-consuming patterns in design models (energy label); no power measured or estimated (agreed Eoan 2026-11-30)"
-RQ3.1.P2,RQ2.1.P2,DirectPowerMeasurement,merge into,PhysicalPowerMeter,z_xiang_x-man_nodate -> HardwareInterface; bhasi_kraken_nodate -> HardwareInterface; antoniou_agile_nodate -> HardwareInterface; c_song_service_nodate -> HardwareInterface; j_von_kistowski_teastore_nodate -> PhysicalPowerMeter,"ePDU (Toosi) and Hioki meter (Schmitt) are external meters | z_xiang_x-man_nodate: Turbostat reads RAPL; bhasi_kraken_nodate: Intel Power Gadget (RAPL); antoniou_agile_nodate: RAPL; j_von_kistowski_teastore_nodate: full text: ""We measure the power consumption of the physical servers"""
-RQ3.1.P2,RQ2.1.P2,HardwareCounterAPI,rename,HardwareInterface,vitali_towards_nodate -> (remove),"RAPL (Bellal, Brondolin), Android battery charge counter (Gedeon) | vitali_towards_nodate: paper assumes per-component monitoring exists, measures nothing; Grid5000 text appears copied from iBrownout -> row 7 (agreed Eoan 2026-11-30)"
-RQ3.1.P2,RQ2.1.P2,SoftwareProfiling,rename,SoftwareEstimator,n_toosi_greenfog_nodate -> (remove); z_bellal_gas_nodate -> (remove),"Kepler (Mokhtari), powertop (Chaudhry) | n_toosi_greenfog_nodate: ""profiling"" in GreenFog = the energy-profile component reading the PDU, already coded PhysicalPowerMeter; z_bellal_gas_nodate: ""profiling"" in GAS = Microservice Profiler Agent (request timing), not an energy technique"
-RQ3.1.P2,RQ2.1.P2,PhysicalPowerMeter,keep,PhysicalPowerMeter,,"Berry, Dinga (Watts Up Pro)"
-RQ3.1.P2,RQ2.1.P2,Simulation,merge into,AnalyticalPowerModel,,Villegas: modelled battery usage (mAh) in simulation; also coded ModelBasedEstimation
-RQ3.1.P2,RQ2.1.P2,(none),add,HardwareInterface,s_r_chaudhry_improved_nodate -> HardwareInterface,"full text: ""We measure the energy consumption of MEC nodes using the Turbostat tool"" (RAPL); powertop part stays SoftwareEstimator"
-RQ3.1.P2,RQ2.1.P2,(none),add,SoftwareEstimator,m_s_floroiu_anomaly_nodate -> SoftwareEstimator,"full text: Scaphandre with Prometheus/cAdvisor; extraction ""software-based power measurement"" was never coded"
-RQ2.2.P2,RQ3.2.P2,Balancing,rename,Competing,,"energy gain costs the QA, kept within constraints by a policy (how it is managed is coded in RQ3.2.P4)"
-RQ2.2.P2,RQ3.2.P2,Degrading,merge into,Competing,,energy gain costs the QA (degradation accepted)
-RQ2.2.P2,RQ3.2.P2,Inverse,merge into,Competing,,"Villegas: ""Faster response and higher precision increase energy consumption"""
-RQ2.2.P2,RQ3.2.P2,Improving,rename,Complementary,,"Chaudhry (performance + energy improve), SatEdge (latency reduced)"
-RQ2.2.P2,RQ3.2.P2,Reversing,rename,ContextDependent,,"Berry: monolith uses less energy at low replica counts, MSA more efficient at higher ones"
-RQ2.2.P2,RQ3.2.P2,ExplicitTradeOff,merge into,ContextDependent,,"Gedeon full text: latency and energy savings ""depend on the size"" of the microservice and store location; small increases in some cases"
-RQ2.2.P1,RQ3.2.P1,EnergyEfficiency,remove (unlink),(none),,"Gedeon, Villegas: energy efficiency is the subject of the trade-off, not a quality attribute traded against it; tracker AW edited to match (Eoan 2026-12-01)"
-RQ3.1.P3,RQ2.1.P3,APIReading,merge into,APICounterReadout,,duplicate value (one study)
-RQ2.3.P1,RQ3.3.P1,Technical,removed,(recoded per study),,too generic; each challenge recoded to a specific type
-RQ2.3.P1,RQ3.3.P1,Validation,merge into,EvaluationValidity,,
-RQ2.3.P1,RQ3.3.P1,(new),added,ResourceOrchestration,,"challenges of managing resources and services across hosts, edge or cloud"
-RQ2.3.P3,RQ3.3.P3,Challenge Complexity values,replaced,Addressed / Remaining / Unaddressed,,parameter repurposed as Challenge Status (origin of the challenge)
+parameter,original code,action,consolidated code,study-specific exceptions,basis
+RQ1.2.P1,Microservice,merge into,Service,,microservice = logical service unit
+RQ1.2.P1,Container,rename,ContainerPod,,deployment unit
+RQ1.2.P1,Server,rename,HostNode,,
+RQ1.2.P1,CPU,rename,HardwareResource,,
+RQ1.2.P1,Service,keep,Service,,"""service"" used for microservices in all 9 studies"
+RQ1.2.P1,Node,merge into,HostNode,,
+RQ1.2.P1,Memory,merge into,HardwareResource,,
+RQ1.2.P1,NetworkComponent,rename,NetworkElement,,"interfaces, routers, links, network functions"
+RQ1.2.P1,Component,merge into,Service,,"software/application components = service units (Cortellessa: UML software components; Xu x2, Villegas: components/microservices); SIMR: target unclear (APIs or caches), no recode - SIMR already has Service and Memory->HardwareResource, so study counts are unchanged (Eoan 2026-11-30)"
+RQ1.2.P1,Device,merge into,HostNode,,edge/IoT devices host services
+RQ1.2.P1,Pod,merge into,ContainerPod,,deployment unit
+RQ1.2.P1,Gateway,rename,PlatformComponent,,
+RQ1.2.P1,Orchestrator,merge into,PlatformComponent,,
+RQ1.2.P1,Storage,merge into,HardwareResource,,
+RQ1.2.P1,VirtualMachine,merge into,HostNode,,VMs act as hosts for containers in both studies
+RQ1.2.P1,LoadBalancer,merge into,PlatformComponent,,
+RQ1.2.P1,MonitoringComponent,merge into,PlatformComponent,,
+RQ3.1.P1,Hardware,rename,HostNode,z_xiang_x-man_nodate -> HardwareComponent; saboor_a_containerized_nodate -> HardwareComponent; c_song_service_nodate -> HardwareComponent; khairy_simr_nodate -> HardwareComponent; antoniou_agile_nodate -> HardwareComponent; s_r_chaudhry_improved_nodate -> HardwareComponent; i_f_model-driven_nodate -> HostNode,"bare ""Hardware"" resolved from extraction text, RQ2.2.P4 text and full text: machine/server/node power -> HostNode (Schmitt, Dinga: physical meter at machine; Wang: edge-server energy; Toosi: ePDU server); CPU/core/chip/FPGA -> HardwareComponent"
+RQ3.1.P1,ServerHost,merge into,HostNode,,
+RQ3.1.P1,ContainerPod,keep,ContainerPod,,
+RQ3.1.P1,Request,keep,Request,,
+RQ3.1.P1,NodeDevice,merge into,HostNode,,
+RQ3.1.P1,Application,rename,ApplicationSystem,,
+RQ3.1.P1,ClusterDatacenter,keep,ClusterDatacenter,,
+RQ3.1.P1,Component,merge into,Service,e_ahvar_deca_nodate -> HostNode,"DRACeo: ""microservice level""; DECA full text: energy of computing nodes (CN) + network elements"
+RQ3.1.P1,OS,merge into,HostNode,,Gedeon: Android Battery Manager on the device; Chaudhry: OS/node level
+RQ3.1.P1,Service,keep,Service,,
+RQ3.1.P1,Function,keep,Function,,
+RQ3.1.P1,Network,keep,Network,,
+RQ3.1.P1,TaskThread,rename,ThreadProcess,,Brondolin: thread-level attribution (R3 C10)
+RQ3.2.P4,NodeServer,rename,HostNode,,"M. Vitali Enriching: ""cloud instance level"" = VM instance, counted as host (see definitions)"
+RQ3.2.P4,Device,merge into,HostNode,,
+RQ3.2.P4,RequestExecution,rename,Request,,
+RQ3.2.P4,Component,rename,HardwareComponent,j_a_larracoechea_radiance_nodate -> Service,X-MAN per CPU package/core; SIMR chip/pipeline; Chaudhry per FPGA device
+RQ3.2.P4,ContainerPod,keep,ContainerPod,,
+RQ3.2.P4,FineGrained,merge into,HardwareComponent,brondolin_black-box_nodate -> ThreadProcess,per core / chip -> HardwareComponent; Brondolin thread -> ThreadProcess (R3 C10)
+RQ3.2.P4,ServiceApplication,rename,Service,,
+RQ3.2.P4,Function,keep,Function,,
+RQ3.2.P4,DataCenter,rename,ClusterDatacenter,,
+RQ3.2.P4,Network,keep,Network,,
+RQ3.3.P2,Infrastructure,keep,Infrastructure,,
+RQ3.3.P2,Application,rename,ApplicationSystem,,
+RQ3.3.P2,Service,keep,Service,,
+RQ3.3.P2,Component,merge into,Infrastructure,brondolin_black-box_nodate -> ContainerPod; j_a_larracoechea_radiance_nodate -> Service,C. Song: node/core level; Brondolin: container/pod (host already coded Infrastructure)
+RQ3.3.P2,Device,merge into,Infrastructure,,
+RQ3.3.P2,SystemScenario,merge into,ApplicationSystem,,entire system / scenario = whole application or system
+RQ3.3.P2,Cluster,merge into,Infrastructure,,
+RQ3.3.P2,Network,keep,Network,,
+RQ3.1.P2,ModelBasedEstimation,rename,AnalyticalPowerModel,gunasekaran_fifer_nodate -> HardwareInterface; n_schmitt_online_nodate -> RegressionModel; n_toosi_greenfog_nodate -> RegressionModel; i_f_model-driven_nodate -> FormalStochasticModel; agos_jawaddi_sn_analyzing_nodate -> FormalStochasticModel; khairy_simr_nodate -> MicroarchitecturalModel; s_r_chaudhry_improved_nodate -> MicroarchitecturalModel; calagna_a_enabling_nodate -> SoftwareEstimator; saboor_a_containerized_nodate -> AnalyticalPowerModel; j_a_larracoechea_radiance_nodate -> (remove),"analytical power models (utilisation-based or per-component equations), mostly inside simulators: CloudSim, EdgeSimPy, SimGrid; iBrownout and Cortellessa cite linear server power models | gunasekaran_fifer_nodate: full text: energy measured with Intel Power Gadget (RAPL) per socket; n_schmitt_online_nodate: full text: regression on performance events, calibrated with Hioki power meter; avoids RAPL; n_toosi_greenfog_nodate: extraction: regression/IP model; i_f_model-driven_nodate: full text: GSPN model; agos_jawaddi_sn_analyzing_nodate: probabilistic model checking (PRISM); khairy_simr_nodate: McPAT, GPUWattch; s_r_chaudhry_improved_nodate: Xilinx XPE (FPGA power estimator); calagna_a_enabling_nodate: Kepler (same tool coded SoftwareProfiling for Mokhtari); saboor_a_containerized_nodate: energy from a custom-built simulation; model unspecified (inferred category, agreed Eoan 2026-11-30); j_a_larracoechea_radiance_nodate: rates energy-consuming patterns in design models (energy label); no power measured or estimated (agreed Eoan 2026-11-30)"
+RQ3.1.P2,DirectPowerMeasurement,merge into,PhysicalPowerMeter,z_xiang_x-man_nodate -> HardwareInterface; bhasi_kraken_nodate -> HardwareInterface; antoniou_agile_nodate -> HardwareInterface; c_song_service_nodate -> HardwareInterface; j_von_kistowski_teastore_nodate -> PhysicalPowerMeter,"ePDU (Toosi) and Hioki meter (Schmitt) are external meters | z_xiang_x-man_nodate: Turbostat reads RAPL; bhasi_kraken_nodate: Intel Power Gadget (RAPL); antoniou_agile_nodate: RAPL; j_von_kistowski_teastore_nodate: full text: ""We measure the power consumption of the physical servers"""
+RQ3.1.P2,HardwareCounterAPI,rename,HardwareInterface,vitali_towards_nodate -> (remove),"RAPL (Bellal, Brondolin), Android battery charge counter (Gedeon) | vitali_towards_nodate: paper assumes per-component monitoring exists, measures nothing; Grid5000 text appears copied from iBrownout -> row 7 (agreed Eoan 2026-11-30)"
+RQ3.1.P2,SoftwareProfiling,rename,SoftwareEstimator,n_toosi_greenfog_nodate -> (remove); z_bellal_gas_nodate -> (remove),"Kepler (Mokhtari), powertop (Chaudhry) | n_toosi_greenfog_nodate: ""profiling"" in GreenFog = the energy-profile component reading the PDU, already coded PhysicalPowerMeter; z_bellal_gas_nodate: ""profiling"" in GAS = Microservice Profiler Agent (request timing), not an energy technique"
+RQ3.1.P2,PhysicalPowerMeter,keep,PhysicalPowerMeter,,"Berry, Dinga (Watts Up Pro)"
+RQ3.1.P2,Simulation,merge into,AnalyticalPowerModel,,Villegas: modelled battery usage (mAh) in simulation; also coded ModelBasedEstimation
+RQ3.1.P2,(none),add,HardwareInterface,s_r_chaudhry_improved_nodate -> HardwareInterface,"full text: ""We measure the energy consumption of MEC nodes using the Turbostat tool"" (RAPL); powertop part stays SoftwareEstimator"
+RQ3.1.P2,(none),add,SoftwareEstimator,m_s_floroiu_anomaly_nodate -> SoftwareEstimator,"full text: Scaphandre with Prometheus/cAdvisor; extraction ""software-based power measurement"" was never coded"
+RQ2.2.P2,Balancing,rename,Competing,,"energy gain costs the QA, kept within constraints by a policy (how it is managed is coded in RQ3.2.P4)"
+RQ2.2.P2,Degrading,merge into,Competing,,energy gain costs the QA (degradation accepted)
+RQ2.2.P2,Inverse,merge into,Competing,,"Villegas: ""Faster response and higher precision increase energy consumption"""
+RQ2.2.P2,Improving,rename,Complementary,,"Chaudhry (performance + energy improve), SatEdge (latency reduced)"
+RQ2.2.P2,Reversing,rename,ContextDependent,,"Berry: monolith uses less energy at low replica counts, MSA more efficient at higher ones"
+RQ2.2.P2,ExplicitTradeOff,merge into,ContextDependent,,"Gedeon full text: latency and energy savings ""depend on the size"" of the microservice and store location; small increases in some cases"
+RQ2.2.P1,EnergyEfficiency,remove (unlink),(none),,"Gedeon, Villegas: energy efficiency is the subject of the trade-off, not a quality attribute traded against it; tracker AW edited to match (Eoan 2026-12-01)"
+RQ3.1.P3,APIReading,merge into,APICounterReadout,,duplicate value (one study)
+RQ2.3.P1,Technical,removed,(recoded per study),,too generic; each challenge recoded to a specific type
+RQ2.3.P1,Validation,merge into,EvaluationValidity,,
+RQ2.3.P1,(new),added,ResourceOrchestration,,"challenges of managing resources and services across hosts, edge or cloud"
+RQ2.3.P3,Challenge Complexity values,replaced,Addressed / Remaining / Unaddressed,,parameter repurposed as Challenge Status (origin of the challenge)

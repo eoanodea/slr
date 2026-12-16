@@ -19,7 +19,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
 def measured_split(d):
     cols = {"Measured": HUES[3], "Estimated": HUES[1], "Both": "#c9c0f4"}
     def classify(t, value=None):
-        tech = d.study_values(t, "RQ2.1.P2")
+        tech = d.study_values(t, "RQ3.1.P2")
         m, e = bool(tech & MEASURED), bool(tech - MEASURED)
         return "Measured" if m and not e else "Estimated" if e and not m else "Both"
     return classify, cols
@@ -32,9 +32,9 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     d = Data(a.export)
     split = measured_split(d)
-    compact_figure(d, ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3"], OUT, "rq3.1", a.top, caption="Measurement methods (RQ3.1). Bars show the number of studies per value; a study can appear in more than one bar. Bars in (a) are split by whether the study measures or estimates energy (Measurement Technique).",
-                   colours=[HUES[3], HUES[0], HUES[2]], splits={"RQ2.1.P1": split},
+    compact_figure(d, ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3"], OUT, "rq3.1", a.top, caption="Measurement methods (RQ3.1). Bars show the number of studies per value; a study can appear in more than one bar. Bars in (a) are split by whether the study measures or estimates energy (Measurement Technique).",
+                   colours=[HUES[3], HUES[0], HUES[2]], splits={"RQ3.1.P1": split},
                    legend=("Instrumentation Level:", split[1]))
-    compact_figure(d, ["RQ2.2.P1", "RQ2.2.P2", "RQ2.2.P3", "RQ2.2.P4"], OUT, "rq3.2", a.top, caption="Tools used for energy consumption analysis (RQ3.2). Bars show the number of studies per value; a study can appear in more than one bar.")
-    compact_figure(d, ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], OUT, "rq3.3", a.top, caption="Energy efficiency metrics (RQ3.3). Bars show the number of studies per value; a study can appear in more than one bar.")
+    compact_figure(d, ["RQ3.2.P1", "RQ3.2.P2", "RQ3.2.P3", "RQ3.2.P4"], OUT, "rq3.2", a.top, caption="Tools used for energy consumption analysis (RQ3.2). Bars show the number of studies per value; a study can appear in more than one bar.")
+    compact_figure(d, ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], OUT, "rq3.3", a.top, caption="Energy efficiency metrics (RQ3.3). Bars show the number of studies per value; a study can appear in more than one bar.")
     print("RQ3 figures ->", OUT)

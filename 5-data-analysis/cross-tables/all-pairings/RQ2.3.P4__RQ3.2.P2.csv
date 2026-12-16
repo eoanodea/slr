@@ -1,6 +1,14 @@
-RQ2.3.P4 \ RQ3.2.P2  (studies reporting both: 26 of 39),Competing (23),Complementary (4),ContextDependent (1)
-Cost (7),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,s_r_chaudhry_improved_nodate,
-QoS (15),antoniou_agile_nodate; c_song_service_nodate; cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; vitali_towards_nodate; yu_y_joint_nodate; z_bellal_gas_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate; y_huang_satedge_nodate,
-SLASLO (9),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,
-TaskOutcome (1),,y_huang_satedge_nodate,
-UserExperience (8),a_mokhtari_towards_nodate; antoniou_agile_nodate; c_courageux-sudan_studying_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate,j_gedeon_microservice_nodate; k_afachao_efficient_nodate,c_courageux-sudan_studying_nodate
+RQ2.3.P4 \ RQ3.2.P2  (studies reporting both: 10 of 39),AgentBased (3),ContainerOrchestrated (0),ExternalDevice (1),ExternalService (3),ExternalTool (3),LocalApplication (1),RemoteAPI (0),SystemIntegrated (2)
+ApplicationDesignChange (2),z_bellal_gas_nodate,,,,,khairy_simr_nodate,,khairy_simr_nodate
+BrownoutOptionality (1),,,,m_xu_ibrownout_nodate,,,,
+HardwareRedesign (1),,,,,,khairy_simr_nodate,,khairy_simr_nodate
+LearningBasedControl (2),,,n_toosi_greenfog_nodate,,gunasekaran_fifer_nodate,,,
+ModelBasedOptimization (1),,,n_toosi_greenfog_nodate,,,,,
+MonitoringInstrumentation (3),brondolin_black-box_nodate,,,brondolin_black-box_nodate; n_schmitt_online_nodate,z_xiang_x-man_nodate,,,brondolin_black-box_nodate
+PlacementOptimization (0),,,,,,,,
+PowerManagement (2),c_song_service_nodate,,,,z_xiang_x-man_nodate,,,
+ProvisioningOrchestration (1),,,,,gunasekaran_fifer_nodate,,,
+SchedulingOptimization (2),,,,m_xu_ibrownout_nodate,gunasekaran_fifer_nodate,,,
+TestingBenchmarking (2),z_bellal_gas_nodate,,,,s_r_chaudhry_improved_nodate,,,
+ToolingEnhancement (1),,,,,s_r_chaudhry_improved_nodate,,,
+TrainingGuidelines (0),,,,,,,,

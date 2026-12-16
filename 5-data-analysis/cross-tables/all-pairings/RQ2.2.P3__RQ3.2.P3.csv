@@ -1,0 +1,14 @@
+RQ2.2.P3 \ RQ3.2.P3  (studies reporting both: 20 of 39),Comparison (2),ComponentBreakdown (4),EnergyGranularity (9),PatternDetection (1),PerformanceQoS (3),SecurityMetrics (1),Sustainability (0),TotalEnergy (7),TrendCorrelation (4),ValidationVerification (1)
+AdaptivePolicy (7),,z_xiang_x-man_nodate,a_mokhtari_towards_nodate; z_bellal_gas_nodate,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,c_song_service_nodate,agos_jawaddi_sn_analyzing_nodate
+AutoscalingQoSControl (5),,c_courageux-sudan_studying_nodate,,,,,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,agos_jawaddi_sn_analyzing_nodate
+BrownoutOptionality (2),,,,,xu_m_energy_nodate-1,,,m_xu_ibrownout_nodate; xu_m_energy_nodate-1,,
+ColdStartMitigation (5),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,g_h_prathama_green_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
+HardwareAcceleration (1),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,,,s_r_chaudhry_improved_nodate,
+MigrationDuplication (1),,,valera_energy_nodate,,,,,,,
+OptimizationMultiObjective (1),,,,,xu_m_energy_nodate-1,,,xu_m_energy_nodate-1,,
+PlacementColocationCaching (3),j_gedeon_microservice_nodate,c_courageux-sudan_studying_nodate,j_gedeon_microservice_nodate,,,,,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate,j_gedeon_microservice_nodate,
+ReconfigurationRedistribution (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+ReplicationScaling (0),,,,,,,,,,
+RLBasedControl (2),,,k_afachao_efficient_nodate,,,,,n_toosi_greenfog_nodate,,
+Scheduling (6),s_r_chaudhry_improved_nodate,khairy_simr_nodate,khairy_simr_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,,khairy_simr_nodate,,,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,
+Tuning (3),,khairy_simr_nodate; m_s_floroiu_anomaly_nodate,calagna_a_enabling_nodate; khairy_simr_nodate; m_s_floroiu_anomaly_nodate,m_s_floroiu_anomaly_nodate,khairy_simr_nodate,,,,,

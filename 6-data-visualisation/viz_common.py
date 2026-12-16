@@ -28,15 +28,15 @@ GREY = "#d4d4d4"
 FIGURES = [  # (file, parameters, special layout)
     ("rq1.1", ["RQ1.1.P1", "RQ1.1.P2", "RQ1.1.P3"], "lifecycle"),
     ("rq1.2", ["RQ1.2.P1", "RQ1.2.P2", "RQ1.2.P3"], None),
-    ("rq3.1", ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3", "RQ2.1.P4"], "measured"),
-    ("rq3.2", ["RQ2.2.P1", "RQ2.2.P2", "RQ2.2.P3", "RQ2.2.P4"], None),
-    ("rq3.3", ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], None),
-    ("rq2.1", ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3"], None),
-    ("rq2.2", ["RQ3.2.P1", "RQ3.2.P4"], "relationship"),
-    ("rq2.3", ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], None),
+    ("rq3.1", ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3", "RQ3.1.P4"], "measured"),
+    ("rq3.2", ["RQ3.2.P1", "RQ3.2.P2", "RQ3.2.P3", "RQ3.2.P4"], None),
+    ("rq3.3", ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], None),
+    ("rq2.1", ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3"], None),
+    ("rq2.2", ["RQ2.2.P1", "RQ2.2.P3"], "relationship"),
+    ("rq2.3", ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], None),
 ]
 LIFECYCLE = ["Analysis", "Design", "Development", "Configuration", "Deployment", "Runtime", "Maintenance"]
-MEASURED = {"PhysicalPowerMeter", "HardwareInterface", "SoftwareEstimator"}   # RQ2.1.P2 values that measure
+MEASURED = {"PhysicalPowerMeter", "HardwareInterface", "SoftwareEstimator"}   # RQ3.1.P2 values that measure
 # RQ3.2: relationship per quality attribute. A study coded both Competing and ContextDependent is shown as
 # ContextDependent; where the paper pairs relationships with specific attributes, the pairing is given here.
 REL = ["Competing", "Complementary", "ContextDependent"]
@@ -115,7 +115,7 @@ def bar_panel(a, d, p, colour, xmax, min_studies):
 def measured_panel(a, d, p, xmax, min_studies):
     split = collections.defaultdict(collections.Counter)
     for t in d.studies:
-        tech = d.study_values(t, "RQ2.1.P2")
+        tech = d.study_values(t, "RQ3.1.P2")
         m, e = bool(tech & MEASURED), bool(tech - MEASURED)
         cls = "Measured" if m and not e else "Estimated" if e and not m else "Both" if m and e else "Not reported"
         for v in d.study_values(t, p):
@@ -132,17 +132,17 @@ def measured_panel(a, d, p, xmax, min_studies):
     a.set_yticks(range(len(order)))
     a.set_yticklabels([d.label(p, v) for v in order])
     used = [cl for cl in cols if any(split[v][cl] for v in split)]
-    a.legend([Rectangle((0, 0), 1, 1, color=cols[c]) for c in used], [c + " (RQ2.1.P2)" if i == 0 else c for i, c in enumerate(used)],
+    a.legend([Rectangle((0, 0), 1, 1, color=cols[c]) for c in used], [c + " (RQ3.1.P2)" if i == 0 else c for i, c in enumerate(used)],
              frameon=False, fontsize=6.5, loc="lower right")
     title(a, d, p, "; split by measurement technique")
     style(a, xmax)
 
 
 def relationship_panel(a, d, xmax):
-    p = "RQ3.2.P1"
+    p = "RQ2.2.P1"
     split = collections.defaultdict(collections.Counter)
     for t in d.studies:
-        rel = d.study_values(t, "RQ3.2.P2")
+        rel = d.study_values(t, "RQ2.2.P2")
         for qa in d.study_values(t, p):
             pair = [r for (pre, q), r in REL_PAIRS.items() if t.startswith(pre) and q == qa]
             r = pair[0] if pair else ("ContextDependent" if "ContextDependent" in rel else
@@ -163,7 +163,7 @@ def relationship_panel(a, d, xmax):
     a.set_yticks(range(len(order)))
     a.set_yticklabels([d.label(p, v) for v in order])
     a.legend([Rectangle((0, 0), 1, 1, color=c) for c in cols.values()],
-             [d.label("RQ3.2.P2", c) if c in REL else c for c in cols], title="Trade-off Relationship (RQ3.2.P2)",
+             [d.label("RQ2.2.P2", c) if c in REL else c for c in cols], title="Trade-off Relationship (RQ2.2.P2)",
              title_fontsize=6.5, frameon=False, fontsize=6.5, loc="lower right")
     title(a, d, p, "; split by trade-off relationship")
     style(a, xmax)
@@ -205,7 +205,7 @@ def single(d, p, out, name, colour=HUES[0], min_studies=2, width=FULL):
 
 def cli(doc):
     ap = argparse.ArgumentParser(description=doc, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--export", default=os.path.join(HERE, "..", "5-data-analysis", "Atlas_ti_export_dec_1.xlsx"))
+    ap.add_argument("--export", default=os.path.join(HERE, "..", "5-data-analysis", "Atlas_ti_export_dec_16.xlsx"))
     ap.add_argument("--min-studies", type=int, default=2, help="fold values reported by fewer studies into 'Other' (default 2)")
     return ap
 

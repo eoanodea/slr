@@ -1,11 +1,14 @@
-RQ2.2.P3 \ RQ3.1.P2  (studies reporting both: 19 of 39),Autoscaling (8),CodeOptimization (1),Orchestration (2),PlacementDeployment (5),PowerManagement (4),RedundancyReplication (0),Scheduling (9),SecurityAdaptation (1),SustainabilityAwareDeployment (0),WorkloadBatching (2),WorkloadManagement (5)
-Comparison (2),s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,j_gedeon_microservice_nodate
-ComponentBreakdown (3),c_courageux-sudan_studying_nodate,,,c_courageux-sudan_studying_nodate,z_xiang_x-man_nodate,,,,,khairy_simr_nodate,c_courageux-sudan_studying_nodate
-EnergyGranularity (8),s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,n_schmitt_online_nodate,j_gedeon_microservice_nodate,k_afachao_efficient_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_bellal_gas_nodate,,,khairy_simr_nodate,a_mokhtari_towards_nodate; j_gedeon_microservice_nodate
-PatternDetection (0),,,,,,,,,,,
-PerformanceQoS (3),,,w_villegas-ch_adaptive_nodate,,,,xu_m_energy_nodate-1,w_villegas-ch_adaptive_nodate,,khairy_simr_nodate,
-SecurityMetrics (1),,,w_villegas-ch_adaptive_nodate,,,,,w_villegas-ch_adaptive_nodate,,,
-Sustainability (0),,,,,,,,,,,
-TotalEnergy (7),adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,w_villegas-ch_adaptive_nodate,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; xu_m_energy_nodate-1,w_villegas-ch_adaptive_nodate,,gunasekaran_fifer_nodate,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate
-TrendCorrelation (4),g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate,s_r_chaudhry_improved_nodate,c_song_service_nodate; s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,j_gedeon_microservice_nodate
-ValidationVerification (1),agos_jawaddi_sn_analyzing_nodate,,,,,,,,,,
+RQ2.2.P3 \ RQ3.1.P2  (studies reporting both: 30 of 39),AnalyticalPowerModel (15),FormalStochasticModel (2),HardwareInterface (8),MicroarchitecturalModel (2),PhysicalPowerMeter (2),RegressionModel (1),SoftwareEstimator (4),UtilisationProxy (1)
+AdaptivePolicy (9),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; wang_l_energy-delay-aware_nodate; xu_m_energy_nodate,agos_jawaddi_sn_analyzing_nodate,c_song_service_nodate; gunasekaran_fifer_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,,,,a_mokhtari_towards_nodate,
+AutoscalingQoSControl (5),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_courageux-sudan_studying_nodate,agos_jawaddi_sn_analyzing_nodate,gunasekaran_fifer_nodate,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+BrownoutOptionality (3),m_xu_ibrownout_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,,,,,,
+ColdStartMitigation (5),adeppady_m_dynamic_nodate,,gunasekaran_fifer_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,s_r_chaudhry_improved_nodate,g_h_prathama_green_nodate
+HardwareAcceleration (2),antoniou_agile_nodate,,antoniou_agile_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,s_r_chaudhry_improved_nodate,
+MigrationDuplication (1),valera_energy_nodate,,,,,,,
+OptimizationMultiObjective (5),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; xu_m_energy_nodate-1; y_huang_satedge_nodate; yu_y_joint_nodate,,,,,,,
+PlacementColocationCaching (3),c_courageux-sudan_studying_nodate,,gunasekaran_fifer_nodate; j_gedeon_microservice_nodate,,,,,
+ReconfigurationRedistribution (1),w_villegas-ch_adaptive_nodate,,,,,,,
+ReplicationScaling (2),,i_f_model-driven_nodate,,,v_berry_is_nodate,,,
+RLBasedControl (3),k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate,,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+Scheduling (8),m_xu_ibrownout_nodate; valera_energy_nodate; y_huang_satedge_nodate,,bhasi_kraken_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,khairy_simr_nodate; s_r_chaudhry_improved_nodate,,,s_r_chaudhry_improved_nodate,g_h_prathama_green_nodate
+Tuning (4),,i_f_model-driven_nodate,,khairy_simr_nodate,,,calagna_a_enabling_nodate; m_s_floroiu_anomaly_nodate,

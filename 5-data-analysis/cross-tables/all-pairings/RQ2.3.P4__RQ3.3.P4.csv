@@ -1,6 +1,14 @@
-RQ2.3.P4 \ RQ3.3.P4  (studies reporting both: 18 of 39),ApplicationDesignChange (2),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (2),MonitoringInstrumentation (1),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (0)
-Cost (5),,,,gunasekaran_fifer_nodate,cortellessa_v_exploring_nodate,,e_ahvar_deca_nodate,,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate; vitali_towards_nodate,
-QoS (11),khairy_simr_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,antoniou_agile_nodate; khairy_simr_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,,,c_song_service_nodate,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; y_huang_satedge_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate; vitali_towards_nodate,
-SLASLO (8),khairy_simr_nodate; z_bellal_gas_nodate,m_xu_ibrownout_nodate,khairy_simr_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,c_song_service_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,z_bellal_gas_nodate,,
-TaskOutcome (1),,,,,,,,,,y_huang_satedge_nodate,,,
-UserExperience (6),,,antoniou_agile_nodate,a_mokhtari_towards_nodate,,z_xiang_x-man_nodate,k_afachao_efficient_nodate,z_xiang_x-man_nodate,,,a_mokhtari_towards_nodate,c_courageux-sudan_studying_nodate; vitali_towards_nodate,
+RQ2.3.P4 \ RQ3.3.P4  (studies reporting both: 18 of 39),Cost (5),QoS (11),SLASLO (8),TaskOutcome (1),UserExperience (6)
+ApplicationDesignChange (2),,khairy_simr_nodate; z_bellal_gas_nodate,khairy_simr_nodate; z_bellal_gas_nodate,,
+BrownoutOptionality (1),,m_xu_ibrownout_nodate,m_xu_ibrownout_nodate,,
+HardwareRedesign (2),,antoniou_agile_nodate; khairy_simr_nodate,khairy_simr_nodate,,antoniou_agile_nodate
+LearningBasedControl (3),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,a_mokhtari_towards_nodate
+ModelBasedOptimization (2),cortellessa_v_exploring_nodate,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+MonitoringInstrumentation (1),,,,,z_xiang_x-man_nodate
+PlacementOptimization (2),e_ahvar_deca_nodate,,,,k_afachao_efficient_nodate
+PowerManagement (2),,c_song_service_nodate,c_song_service_nodate,,z_xiang_x-man_nodate
+ProvisioningOrchestration (3),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate,,
+SchedulingOptimization (3),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; y_huang_satedge_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,y_huang_satedge_nodate,
+TestingBenchmarking (3),s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,z_bellal_gas_nodate,,a_mokhtari_towards_nodate
+ToolingEnhancement (3),s_r_chaudhry_improved_nodate; vitali_towards_nodate,s_r_chaudhry_improved_nodate; vitali_towards_nodate,,,c_courageux-sudan_studying_nodate; vitali_towards_nodate
+TrainingGuidelines (0),,,,,

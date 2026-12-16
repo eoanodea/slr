@@ -1,11 +1,14 @@
-RQ2.2.P3 \ RQ3.2.P2  (studies reporting both: 24 of 39),Competing (21),Complementary (4),ContextDependent (1)
-Comparison (2),s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
-ComponentBreakdown (4),c_courageux-sudan_studying_nodate; khairy_simr_nodate; m_s_floroiu_anomaly_nodate; z_xiang_x-man_nodate,,c_courageux-sudan_studying_nodate
-EnergyGranularity (12),a_mokhtari_towards_nodate; brondolin_black-box_nodate; calagna_a_enabling_nodate; h_h_a_valera_draceo_nodate; khairy_simr_nodate; m_s_floroiu_anomaly_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_bellal_gas_nodate,j_gedeon_microservice_nodate; k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate,
-PatternDetection (1),m_s_floroiu_anomaly_nodate,,
-PerformanceQoS (4),brondolin_black-box_nodate; khairy_simr_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,,
-SecurityMetrics (1),w_villegas-ch_adaptive_nodate,,
-Sustainability (0),,,
-TotalEnergy (9),adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,dinga_empirical_nodate,c_courageux-sudan_studying_nodate
-TrendCorrelation (4),c_song_service_nodate; g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
-ValidationVerification (1),agos_jawaddi_sn_analyzing_nodate,,
+RQ2.2.P3 \ RQ3.2.P2  (studies reporting both: 14 of 39),AgentBased (3),ContainerOrchestrated (1),ExternalDevice (2),ExternalService (1),ExternalTool (5),LocalApplication (1),RemoteAPI (1),SystemIntegrated (3)
+AdaptivePolicy (5),c_song_service_nodate; z_bellal_gas_nodate,,,,agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; z_xiang_x-man_nodate,,,
+AutoscalingQoSControl (3),,,n_toosi_greenfog_nodate,,agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate,,,
+BrownoutOptionality (1),,,,m_xu_ibrownout_nodate,,,,
+ColdStartMitigation (3),,,,,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,,,j_gedeon_microservice_nodate
+HardwareAcceleration (1),,,,,s_r_chaudhry_improved_nodate,,,
+MigrationDuplication (1),,,,,valera_energy_nodate,,valera_energy_nodate,
+OptimizationMultiObjective (0),,,,,,,,
+PlacementColocationCaching (2),,,,,gunasekaran_fifer_nodate,,,j_gedeon_microservice_nodate
+ReconfigurationRedistribution (1),,w_villegas-ch_adaptive_nodate,,,,,,w_villegas-ch_adaptive_nodate
+ReplicationScaling (1),,,v_berry_is_nodate,,,,,
+RLBasedControl (1),,,n_toosi_greenfog_nodate,,,,,
+Scheduling (5),,,,m_xu_ibrownout_nodate,gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate,khairy_simr_nodate,valera_energy_nodate,khairy_simr_nodate
+Tuning (2),m_s_floroiu_anomaly_nodate,,,,,khairy_simr_nodate,,khairy_simr_nodate

@@ -1,0 +1,15 @@
+RQ2.1.P1 \ RQ3.2.P3  (studies reporting both: 19 of 39),Comparison (2),ComponentBreakdown (3),EnergyGranularity (7),PatternDetection (1),PerformanceQoS (3),SecurityMetrics (1),Sustainability (1),TotalEnergy (7),TrendCorrelation (4),ValidationVerification (1)
+AutoscalingQoSControl (5),,c_courageux-sudan_studying_nodate,,,,,,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,c_song_service_nodate,agos_jawaddi_sn_analyzing_nodate
+BrownoutDeactivation (3),,,valera_energy_nodate,,xu_m_energy_nodate-1,,,m_xu_ibrownout_nodate; xu_m_energy_nodate-1,,
+CommunicationReconfiguration (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+HardwareRedesign (1),,khairy_simr_nodate,khairy_simr_nodate,,khairy_simr_nodate,,,,,
+Offloading (2),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,,,,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
+OrchestrationProvisioning (3),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,adeppady_m_dynamic_nodate; w_villegas-ch_adaptive_nodate,s_r_chaudhry_improved_nodate,
+PlacementMigration (4),,c_courageux-sudan_studying_nodate,k_afachao_efficient_nodate; valera_energy_nodate,,,,,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate,,
+PowerManagementDVFS (4),s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,,,,,c_song_service_nodate; s_r_chaudhry_improved_nodate,
+RedundancyDuplication (1),,,valera_energy_nodate,,,,,,,
+RefactoringRearchitecting (2),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,
+SchedulingResourceOptimization (5),,,a_mokhtari_towards_nodate; k_afachao_efficient_nodate,,w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,w_villegas-ch_adaptive_nodate,,gunasekaran_fifer_nodate; w_villegas-ch_adaptive_nodate; xu_m_energy_nodate-1,,
+ServerlessAdoption (3),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,,gunasekaran_fifer_nodate,g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,
+SustainabilityByDesign (2),,c_courageux-sudan_studying_nodate,,j_a_larracoechea_radiance_nodate,,,j_a_larracoechea_radiance_nodate,c_courageux-sudan_studying_nodate,,
+WorkloadBatchingComputeOptimization (2),,khairy_simr_nodate,khairy_simr_nodate,,khairy_simr_nodate,,,gunasekaran_fifer_nodate,,

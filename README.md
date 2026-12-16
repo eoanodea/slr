@@ -25,7 +25,7 @@ A systematic literature review investigating how energy efficiency is addressed 
 │   ├── included-studies/        # Final set of 39 primary studies (.bib, .csv, .ris)
 │   └── llm-extraction-unused/   # Exploratory LLM extraction, abandoned; not used for any reported result
 ├── 5-data-analysis/              # Coding and analysis
-│   ├── Atlas_ti_export_dec_1.xlsx   # ATLAS.ti Code-Document export (codes × 39 studies)
+│   ├── Atlas_ti_export_dec_16.xlsx  # ATLAS.ti Code-Document export (codes × 39 studies)
 │   ├── Atlas_ti_export_dec_2026.atlasti # ATLAS.ti project
 │   ├── slr_data.py              # Loads the export (shared by the scripts below)
 │   └── cross-tables/            # Cross-tables, all parameter pairings, value counts
@@ -61,13 +61,13 @@ Database searches conducted on Scopus, IEEE Xplore, and ACM Digital Library (201
 - [`1-paper-extraction/combine.ipynb`](1-paper-extraction/combine.ipynb) - Combine papers from different databases
 - [`2-screenings/2-preliminary-screening/combine-datasets.ipynb`](2-screenings/2-preliminary-screening/combine-datasets.ipynb) - Merge screening rounds
 - Screening automation scripts in `2-screenings/` directories
-- [`5-data-analysis/codebook/codebook.csv`](5-data-analysis/codebook/codebook.csv) - Definition of every value reported in the paper (paper and ATLAS.ti IDs, label, number of studies); [`codebook-mapping.csv`](5-data-analysis/codebook/codebook-mapping.csv) maps the original codes to the consolidated values
+- [`5-data-analysis/codebook/codebook.csv`](5-data-analysis/codebook/codebook.csv) - Definition of every value reported in the paper (parameter ID, label, number of studies); [`codebook-mapping.csv`](5-data-analysis/codebook/codebook-mapping.csv) maps the original codes to the consolidated values
 - [`5-data-analysis/cross-tables/crosstab.py`](5-data-analysis/cross-tables/crosstab.py) - Cross-tables used in the paper, all 378 parameter pairings, and studies per value
 - [`6-data-visualisation/rq1/rq1.py`](6-data-visualisation/rq1/rq1.py), [`rq2.py`](6-data-visualisation/rq2/rq2.py), [`rq3.py`](6-data-visualisation/rq3/rq3.py) - Figures used in the paper
 
 All counts are numbers of **studies**: a study counts once per value, however many times the code was applied.
 
-**Parameter IDs.** The ATLAS.ti project and export use the original codebook IDs, in which RQ2 is measurement and RQ3 is solutions. The paper swaps the two (RQ2 = solutions, RQ3 = measurement; ATLAS.ti RQ3.2.P4 Trade-off Strategy is RQ2.2.P3). Output file names, table captions and the `paper id` column of `value-counts.csv` use the paper numbering; `all-pairings/` and the first column of `value-counts.csv` use the ATLAS.ti IDs. The mapping is `paper_id()` in `5-data-analysis/slr_data.py`.
+**Parameter IDs.** All files use the paper numbering (RQ2 = architectural solutions, RQ3 = measurement), including the ATLAS.ti project and export. The submitted version numbered the two the other way round; `parameter-names.csv` gives the submitted ID of each parameter. Files in `6-data-visualisation/legacy/` and `4-data-extraction/llm-extraction-unused/` are kept as they were and use the submitted numbering.
 
 ## 🚀 Getting Started
 

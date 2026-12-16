@@ -1,6 +1,14 @@
-RQ2.3.P4 \ RQ3.3.P3  (studies reporting both: 26 of 39),Addressed (25),Remaining (14),Unaddressed (3)
-Cost (7),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; vitali_towards_nodate,cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; xu_m_energy_nodate,saboor_a_containerized_nodate; vitali_towards_nodate
-QoS (16),antoniou_agile_nodate; c_song_service_nodate; cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; valera_energy_nodate; vitali_towards_nodate; y_huang_satedge_nodate; yu_y_joint_nodate; z_bellal_gas_nodate,cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; valera_energy_nodate; yu_y_joint_nodate; z_bellal_gas_nodate,saboor_a_containerized_nodate; vitali_towards_nodate
-SLASLO (10),adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; saboor_a_containerized_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,saboor_a_containerized_nodate
-TaskOutcome (1),y_huang_satedge_nodate,,
-UserExperience (8),a_mokhtari_towards_nodate; antoniou_agile_nodate; c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate,a_mokhtari_towards_nodate; z_xiang_x-man_nodate,c_courageux-sudan_studying_nodate; vitali_towards_nodate
+RQ2.3.P4 \ RQ3.3.P3  (studies reporting both: 14 of 39),Coverage (2),CPUUtilization (0),Execution (0),LinkUtilization (1),Power (0),Request (7),Scenario (1),Time (5)
+ApplicationDesignChange (4),m_vitali_enriching_nodate,,,,,khairy_simr_nodate; z_bellal_gas_nodate,,calagna_a_enabling_nodate; z_bellal_gas_nodate
+BrownoutOptionality (0),,,,,,,,
+HardwareRedesign (1),,,,,,khairy_simr_nodate,,
+LearningBasedControl (3),,,,,,a_mokhtari_towards_nodate; n_toosi_greenfog_nodate,a_mokhtari_towards_nodate,gunasekaran_fifer_nodate
+ModelBasedOptimization (3),,,,,,cortellessa_v_exploring_nodate; n_toosi_greenfog_nodate,,i_f_model-driven_nodate
+MonitoringInstrumentation (3),m_vitali_enriching_nodate,,,z_xiang_x-man_nodate,,n_schmitt_online_nodate,,
+PlacementOptimization (0),,,,,,,,
+PowerManagement (1),,,,z_xiang_x-man_nodate,,,,
+ProvisioningOrchestration (3),,,,,,adeppady_m_dynamic_nodate,,bhasi_kraken_nodate; gunasekaran_fifer_nodate
+SchedulingOptimization (1),,,,,,,,gunasekaran_fifer_nodate
+TestingBenchmarking (2),,,,,,a_mokhtari_towards_nodate; z_bellal_gas_nodate,a_mokhtari_towards_nodate,z_bellal_gas_nodate
+ToolingEnhancement (1),vitali_towards_nodate,,,,,,,
+TrainingGuidelines (0),,,,,,,,

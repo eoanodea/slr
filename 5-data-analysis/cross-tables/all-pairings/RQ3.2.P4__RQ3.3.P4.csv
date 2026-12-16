@@ -1,14 +1,10 @@
-RQ3.2.P4 \ RQ3.3.P4  (studies reporting both: 21 of 39),ApplicationDesignChange (4),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (2),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (0)
-AdaptivePolicy (7),z_bellal_gas_nodate,,,a_mokhtari_towards_nodate; gunasekaran_fifer_nodate,,z_xiang_x-man_nodate,,c_song_service_nodate; z_xiang_x-man_nodate,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,a_mokhtari_towards_nodate; z_bellal_gas_nodate,vitali_towards_nodate,
-AutoscalingQoSControl (4),,,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,,c_courageux-sudan_studying_nodate,
-BrownoutOptionality (3),m_vitali_enriching_nodate,m_xu_ibrownout_nodate,,,,m_vitali_enriching_nodate,,,,m_xu_ibrownout_nodate,,vitali_towards_nodate,
-ColdStartMitigation (3),,,,gunasekaran_fifer_nodate,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-HardwareAcceleration (2),,,antoniou_agile_nodate,,,,,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-MigrationDuplication (0),,,,,,,,,,,,,
-OptimizationMultiObjective (3),,,,,cortellessa_v_exploring_nodate,,e_ahvar_deca_nodate,,,y_huang_satedge_nodate,,,
-PlacementColocationCaching (2),,,,gunasekaran_fifer_nodate,,,,,gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,,c_courageux-sudan_studying_nodate,
-ReconfigurationRedistribution (1),m_vitali_enriching_nodate,,,,,m_vitali_enriching_nodate,,,,,,,
-ReplicationScaling (1),,,,,i_f_model-driven_nodate,,,,,,,,
-RLBasedControl (2),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,k_afachao_efficient_nodate,,,,,,
-Scheduling (6),khairy_simr_nodate,m_xu_ibrownout_nodate,khairy_simr_nodate,gunasekaran_fifer_nodate,,,,,bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; y_huang_satedge_nodate,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-Tuning (3),calagna_a_enabling_nodate; khairy_simr_nodate,,khairy_simr_nodate,,i_f_model-driven_nodate,,,,,,,,
+RQ3.2.P4 \ RQ3.3.P4  (studies reporting both: 22 of 39),Cost (5),QoS (12),SLASLO (9),TaskOutcome (0),UserExperience (6)
+ClusterDatacenter (1),xu_m_energy_nodate-1,,,,
+ContainerPod (1),,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,
+Function (0),,,,,
+HardwareComponent (5),s_r_chaudhry_improved_nodate,antoniou_agile_nodate; c_song_service_nodate; khairy_simr_nodate; s_r_chaudhry_improved_nodate,c_song_service_nodate; khairy_simr_nodate,,antoniou_agile_nodate; z_xiang_x-man_nodate
+HostNode (17),e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,c_song_service_nodate; gunasekaran_fifer_nodate; h_h_a_valera_draceo_nodate; j_gedeon_microservice_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,,c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate; k_afachao_efficient_nodate
+Network (1),,,,,c_courageux-sudan_studying_nodate
+Request (5),,khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; khairy_simr_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate
+Service (2),s_r_chaudhry_improved_nodate,h_h_a_valera_draceo_nodate; s_r_chaudhry_improved_nodate,,,
+ThreadProcess (0),,,,,

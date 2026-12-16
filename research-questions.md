@@ -18,11 +18,38 @@ How is energy consumption addressed throughout the software lifecycle and across
 
 ---
 
-## **RQ2 - How is energy consumption measured in microservices?**
+## **RQ2 - What architectural solutions exist for energy-efficient microservices?**
+
+### **RQ2.1 - What approaches are used to improve energy efficiency in microservice architectures?**
+
+- **Energy Management Strategy**: Strangler pattern, Incremental refactoring, Complete rebuild, Containerization
+- **Tactic Category**: Architectural patterns, Design patterns, Resource management tactics, Request handling tactics, Data management tactics
+- **Implementation Technologies**: Containerization, Serverless, Service mesh, Orchestration platforms, Green computing frameworks
+
+### **RQ2.2 - What trade-offs exist between energy efficiency and other quality attributes in microservice architectures?**
+
+### Parameters
+
+- **Quality Attribute**: Performance, Scalability, Maintainability, Reliability, Security, Availability
+- **Trade-off Relationship**: Competing, Complementary, Context-dependent, Independent
+- **Trade-off Strategy**: Architectural refactoring, Compensating tactics, Prioritization frameworks, Incremental evolution
+
+### **RQ2.3 - What challenges are reported by primary studies in realising energy-efficient architectural solutions for microservices?**
+
+### Parameters
+
+- **Challenge Type**: Technical, Organizational, Knowledge-based, Economic
+- **Adoption Phase**: Design-time, Implementation, Deployment, Runtime
+- **Challenge Complexity**: Low, Moderate, High, Prohibitive
+- **Mitigation Approach**: Tooling improvements, Knowledge sharing, Incremental adoption, Organizational change
+
+---
+
+## **RQ3 - How is energy consumption measured in microservices?**
 
 ### **Parameters**
 
-### **RQ2.1 - What methods are used to measure energy consumption in microservices?**
+### **RQ3.1 - What methods are used to measure energy consumption in microservices?**
 
 ### Parameters
 
@@ -31,7 +58,7 @@ How is energy consumption addressed throughout the software lifecycle and across
 - **Data Collection**: Sampling, Continuous monitoring, Event-triggered, Benchmark testing
 - **Implementation Approach**: Source code instrumentation, Binary instrumentation, External monitoring
 
-### **RQ2.2 - What tools are employed for energy consumption analysis in microservices?**
+### **RQ3.2 - What tools are employed for energy consumption analysis in microservices?**
 
 ### Parameters
 
@@ -40,7 +67,7 @@ How is energy consumption addressed throughout the software lifecycle and across
 - **Analysis Capability**: Real-time, Historical, Predictive, Comparative
 - **Granularity**: System-wide, Service-specific, Transaction-level, Code-block level
 
-### **RQ2.3 - What energy efficiency metrics are commonly used to evaluate microservices?**
+### **RQ3.3 - What energy efficiency metrics are commonly used to evaluate microservices?**
 
 ### Parameters
 
@@ -48,30 +75,3 @@ How is energy consumption addressed throughout the software lifecycle and across
 - **Measurement Scope**: CPU, Memory, Network, Storage, Full-stack
 - **Normalization Basis**: Per request, Per transaction, Per user, Per service
 - **Business Relevance**: Cost-focused, Performance-balanced, Carbon footprint
-
----
-
-## **RQ3 - What architectural solutions exist for energy-efficient microservices?**
-
-### **RQ3.1 - What approaches are used to improve energy efficiency in microservice architectures?**
-
-- **Energy Management Strategy**: Strangler pattern, Incremental refactoring, Complete rebuild, Containerization
-- **Tactic Category**: Architectural patterns, Design patterns, Resource management tactics, Request handling tactics, Data management tactics
-- **Implementation Technologies**: Containerization, Serverless, Service mesh, Orchestration platforms, Green computing frameworks
-
-### **RQ3.2 - What trade-offs exist between energy efficiency and other quality attributes in microservice architectures?**
-
-### Parameters
-
-- **Quality Attribute**: Performance, Scalability, Maintainability, Reliability, Security, Availability
-- **Trade-off Relationship**: Competing, Complementary, Context-dependent, Independent
-- **Trade-off Strategy**: Architectural refactoring, Compensating tactics, Prioritization frameworks, Incremental evolution
-
-### **RQ3.3 - What challenges affect the adoption of energy-efficient architectural solutions in microservices?**
-
-### Parameters
-
-- **Challenge Type**: Technical, Organizational, Knowledge-based, Economic
-- **Adoption Phase**: Design-time, Implementation, Deployment, Runtime
-- **Challenge Complexity**: Low, Moderate, High, Prohibitive
-- **Mitigation Approach**: Tooling improvements, Knowledge sharing, Incremental adoption, Organizational change

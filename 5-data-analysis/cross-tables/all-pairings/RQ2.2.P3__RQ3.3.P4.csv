@@ -1,11 +1,14 @@
-RQ2.2.P3 \ RQ3.3.P4  (studies reporting both: 16 of 39),ApplicationDesignChange (3),BrownoutOptionality (1),HardwareRedesign (1),LearningBasedControl (3),ModelBasedOptimization (1),MonitoringInstrumentation (4),PlacementOptimization (1),PowerManagement (2),ProvisioningOrchestration (2),SchedulingOptimization (2),TestingBenchmarking (3),ToolingEnhancement (3),TrainingGuidelines (1)
-Comparison (1),,,,,,,,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-ComponentBreakdown (3),khairy_simr_nodate,,khairy_simr_nodate,,,z_xiang_x-man_nodate,,z_xiang_x-man_nodate,,,,c_courageux-sudan_studying_nodate,
-EnergyGranularity (8),calagna_a_enabling_nodate; khairy_simr_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,a_mokhtari_towards_nodate,,brondolin_black-box_nodate; n_schmitt_online_nodate,k_afachao_efficient_nodate,,,,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
-PatternDetection (1),,,,,,j_a_larracoechea_radiance_nodate,,,,,,j_a_larracoechea_radiance_nodate,j_a_larracoechea_radiance_nodate
-PerformanceQoS (2),khairy_simr_nodate,,khairy_simr_nodate,,,brondolin_black-box_nodate,,,,,,,
-SecurityMetrics (0),,,,,,,,,,,,,
-Sustainability (1),,,,,,j_a_larracoechea_radiance_nodate,,,,,,j_a_larracoechea_radiance_nodate,j_a_larracoechea_radiance_nodate
-TotalEnergy (5),,m_xu_ibrownout_nodate,,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate,,c_courageux-sudan_studying_nodate,
-TrendCorrelation (2),,,,,,,,c_song_service_nodate,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-ValidationVerification (0),,,,,,,,,,,,,
+RQ2.2.P3 \ RQ3.3.P4  (studies reporting both: 25 of 39),Cost (7),QoS (14),SLASLO (9),TaskOutcome (1),UserExperience (8)
+AdaptivePolicy (10),gunasekaran_fifer_nodate; vitali_towards_nodate; xu_m_energy_nodate,c_song_service_nodate; gunasekaran_fifer_nodate; vitali_towards_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_song_service_nodate; gunasekaran_fifer_nodate; z_bellal_gas_nodate,,a_mokhtari_towards_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate
+AutoscalingQoSControl (5),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,,c_courageux-sudan_studying_nodate
+BrownoutOptionality (4),vitali_towards_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,m_xu_ibrownout_nodate; vitali_towards_nodate,m_xu_ibrownout_nodate,,vitali_towards_nodate
+ColdStartMitigation (4),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,,j_gedeon_microservice_nodate
+HardwareAcceleration (2),s_r_chaudhry_improved_nodate,antoniou_agile_nodate; s_r_chaudhry_improved_nodate,,,antoniou_agile_nodate
+MigrationDuplication (1),,valera_energy_nodate,,,
+OptimizationMultiObjective (5),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; xu_m_energy_nodate-1,cortellessa_v_exploring_nodate; y_huang_satedge_nodate; yu_y_joint_nodate,,y_huang_satedge_nodate,
+PlacementColocationCaching (3),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; j_gedeon_microservice_nodate,gunasekaran_fifer_nodate,,c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate
+ReconfigurationRedistribution (0),,,,,
+ReplicationScaling (0),,,,,
+RLBasedControl (3),,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,,k_afachao_efficient_nodate; wang_l_energy-delay-aware_nodate
+Scheduling (7),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; y_huang_satedge_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate; khairy_simr_nodate; m_xu_ibrownout_nodate,y_huang_satedge_nodate,
+Tuning (1),,khairy_simr_nodate,khairy_simr_nodate,,

@@ -3,7 +3,7 @@
 
 Counting rule: a study contributes once per value (study-level presence, >=1 coding).
 Usage (defaults point at the files in this repository):
-  python3 crosstab.py [--export ../Atlas_ti_export_dec_1.xlsx] [--bib final-dataset.bib] [--out .]
+  python3 crosstab.py [--export ../Atlas_ti_export_dec_16.xlsx] [--bib final-dataset.bib] [--out .]
 Outputs:
   OUT/all-pairings/<A>__<B>.csv   every pair of parameters (values x values, cells = citekeys)
   OUT/tables/<name>.tex          the paper's cross-tables (LaTeX), see PAPER_TABLES
@@ -11,7 +11,7 @@ Outputs:
 """
 import sys, re, csv, os, itertools, argparse, collections
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from slr_data import Data, N_STUDIES, PAPER_ID, paper_id, norm
+from slr_data import Data, N_STUDIES, paper_id, norm
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # (file name, row parameter, column parameter) -- rows = first parameter, as in the submitted paper
@@ -21,14 +21,14 @@ PAPER_TABLES = [
     ("rq1/rq1.2.p2_p3_mapping", "RQ1.2.P2", "RQ1.2.P3"),
     ("rq1/rq1.1.p1_rq1.2.p1_mapping", "RQ1.1.P1", "RQ1.2.P1"),
     ("rq1/rq1.1.p2_rq1.2.p2_mapping", "RQ1.1.P2", "RQ1.2.P2"),
-    ("rq3/rq3.1.p1_p2_mapping", "RQ2.1.P1", "RQ2.1.P2"),
-    ("rq3/rq3.1.p2_p3_mapping", "RQ2.1.P2", "RQ2.1.P3"),
-    ("rq3/rq3.2.p1_p3_mapping", "RQ2.2.P1", "RQ2.2.P3"),
-    ("rq3/rq3.3.p1_p2_mapping", "RQ2.3.P1", "RQ2.3.P2"),
-    ("rq3/rq3.1.p1_rq3.2.p1_mapping", "RQ2.1.P1", "RQ2.2.P1"),
-    ("rq3/rq3.1.p1_rq3.3.p1_mapping", "RQ2.1.P1", "RQ2.3.P1"),
-    ("rq2/rq2.2.p2_p1_mapping", "RQ3.2.P2", "RQ3.2.P1"),
-    ("rq2/rq2.3.p1_p2_mapping", "RQ3.3.P1", "RQ3.3.P2"),
+    ("rq3/rq3.1.p1_p2_mapping", "RQ3.1.P1", "RQ3.1.P2"),
+    ("rq3/rq3.1.p2_p3_mapping", "RQ3.1.P2", "RQ3.1.P3"),
+    ("rq3/rq3.2.p1_p3_mapping", "RQ3.2.P1", "RQ3.2.P3"),
+    ("rq3/rq3.3.p1_p2_mapping", "RQ3.3.P1", "RQ3.3.P2"),
+    ("rq3/rq3.1.p1_rq3.2.p1_mapping", "RQ3.1.P1", "RQ3.2.P1"),
+    ("rq3/rq3.1.p1_rq3.3.p1_mapping", "RQ3.1.P1", "RQ3.3.P1"),
+    ("rq2/rq2.2.p2_p1_mapping", "RQ2.2.P2", "RQ2.2.P1"),
+    ("rq2/rq2.3.p1_p2_mapping", "RQ2.3.P1", "RQ2.3.P2"),
 ]
 NOTES = {  # study-specific caveats printed under a table (decided in row 6)
     "rq2/rq2.2.p2_p1_mapping": "In \\cite{s_r_chaudhry_improved_nodate}, performance improves together with energy (complementary), while resource utilisation is balanced against it (competing); because coding is per study, its cells also show the two other combinations.",
@@ -59,7 +59,7 @@ def crosstab(coded, a, b):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--export", default=os.path.join(HERE, "..", "Atlas_ti_export_dec_1.xlsx"))
+    ap.add_argument("--export", default=os.path.join(HERE, "..", "Atlas_ti_export_dec_16.xlsx"))
     ap.add_argument("--bib", default=os.path.join(HERE, "..", "..", "4-data-extraction", "included-studies", "final-dataset.bib"))
     ap.add_argument("--out", default=HERE)
     a = ap.parse_args()
@@ -80,11 +80,11 @@ def main():
     # value counts
     with open(os.path.join(a.out, "value-counts.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["parameter", "paper id", "parameter name", "value", "label", "studies", "studies reporting parameter", f"% of {N_STUDIES}"])
+        w.writerow(["parameter", "parameter name", "value", "label", "studies", "studies reporting parameter", f"% of {N_STUDIES}"])
         for p in params:
             for v, k in sorted(coded[p].items(), key=lambda x: (-len(x[1]), x[0])):
                 if k:
-                    w.writerow([p, paper_id(p), pname.get(p, ""), v, L(p, v), len(k), len(d.reporting[p]), round(100 * len(k) / N_STUDIES, 1)])
+                    w.writerow([p, pname.get(p, ""), v, L(p, v), len(k), len(d.reporting[p]), round(100 * len(k) / N_STUDIES, 1)])
     # all pairings
     for p, q in itertools.combinations(params, 2):
         va, vb, cells, both = crosstab(coded, p, q)

@@ -1,7 +1,14 @@
-RQ2.1.P3 \ RQ3.2.P1  (studies reporting both: 32 of 39),Consistency (1),Cost (3),OutputQuality (1),Performance (25),QoSSLA (10),ReliabilityAvailability (3),ResourceUtilization (2),Scalability (1),Security (1),Sustainability (2),UserExperience (3)
-APICounterReadout (3),,,,antoniou_agile_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,,s_r_chaudhry_improved_nodate,,,,
-Logging (1),,,,g_h_prathama_green_nodate,,,,,,,
-Monitoring (13),calagna_a_enabling_nodate,,a_mokhtari_towards_nodate,brondolin_black-box_nodate; c_song_service_nodate; calagna_a_enabling_nodate; g_h_prathama_green_nodate; m_s_floroiu_anomaly_nodate; m_vitali_enriching_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; v_berry_is_nodate; z_xiang_x-man_nodate,m_vitali_enriching_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,calagna_a_enabling_nodate; v_berry_is_nodate,s_r_chaudhry_improved_nodate,calagna_a_enabling_nodate,,,m_vitali_enriching_nodate; m_xu_ibrownout_nodate
-Sampling (7),,,,brondolin_black-box_nodate; dinga_empirical_nodate; j_von_kistowski_teastore_nodate; n_schmitt_online_nodate; z_bellal_gas_nodate; z_xiang_x-man_nodate,gunasekaran_fifer_nodate; z_bellal_gas_nodate,,,,,,
-Simulation (13),,e_ahvar_deca_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate; khairy_simr_nodate; w_villegas-ch_adaptive_nodate; wang_l_energy-delay-aware_nodate; yu_y_joint_nodate,adeppady_m_dynamic_nodate; h_h_a_valera_draceo_nodate; khairy_simr_nodate; valera_energy_nodate; yu_y_joint_nodate,k_afachao_efficient_nodate,k_afachao_efficient_nodate,,w_villegas-ch_adaptive_nodate,c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate,xu_m_energy_nodate
-TracingProfiling (3),,,,khairy_simr_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate,khairy_simr_nodate; n_toosi_greenfog_nodate,,,,,,
+RQ2.1.P3 \ RQ3.2.P1  (studies reporting both: 27 of 39),BenchmarkGenerator (2),EnergyEstimationTool (2),EnergyMeter (11),Framework (1),ModelChecker (2),MonitoringPlatform (3),OSAPI (1),Simulator (10)
+CloudPlatform (2),,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,,,g_h_prathama_green_nodate,,
+ContainerRuntime (11),,s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; j_von_kistowski_teastore_nodate; m_xu_ibrownout_nodate; n_schmitt_online_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; v_berry_is_nodate; z_xiang_x-man_nodate,,,n_schmitt_online_nodate,j_gedeon_microservice_nodate,adeppady_m_dynamic_nodate; yu_y_joint_nodate
+DataStore (2),,,gunasekaran_fifer_nodate,,,,j_gedeon_microservice_nodate,
+EdgeIoTFramework (1),,,,w_villegas-ch_adaptive_nodate,,,,w_villegas-ch_adaptive_nodate
+HardwarePlatform (5),c_song_service_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,antoniou_agile_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,,,,khairy_simr_nodate
+MLFramework (3),,,gunasekaran_fifer_nodate,,,,j_gedeon_microservice_nodate,k_afachao_efficient_nodate
+NetworkingTech (4),,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate; v_berry_is_nodate; z_xiang_x-man_nodate,,,,,valera_energy_nodate
+OptimizationModeling (1),,,,,,,,adeppady_m_dynamic_nodate
+OrchestrationPlatform (12),c_song_service_nodate,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate,w_villegas-ch_adaptive_nodate,agos_jawaddi_sn_analyzing_nodate; i_f_model-driven_nodate,a_mokhtari_towards_nodate,j_gedeon_microservice_nodate,adeppady_m_dynamic_nodate; w_villegas-ch_adaptive_nodate
+OtherSoftware (3),z_bellal_gas_nodate,,gunasekaran_fifer_nodate; z_bellal_gas_nodate,,,,j_gedeon_microservice_nodate,
+ServerlessPlatform (4),,,bhasi_kraken_nodate; gunasekaran_fifer_nodate,,,g_h_prathama_green_nodate,,adeppady_m_dynamic_nodate
+ServiceMesh (1),c_song_service_nodate,,,,,,,
+Simulator (7),,,,,,,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; e_ahvar_deca_nodate; k_afachao_efficient_nodate; khairy_simr_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1

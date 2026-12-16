@@ -1,0 +1,14 @@
+RQ2.1.P3 \ RQ3.2.P3  (studies reporting both: 19 of 39),Comparison (2),ComponentBreakdown (3),EnergyGranularity (8),PatternDetection (0),PerformanceQoS (3),SecurityMetrics (1),Sustainability (0),TotalEnergy (7),TrendCorrelation (4),ValidationVerification (1)
+CloudPlatform (2),s_r_chaudhry_improved_nodate,,s_r_chaudhry_improved_nodate,,,,,,g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,
+ContainerRuntime (8),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,j_gedeon_microservice_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate,j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,
+DataStore (2),j_gedeon_microservice_nodate,,j_gedeon_microservice_nodate,,,,,gunasekaran_fifer_nodate,j_gedeon_microservice_nodate,
+EdgeIoTFramework (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+HardwarePlatform (4),s_r_chaudhry_improved_nodate,khairy_simr_nodate,khairy_simr_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,khairy_simr_nodate,,,,c_song_service_nodate; s_r_chaudhry_improved_nodate,
+MLFramework (3),j_gedeon_microservice_nodate,,j_gedeon_microservice_nodate; k_afachao_efficient_nodate,,,,,gunasekaran_fifer_nodate,j_gedeon_microservice_nodate,
+NetworkingTech (3),s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate; valera_energy_nodate,,,,,,s_r_chaudhry_improved_nodate,
+OptimizationModeling (1),,,,,,,,adeppady_m_dynamic_nodate,,
+OrchestrationPlatform (10),j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,a_mokhtari_towards_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; w_villegas-ch_adaptive_nodate,c_song_service_nodate; j_gedeon_microservice_nodate; s_r_chaudhry_improved_nodate,agos_jawaddi_sn_analyzing_nodate
+OtherSoftware (3),j_gedeon_microservice_nodate,,j_gedeon_microservice_nodate; z_bellal_gas_nodate,,,,,gunasekaran_fifer_nodate,j_gedeon_microservice_nodate,
+ServerlessPlatform (3),,,,,,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate,g_h_prathama_green_nodate,
+ServiceMesh (1),,,,,,,,,c_song_service_nodate,
+Simulator (5),,c_courageux-sudan_studying_nodate; khairy_simr_nodate,k_afachao_efficient_nodate; khairy_simr_nodate,,khairy_simr_nodate; xu_m_energy_nodate-1,,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; xu_m_energy_nodate-1,,

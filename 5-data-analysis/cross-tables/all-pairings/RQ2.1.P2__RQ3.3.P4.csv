@@ -1,9 +1,12 @@
-RQ2.1.P2 \ RQ3.3.P4  (studies reporting both: 21 of 39),ApplicationDesignChange (3),BrownoutOptionality (1),HardwareRedesign (2),LearningBasedControl (3),ModelBasedOptimization (3),MonitoringInstrumentation (3),PlacementOptimization (2),PowerManagement (2),ProvisioningOrchestration (3),SchedulingOptimization (3),TestingBenchmarking (3),ToolingEnhancement (2),TrainingGuidelines (0)
-AnalyticalPowerModel (8),,m_xu_ibrownout_nodate,antoniou_agile_nodate,,cortellessa_v_exploring_nodate,,e_ahvar_deca_nodate; k_afachao_efficient_nodate,,adeppady_m_dynamic_nodate,m_xu_ibrownout_nodate; y_huang_satedge_nodate,,c_courageux-sudan_studying_nodate,
-FormalStochasticModel (1),,,,,i_f_model-driven_nodate,,,,,,,,
-HardwareInterface (8),z_bellal_gas_nodate,,antoniou_agile_nodate,gunasekaran_fifer_nodate,,brondolin_black-box_nodate; z_xiang_x-man_nodate,,c_song_service_nodate; z_xiang_x-man_nodate,bhasi_kraken_nodate; gunasekaran_fifer_nodate,gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,s_r_chaudhry_improved_nodate,
-MicroarchitecturalModel (2),khairy_simr_nodate,,khairy_simr_nodate,,,,,,,,s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-PhysicalPowerMeter (2),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,n_schmitt_online_nodate,,,,,,,
-RegressionModel (2),,,,n_toosi_greenfog_nodate,n_toosi_greenfog_nodate,n_schmitt_online_nodate,,,,,,,
-SoftwareEstimator (3),calagna_a_enabling_nodate,,,a_mokhtari_towards_nodate,,,,,,,a_mokhtari_towards_nodate; s_r_chaudhry_improved_nodate,s_r_chaudhry_improved_nodate,
-UtilisationProxy (0),,,,,,,,,,,,,
+RQ2.1.P2 \ RQ3.3.P4  (studies reporting both: 26 of 39),Cost (8),QoS (15),SLASLO (10),TaskOutcome (1),UserExperience (8)
+Autoscaling (8),gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; agos_jawaddi_sn_analyzing_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; z_bellal_gas_nodate,,c_courageux-sudan_studying_nodate
+CodeOptimization (0),,,,,
+Orchestration (4),saboor_a_containerized_nodate; vitali_towards_nodate,j_gedeon_microservice_nodate; saboor_a_containerized_nodate; vitali_towards_nodate,saboor_a_containerized_nodate,,j_gedeon_microservice_nodate; vitali_towards_nodate; wang_l_energy-delay-aware_nodate
+PlacementDeployment (7),cortellessa_v_exploring_nodate; e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate,cortellessa_v_exploring_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; yu_y_joint_nodate,gunasekaran_fifer_nodate,,c_courageux-sudan_studying_nodate; k_afachao_efficient_nodate
+PowerManagement (6),s_r_chaudhry_improved_nodate,antoniou_agile_nodate; c_song_service_nodate; s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,c_song_service_nodate; z_bellal_gas_nodate,,antoniou_agile_nodate; wang_l_energy-delay-aware_nodate; z_xiang_x-man_nodate
+RedundancyReplication (0),,,,,
+Scheduling (14),e_ahvar_deca_nodate; gunasekaran_fifer_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; xu_m_energy_nodate; xu_m_energy_nodate-1,gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; s_r_chaudhry_improved_nodate; saboor_a_containerized_nodate; valera_energy_nodate; y_huang_satedge_nodate; z_bellal_gas_nodate,adeppady_m_dynamic_nodate; bhasi_kraken_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; saboor_a_containerized_nodate; z_bellal_gas_nodate,y_huang_satedge_nodate,k_afachao_efficient_nodate
+SecurityAdaptation (0),,,,,
+SustainabilityAwareDeployment (1),e_ahvar_deca_nodate,,,,
+WorkloadBatching (2),gunasekaran_fifer_nodate,gunasekaran_fifer_nodate; khairy_simr_nodate,gunasekaran_fifer_nodate; khairy_simr_nodate,,
+WorkloadManagement (7),gunasekaran_fifer_nodate; saboor_a_containerized_nodate; vitali_towards_nodate,gunasekaran_fifer_nodate; j_gedeon_microservice_nodate; n_toosi_greenfog_nodate; saboor_a_containerized_nodate; vitali_towards_nodate,gunasekaran_fifer_nodate; n_toosi_greenfog_nodate; saboor_a_containerized_nodate,,a_mokhtari_towards_nodate; c_courageux-sudan_studying_nodate; j_gedeon_microservice_nodate; vitali_towards_nodate

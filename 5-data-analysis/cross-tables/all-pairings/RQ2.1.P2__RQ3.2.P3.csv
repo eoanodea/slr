@@ -1,0 +1,12 @@
+RQ2.1.P2 \ RQ3.2.P3  (studies reporting both: 19 of 39),Comparison (2),ComponentBreakdown (3),EnergyGranularity (8),PatternDetection (0),PerformanceQoS (3),SecurityMetrics (1),Sustainability (0),TotalEnergy (7),TrendCorrelation (4),ValidationVerification (1)
+Autoscaling (8),s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,,,,adeppady_m_dynamic_nodate; c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,g_h_prathama_green_nodate; s_r_chaudhry_improved_nodate,agos_jawaddi_sn_analyzing_nodate
+CodeOptimization (1),,,n_schmitt_online_nodate,,,,,,,
+Orchestration (2),j_gedeon_microservice_nodate,,j_gedeon_microservice_nodate,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,j_gedeon_microservice_nodate,
+PlacementDeployment (5),s_r_chaudhry_improved_nodate,c_courageux-sudan_studying_nodate,k_afachao_efficient_nodate; n_schmitt_online_nodate; s_r_chaudhry_improved_nodate,,,,,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate,s_r_chaudhry_improved_nodate,
+PowerManagement (4),s_r_chaudhry_improved_nodate,z_xiang_x-man_nodate,s_r_chaudhry_improved_nodate; z_bellal_gas_nodate,,,,,,c_song_service_nodate; s_r_chaudhry_improved_nodate,
+RedundancyReplication (0),,,,,,,,,,
+Scheduling (9),s_r_chaudhry_improved_nodate,,k_afachao_efficient_nodate; s_r_chaudhry_improved_nodate; valera_energy_nodate; z_bellal_gas_nodate,,xu_m_energy_nodate-1,,,adeppady_m_dynamic_nodate; gunasekaran_fifer_nodate; m_xu_ibrownout_nodate; n_toosi_greenfog_nodate; xu_m_energy_nodate-1,s_r_chaudhry_improved_nodate,
+SecurityAdaptation (1),,,,,w_villegas-ch_adaptive_nodate,w_villegas-ch_adaptive_nodate,,w_villegas-ch_adaptive_nodate,,
+SustainabilityAwareDeployment (0),,,,,,,,,,
+WorkloadBatching (2),,khairy_simr_nodate,khairy_simr_nodate,,khairy_simr_nodate,,,gunasekaran_fifer_nodate,,
+WorkloadManagement (5),j_gedeon_microservice_nodate,c_courageux-sudan_studying_nodate,a_mokhtari_towards_nodate; j_gedeon_microservice_nodate,,,,,c_courageux-sudan_studying_nodate; gunasekaran_fifer_nodate; n_toosi_greenfog_nodate,j_gedeon_microservice_nodate,

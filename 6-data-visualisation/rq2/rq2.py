@@ -2,7 +2,7 @@
 """RQ2 figures into rq2/output/:
   rq2.1.pdf  Energy Management Strategy (P1), Tactic Category (P2), Implementation Technologies (P3)
   rq2.2.pdf  Quality Attribute (P1, bars split by trade-off relationship), Trade-off Relationship (P2),
-             Trade-off Strategy (ATLAS.ti RQ3.2.P4, reported as RQ2.2.P3 in the paper)
+             Trade-off Strategy (P3)
   rq2.3.pdf  Challenge Type (P1), Adoption Phase (P2), Challenge Status (P3), Mitigation Approach (P4)
 Each figure is written combined (rqX.Y.pdf) and as one sub-figure per parameter (rqX.Y.pN.pdf).
 Each panel shows the most frequent values by number of studies; the rest is summarised in one line
@@ -23,7 +23,7 @@ def relationship_split(d):
     name = {"Competing": "Competing", "Complementary": "Complementary", "ContextDependent": "Context-Dependent"}
     def classify(t, qa):
         pair = [r for (pre, q), r in REL_PAIRS.items() if t.startswith(pre) and q == qa]
-        rel = d.study_values(t, "RQ3.2.P2")
+        rel = d.study_values(t, "RQ2.2.P2")
         if pair:
             return name[pair[0]]
         if not rel:
@@ -42,10 +42,10 @@ if __name__ == "__main__":
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     d = Data(a.export)
-    compact_figure(d, ["RQ3.1.P1", "RQ3.1.P2", "RQ3.1.P3"], OUT, "rq2.1", a.top, caption="Approaches to improve energy efficiency (RQ2.1). Bars show the number of studies per value; a study can appear in more than one bar.")
+    compact_figure(d, ["RQ2.1.P1", "RQ2.1.P2", "RQ2.1.P3"], OUT, "rq2.1", a.top, caption="Approaches to improve energy efficiency (RQ2.1). Bars show the number of studies per value; a study can appear in more than one bar.")
     split = relationship_split(d)
-    compact_figure(d, ["RQ3.2.P1", "RQ3.2.P2", "RQ3.2.P4"], OUT, "rq2.2", a.top, caption="Trade-offs between energy efficiency and other quality attributes (RQ2.2). Bars show the number of studies per value; a study can appear in more than one bar. Bars in (a) are split by the trade-off relationship the study reports; a study reporting both a competing and a context-dependent relationship is counted as context-dependent.",
-                   colours=[HUES[0], {"Competing": HUES[0], "Complementary": HUES[1], "ContextDependent": HUES[2]}, HUES[3]], splits={"RQ3.2.P1": split},
-                   legend=("Quality Attribute, by relationship:", split[1]), legend_host="RQ3.2.P2")
-    compact_figure(d, ["RQ3.3.P1", "RQ3.3.P2", "RQ3.3.P3", "RQ3.3.P4"], OUT, "rq2.3", a.top, caption="Challenges to adopting energy-efficient architectures (RQ2.3). Bars show the number of studies per value; a study can appear in more than one bar.")
+    compact_figure(d, ["RQ2.2.P1", "RQ2.2.P2", "RQ2.2.P3"], OUT, "rq2.2", a.top, caption="Trade-offs between energy efficiency and other quality attributes (RQ2.2). Bars show the number of studies per value; a study can appear in more than one bar. Bars in (a) are split by the trade-off relationship the study reports; a study reporting both a competing and a context-dependent relationship is counted as context-dependent.",
+                   colours=[HUES[0], {"Competing": HUES[0], "Complementary": HUES[1], "ContextDependent": HUES[2]}, HUES[3]], splits={"RQ2.2.P1": split},
+                   legend=("Quality Attribute, by relationship:", split[1]), legend_host="RQ2.2.P2")
+    compact_figure(d, ["RQ2.3.P1", "RQ2.3.P2", "RQ2.3.P3", "RQ2.3.P4"], OUT, "rq2.3", a.top, caption="Challenges to adopting energy-efficient architectures (RQ2.3). Bars show the number of studies per value; a study can appear in more than one bar.")
     print("RQ2 figures ->", OUT)
