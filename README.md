@@ -19,6 +19,7 @@ A systematic literature review investigating how energy efficiency is addressed 
 │   ├── 3-primary-screening/     # Primary screening with inclusion criteria
 │   ├── 4-secondary-screening/   # Secondary screening and validation
 │   ├── 5-final-screening/       # Candidates of the full-text screening (58 studies, before the final selection)
+│   ├── screening-criteria.md   # IC/EC definitions (paper Table 3), incl. detailed EC4 and EC7
 │   └── automate-ic.py          # Automation script for inclusion criteria
 ├── 3-snowball/                   # Snowballing for additional papers
 ├── 4-data-extraction/            # Data extraction
