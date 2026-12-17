@@ -17,7 +17,7 @@ A systematic literature review investigating how energy efficiency is addressed 
 │   ├── 1-pilot-screening/       # Initial pilot screening
 │   ├── 2-preliminary-screening/ # Preliminary relevance screening
 │   ├── 3-primary-screening/     # Primary screening with inclusion criteria
-│   ├── 4-seconday-screening/    # Secondary screening and validation
+│   ├── 4-secondary-screening/   # Secondary screening and validation
 │   ├── 5-final-screening/       # Candidates of the full-text screening (58 studies, before the final selection)
 │   └── automate-ic.py          # Automation script for inclusion criteria
 ├── 3-snowball/                   # Snowballing for additional papers
@@ -52,7 +52,7 @@ This review addresses three main research questions with multiple sub-questions 
 
 ## 🔍 Search Strategy
 
-Database searches conducted on Scopus, IEEE Xplore, and ACM Digital Library (2015-2025).
+Database searches conducted on Scopus, IEEE Xplore, SpringerLink, and ACM Digital Library (2015-2025).
 
 → See [`1-paper-extraction/search-string.md`](1-paper-extraction/search-string.md) for search queries.
 
