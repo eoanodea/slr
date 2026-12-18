@@ -48,7 +48,7 @@ def tex(s):
 
 def hdr(label, k):
     # rotate column headers when there are many columns (needs graphicx, loaded by acmart)
-    return r"\rotatebox{90}{\parbox{3.2cm}{\raggedright " + label + "}}" if k > 7 else label
+    return r"\rotatebox{90}{\parbox{2.4cm}{\raggedright " + label + "}}" if k > 7 else label
 
 def crosstab(coded, a, b):
     va = {v: k for v, k in coded[a].items() if k}
